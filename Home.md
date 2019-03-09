@@ -2,5 +2,5 @@ Dieses Wiki enthält die von mir geschriebenen Bücher:
 - [Der Tangle](#Tangle)
 - [Planck](#Planck)
 - [Der Konzinnitismus](#Konzinnitismus)
-- [Techno](#Techno)
+- [Technologien](#Technologien)
 - [h](#h)
