@@ -1,6 +1,6 @@
 Dieses Wiki enthält die von mir geschriebenen Bücher: "Der Tangle", "Planck", "Der Konzinnitismus" und "Technologien der Zukunft".
 
-Der Tangle
+**Der Tangle**
 
 1.	Iota
 1.1.	Tangle
@@ -226,7 +226,7 @@ Der Tangle
 1.2.11.	Victory Outsourcing
 1.2.12.	Jinn (Ternäre Prozessoren und LiFi)
 
-**Contents**
+
 
 - [Introduction to Bitcoin and Existing Concepts](#introduction-to-bitcoin-and-existing-concepts)
   - [History](#history)
