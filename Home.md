@@ -1,6 +1,6 @@
 Dieses Wiki enthält die von mir geschriebenen Bücher: "Der Tangle", "Planck", "Der Konzinnitismus" und "Technologien der Zukunft".
 
-**Der Tangle**
+# ****Der Tangle****
 
 1.	Iota
 1.1.	Tangle
