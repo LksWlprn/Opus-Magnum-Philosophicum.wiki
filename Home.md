@@ -4,7 +4,7 @@ Dieses Wiki enthält die von mir geschriebenen Bücher:
 - [Der Konzinnitismus](#Konzinnitismus)
 - [Zukunft](#Zukunft)
 
-#Tangle
-#Planck
-#Konzinnitismus
-#Zukunft
+# Tangle
+# Planck
+# Konzinnitismus
+# Zukunft
