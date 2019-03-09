@@ -3,6 +3,7 @@ Dieses Wiki enthält die von mir geschriebenen Bücher: "Der Tangle", "Planck", 
 # ****Der Tangle****
 
 1.	[Iota](#Iota)
+
 1.1.	[Tangle](#Tangle)
 1.1.1.	Dirstributed Ledger Technologie vs. Blockchain
 1.1.1.1.	Skalierbarkeit
