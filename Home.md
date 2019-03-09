@@ -2,7 +2,7 @@ Dieses Wiki enthält die von mir geschriebenen Bücher: "Der Tangle", "Planck", 
 
 * [1.Iota](#1.Iota)
 * [1.1.Tangle](#1.1.Tangle)
-* [1.1.1.DistributedLedgerTechnologievs.Blockchain](#1.1.1.DistributedLedgerTechnologievs.Blockchain)
+* [1.1.1.Distributed Ledger Technologie vs Blockchain](#1.1.1.Distributed Ledger Technologie vs Blockchain)
 * [1.1.1.1.Skalierbarkeit](#1.1.1.1.Skalierbarkeit)
 * [1.1.1.2.Transaktionsgebühren](#1.1.1.2.Transaktionsgebühren)
 * [1.1.1.3.Dezentralisierung](#1.1.1.3.Dezentralisierung)
