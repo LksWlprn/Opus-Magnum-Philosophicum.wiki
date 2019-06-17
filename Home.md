@@ -6,7 +6,7 @@ https://medium.com/@lukas.wuelpern
 * 1.2	Warum wurde Planck erschaffen? **2 Seiten**
 * 1.3	Welche Probleme kann Planck lösen? **3 Seiten**
 * 1.4	Philosophie
-* 1.4.1	Konzinnitismus 5 Seiten
+* 1.4.1	Konzinnitismus **5 Seiten**
 * 1.4.2	Constant Improvement 
 * 1.4.3	Sicherheit und Privatsphäre **2 Seiten**
 * 1.4.4	Nutzerfreundlichkeit **1 Seite**
