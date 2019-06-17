@@ -2,30 +2,29 @@ https://medium.com/@lukas.wuelpern
 
 
 * 1	Planck
-* 1.1	Was ist Planck?
-* 1.2	Warum wurde Planck erschaffen?
-* 1.3	Welche Probleme kann Planck lösen?
+* 1.1	Was ist Planck? 
+* 1.2	Warum wurde Planck erschaffen? **2 Seiten**
+* 1.3	Welche Probleme kann Planck lösen? **3 Seiten**
 * 1.4	Philosophie
-* 1.4.1	Konzinnitismus
-* 1.4.2	Constant Improvement
-* 1.4.3	Sicherheit und Privatsphäre
-* 1.4.4	Nutzerfreundlichkeit
-* 1.4.5	Skeuomorphismus
-* 1.4.6	Transparenz und Open Source
-* 1.4.7	Timing
-* 1.5	Distributed Autonomous Corporation
-* 1.6	Business Model Ansätze
-* 1.6.1	Marktgröße
-* 1.6.2	Distribution
-* 1.6.3	Netzwerkeffekt
-* 1.6.4	Blitzscaling
-* 1.6.5	Product-Market-Fit
-* 1.6.6	Operative Skalierungsmöglichkeiten
-* 1.6.7	Von einer Familie zur Nation
-* 1.7	Transparenz und Open Source
-* 1.8	Liquid Democracy Unternehmensstruktur
-* 1.9	Communication Feeds und Events
-* 1.10	Design (Logo, Werbung, Website, Assembler etc.)
+* 1.4.1	Konzinnitismus 5 Seiten
+* 1.4.2	Constant Improvement 
+* 1.4.3	Sicherheit und Privatsphäre **2 Seiten**
+* 1.4.4	Nutzerfreundlichkeit **1 Seite**
+* 1.4.5	Skeuomorphismus **1 Seite**
+* 1.4.6	Transparenz und Open Source **2 Seiten**
+* 1.4.7	Timing **1 Seite**
+* 1.5	Distributed Autonomous Corporation **3 Seiten**
+* 1.6	Business Model Ansätze 
+* 1.6.1	Marktgröße **1 Seite**
+* 1.6.2	Distribution **1 Seite**
+* 1.6.3	Netzwerkeffekt **2 Seiten**
+* 1.6.4	Blitzscaling **2 Seiten**
+* 1.6.5	Product-Market-Fit **1 Seite**
+* 1.6.6	Operative Skalierungsmöglichkeiten **1 Seite**
+* 1.6.7	Von einer Familie zur Nation **2 Seite**
+* 1.8	Liquid Democracy Unternehmensstruktur **3 Seiten**
+* 1.9	Communication Feeds und Events **1 Seite**
+* 1.10	Design (Logo, Werbung, Website, Assembler etc.) **1 Seite**
 * 2	Iota
 * 2.1	Tangle
 * 2.2	Das Internet der Dinge und das Internet der Gedanken
@@ -41,9 +40,9 @@ https://medium.com/@lukas.wuelpern
 * 2.2.1.9	Mikrotransaktionen
 * 2.2.1.10	Attackenresistenz
 * 2.2.2	Maschinenökonomie und Faire Bezahlung
-* 2.2.2.1	Autonome Bezahlungen
-* 2.2.2.2	Sharing Economy
-* 2.2.2.3	Faire Bezahlung
+* 2.2.2.1	Autonome Bezahlungen **1 Seite**
+* 2.2.2.2	Sharing Economy **2 Seiten**
+* 2.2.2.3	Faire Bezahlung **1 Seite**
 * 2.2.2.4	Smart Home
 * 2.2.2.5	Smart City
 * 2.2.2.6	Standardisierung
