@@ -26,11 +26,11 @@ Inhaltsübersicht:
 - [25. Präferenzutilitarismus](#Präferenzutilitarismus)
 - [26. Effektiver Altruismus](#Effektiver-Altruismus)
 - [27. Longtermismus](#Longtermismus)
-- [28. Konditionaler-Pronatalismus](#Konditionaler-Pronatalismus)
+- [28. Konditionaler Pronatalismus](#Konditionaler-Pronatalismus)
 - [29. Pragmatischer Kontraktualismus](#Pragmatischer-Kontraktualismus)
 - [30. Rechtspositivismus](#Rechtspositivismus)
 - [31. Anti-Autoritarismus](#Anti-Autoritarismus)
-- [32. Meritokratischer-Pragmatismus](#Meritokratischer-Pragmatismus)
+- [32. Meritokratischer Pragmatismus](#Meritokratischer-Pragmatismus)
 - [33. Politischer Konstruktivismus](#Politischer-Konstruktivismus)
 - [34. Konditionaler Pazifismus](#Konditionaler-Pazifismus)
 - [35. Progressivismus](#Progressivismus)
@@ -404,3 +404,133 @@ Inhaltsübersicht:
 ## 42.2.	Autopoiesis
 ## 42.3.	Anarchie und Föderalismus
 ## 42.4.	Ökologie und Arkologien
+
+
+Literatur/Videoverweise:
+### Stoizismus
+"Selbstbetrachtungen" von Marcus Aurelius
+"
+
+
+### Absurdismus
+
+
+### Ludoismus
+
+### Physikalismus
+"Physicalism and Its Discontents" von Carl Gillett und Barry Loewer
+
+
+
+### Superdeterminismus
+
+### Inkompatibilismus
+
+### Mathematizismus
+
+### Mereologischer Nihilismus
+
+### Epistemischer Strukturenrealismus
+
+### Perspektivismus
+
+
+### Universalismus
+
+### Emergentismus
+
+### Funktionalismus
+
+### Funktioneller Realismus
+
+### Computationalismus
+
+### Empirismus
+
+### Kritischer Rationalismus
+
+### Perspektivischer Bayesianismus
+
+### Methodologischer Naturalismus
+
+### Skeptizismus
+
+### Agnostizismus
+
+### Metaethischer Kognitivismus
+
+### Ethischer Subjektivismus
+
+### Welfarismus
+
+### Präferenzutilitarismus
+
+### Effektiver Altruismus
+
+### Longtermismus
+
+### Konditionaler Pronatalismus
+
+### Pragmatischer Kontraktualismus
+
+### Rechtspositivismus
+
+### Anti-Autoritarismus
+
+
+### Meritokratischer Pragmatismus
+
+### Politischer Konstruktivismus
+
+### Konditionaler Pazifismus
+
+### Progressivismus
+
+### Wohlfahrtsliberalismus
+"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama
+
+
+### Futurismus
+
+
+### Neo-Chartalismus
+"Schulden: Die ersten 5000 Jahre" von David Graeber
+"Staatliche Theorie des Geldes" von Georg F. Knapp
+"The Deficit Myth" von Stephanie Kelton
+"Mythos Geldknappheit" von Maurice Höfgen
+"Macroeconomics" von William Mitchell und Randall Wray
+
+### Postkeynesianismus
+"The Crisis of Democratc Capitalism" von Martin Wolf
+"Theory of Monetary Production" von Augusto Graziani
+"Grundlagen einer relevanten Ökonomik" von Heiner Flassbeck
+"Nur Deutschland kann den Euro retten" von Heiner Flassbeck
+"Teuer" von Maurice Höfgen
+"Why Minsky matters" von Randall Wray
+"Stabilizing an unstable economy" von Hyman Minsky
+"John Maynard Keynes" von Hyman Minsky
+"Monetary Economics" von Wynne Godley & Marc Lavoie
+"Debunking economics: The naked emperor dethroned?" von Steve Keen
+"The New Economics: A Manifesto" von Steve Keen
+"A Brief History of Doom" von Richard Vague
+"Die Ökonomie der Zerstörung: Die Geschichte der Wirtschaft im Nationalsozialismus" von Adam Tooze
+"Crashed: Wie zehn Jahre Finanzkrise die Welt verändert haben" von Adam Tooze
+"Shutdown: How Covid Shook the World's Economy" von Adam Tooze
+
+https://www.levyinstitute.org/pubs/wp_837.pdf 
+https://www.cigionline.org/sites/default/files/inet2012lavoie_post-keynesianeconomics.pdf
+https://doi.org/10.1080/01603477.1997.11490146
+https://doi.org/10.1111/pbaf.12249
+https://www.relevante-oekonomik.com/
+
+
+### Dezentraler Kollektivismus
+
+
+### Zivilisatorischer Multiversalismus
+
+
+### Post-Scarcity-Anarchismus
+
+
+
