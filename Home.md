@@ -1,7 +1,7 @@
 Inhaltsübersicht:
 - [Stoizismus](#Stoizismus)
 - [Absurdismus](#Absurdismus)
-- [Zivilisatorischer Multiversalismus](#Zivilisatorischer Multiversalismus)
+- [Zivilisatorischer-Multiversalismus](#Zivilisatorischer-Multiversalismus)
 
 # Stoizismus
 ## 1.1.	Kontrolle
@@ -351,7 +351,7 @@ Inhaltsübersicht:
 ## 40.4.	Technofeudalismus
 ## 40.5.	Kollektiveigentum
 ## 40.6.	Distributed Ledger Technologien
-# Zivilisatorischer Multiversalismus
+# Zivilisatorischer-Multiversalismus
 ## 41.1.	Metaverse
 ## 41.2.	Proof of Unique Identity und Vertrauensmaschinen
 ## 41.3.	Virtuelle Staaten
