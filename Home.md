@@ -41,7 +41,7 @@ Inhaltsübersicht:
 - [40. Dezentraler Kollektivismus](#Dezentraler-Kollektivismus)
 - [41. Zivilisatorischer Multiversalismus](#Zivilisatorischer-Multiversalismus)
 - [42. Post-Scarcity-Anarchismus](#Post-Scarcity-Anarchismus)
-
+- [Verweise](#Verweise)
 
 
 # Stoizismus
@@ -405,7 +405,7 @@ Inhaltsübersicht:
 ## 42.3.	Anarchie und Föderalismus
 ## 42.4.	Ökologie und Arkologien
 
-
+# Verweise
 Literatur/Videoverweise:
 ### Stoizismus
 "Selbstbetrachtungen" von Marcus Aurelius
