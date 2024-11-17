@@ -392,9 +392,10 @@ Inhaltsübersicht:
 ## 40.4.	Technofeudalismus
 ## 40.5.	Kollektiveigentum
 ## 40.6.	Distributed Ledger Technologien
+## 40.7. Vertrauensmaschinen
 # Zivilisatorischer-Multiversalismus
 ## 41.1.	Metaverse
-## 41.2.	Proof of Unique Identity und Vertrauensmaschinen
+## 41.2.	Proof of Unique Identity
 ## 41.3.	Virtuelle Staaten
 ## 41.4.	Liquid Democracy
 ## 41.5.	Multiversalökonomie
