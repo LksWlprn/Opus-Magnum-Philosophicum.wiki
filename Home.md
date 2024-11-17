@@ -1,6 +1,6 @@
 Inhaltsübersicht:
-- [1. Stoizismus](#Stoizismus)
-- [2. Absurdismus](#Absurdismus)
+- [Stoizismus](#Stoizismus)
+- [Absurdismus](#Absurdismus)
 
 
 # 1. Stoizismus
