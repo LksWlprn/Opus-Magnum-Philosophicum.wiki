@@ -408,12 +408,12 @@ Inhaltsübersicht:
 # Verweise
 Literatur/Videoverweise:
 ### Stoizismus
-"Selbstbetrachtungen" von Marcus Aurelius
-"Handbuch der Moral" von Epiktet
-"Lehrgespräche" von Epiktet
-"Briefe an Lucilius" von Seneca
-"The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson
-"The Role Ethics of Epictetus" von Brian Johnson
+"Selbstbetrachtungen" von Marcus Aurelius  
+"Handbuch der Moral" von Epiktet  
+"Lehrgespräche" von Epiktet  
+"Briefe an Lucilius" von Seneca  
+"The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
+"The Role Ethics of Epictetus" von Brian Johnson  
 
 
 ### Absurdismus
@@ -422,7 +422,7 @@ Literatur/Videoverweise:
 ### Ludoismus
 
 ### Physikalismus
-"Physicalism and Its Discontents" von Carl Gillett und Barry Loewer
+"Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
 
 
 
@@ -497,8 +497,8 @@ https://philarchive.org/rec/ZUBWSI
 
 
 ### Meritokratischer Pragmatismus
-"The Aristocracy of Talent" von Adrian Wooldridge
-"The Tyranny of Merit" von Michael Sandel
+"The Aristocracy of Talent" von Adrian Wooldridge  
+"The Tyranny of Merit" von Michael Sandel  
 
 
 
@@ -509,44 +509,44 @@ https://philarchive.org/rec/ZUBWSI
 ### Progressivismus
 
 ### Wohlfahrtsliberalismus
-"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama
+"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama  
 
 
 ### Futurismus
 
 
 ### Neo-Chartalismus
-"Schulden: Die ersten 5000 Jahre" von David Graeber
-"Staatliche Theorie des Geldes" von Georg F. Knapp
-"The Deficit Myth" von Stephanie Kelton
-"Modern Money Theory" von Randell Wray
-"Mythos Geldknappheit" von Maurice Höfgen
-"Geld und Kredit" von Dirk Ehnts
-"Macroeconomics" von William Mitchell und Randall Wray
-"Trade, Development and Foreign Debt" von Michael Hudson
+"Schulden: Die ersten 5000 Jahre" von David Graeber  
+"Staatliche Theorie des Geldes" von Georg F. Knapp  
+"The Deficit Myth" von Stephanie Kelton  
+"Modern Money Theory" von Randell Wray  
+"Mythos Geldknappheit" von Maurice Höfgen  
+"Geld und Kredit" von Dirk Ehnts  
+"Macroeconomics" von William Mitchell und Randall Wray  
+"Trade, Development and Foreign Debt" von Michael Hudson  
 
 ### Postkeynesianismus
-"The Crisis of Democratc Capitalism" von Martin Wolf
-"The Value of Everything" von Mariana Mazzucato
-"Mission Economy" von Mariana Mazzucato
-"Theory of Monetary Production" von Augusto Graziani
-"Grundlagen einer relevanten Ökonomik" von Heiner Flassbeck
-"Nur Deutschland kann den Euro retten" von Heiner Flassbeck
-"Teuer" von Maurice Höfgen
-"Makroökonomik für Betriebswirte" von Michael Paetz
-"Macroeconomics after Kalecki and Keynes" von Eckhard Hein
-"Post-Keynesian Economics" von Marc Lavoie
-"Why Minsky matters" von Randall Wray
-"Stabilizing an unstable economy" von Hyman Minsky
-"John Maynard Keynes" von Hyman Minsky
-"Monetary Economics" von Wynne Godley & Marc Lavoie
-"Debunking economics: The naked emperor dethroned?" von Steve Keen
-"The New Economics: A Manifesto" von Steve Keen
-"A Brief History of Doom" von Richard Vague
-"Reintroducing Macroeconomics" von Steven Cohn
-"Die Ökonomie der Zerstörung: Die Geschichte der Wirtschaft im Nationalsozialismus" von Adam Tooze
-"Crashed: Wie zehn Jahre Finanzkrise die Welt verändert haben" von Adam Tooze
-"Shutdown: How Covid Shook the World's Economy" von Adam Tooze
+"The Crisis of Democratc Capitalism" von Martin Wolf   
+"The Value of Everything" von Mariana Mazzucato   
+"Mission Economy" von Mariana Mazzucato  
+"Theory of Monetary Production" von Augusto Graziani  
+"Grundlagen einer relevanten Ökonomik" von Heiner Flassbeck  
+"Nur Deutschland kann den Euro retten" von Heiner Flassbeck  
+"Teuer" von Maurice Höfgen  
+"Makroökonomik für Betriebswirte" von Michael Paetz  
+"Macroeconomics after Kalecki and Keynes" von Eckhard Hein  
+"Post-Keynesian Economics" von Marc Lavoie  
+"Why Minsky matters" von Randall Wray  
+"Stabilizing an unstable economy" von Hyman Minsky  
+"John Maynard Keynes" von Hyman Minsky  
+"Monetary Economics" von Wynne Godley & Marc Lavoie  
+"Debunking economics: The naked emperor dethroned?" von Steve Keen  
+"The New Economics: A Manifesto" von Steve Keen  
+"A Brief History of Doom" von Richard Vague  
+"Reintroducing Macroeconomics" von Steven Cohn   
+"Die Ökonomie der Zerstörung: Die Geschichte der Wirtschaft im Nationalsozialismus" von Adam Tooze   
+"Crashed: Wie zehn Jahre Finanzkrise die Welt verändert haben" von Adam Tooze   
+"Shutdown: How Covid Shook the World's Economy" von Adam Tooze  
 
 https://www.levyinstitute.org/pubs/wp_837.pdf 
 https://www.cigionline.org/sites/default/files/inet2012lavoie_post-keynesianeconomics.pdf
