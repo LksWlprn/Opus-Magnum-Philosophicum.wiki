@@ -1,5 +1,5 @@
 Inhaltsübersicht:
-- [Stoizismus](#Stoizismus)
+- [Stoizismus](#1. Stoizismus)
 
 
 
