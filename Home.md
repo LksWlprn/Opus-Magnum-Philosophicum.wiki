@@ -1,7 +1,7 @@
 Inhaltsübersicht:
 - [Stoizismus](#Stoizismus)
 - [Absurdismus](#Absurdismus)
-
+- [Zivilisatorischer Multiversalismus](#Zivilisatorischer Multiversalismus)
 
 # Stoizismus
 ## 1.1.	Kontrolle
@@ -30,7 +30,7 @@ Inhaltsübersicht:
 ## 2.1.	Nihilismus, Bindungsangst und Flucht in Hinterwelten
 ## 2.2.	Amor fati
 ## 2.3.	Logotherapie und Existenzanalyse
-# 3.	Ludoismus
+# Ludoismus
 ## 3.1.	Faszination
 ## 3.2.	Fantasie
 ## 3.3.	Nonchalance
@@ -57,7 +57,7 @@ Inhaltsübersicht:
 ## 3.24.	Entwicklungslevel (Erikson, Loevinger, Kohlberg, Spiraldynamik)
 ## 3.25.	Tutorial Guides und Pädagogik (Bindungstheorie)
 ## 3.26.	Fermi-Paradoxon und Kosmosoziologie
-# 4.	Physikalismus
+# Physikalismus
 ## 4.1.	First-Principle Thinking
 ## 4.2.	Klassische Mechanik
 ## 4.3.	Strömungslehre
@@ -78,13 +78,13 @@ Inhaltsübersicht:
 ## 4.18.	Festkörperphysik
 ## 4.19.	Quantenchemie und Nanophysik
 ## 4.20.	Quanten Computing
-# 5.	Superdeterminismus
+# Superdeterminismus
 ## 5.1.	Quantenradierer
 ## 5.2.	Quantenverschränkung
 ## 5.3.	ER=EPR
 ## 5.4.	Bells Theorem und Statistische Unabhängigkeit
 ## 5.5.	Lokale verborgene Variablen
-# 6.	Inkompatibilismus
+# Inkompatibilismus
 ## 6.1.	Freier Wille und Rechnerische Irreduzierbarkeit
 ## 6.2.	Kompatibilismus und Kontrolle
 ## 6.3.	Neurobiologie des freien Willens
@@ -92,7 +92,7 @@ Inhaltsübersicht:
 ## 6.5.	Hass
 ## 6.6.	Verantwortung und Frankfurt Gegenbeispiele zum Inkompatibilismus
 ## 6.7.	Konditionierung statt Bestrafung
-# 7.	Mathematizismus
+# Mathematizismus
 ## 7.1.	Formale Logik und Metamathematik
 ## 7.2.	Quantorenlogiken
 ## 7.3.	Russells Paradoxon und Gödels Unvollständigkeitssatz
@@ -100,16 +100,16 @@ Inhaltsübersicht:
 ## 7.5.	Platonischer Realismus
 ## 7.6.	Kosmogonie
 ## 7.7.	Hypergraphen Dynamik
-# 8.	Mereologischer Nihilismus
-# 9.	Epistemischer Strukturenrealismus
+# Mereologischer Nihilismus
+# Epistemischer Strukturenrealismus
 ## 9.1.	Epistemologie
 ## 9.2.	Ontologie
-# 10.	Perspektivismus
+# Perspektivismus
 ## 10.1.	Klassisches Relativitätsprinzip
 ## 10.2.	Quantenmechanischer Perspektivismus
 ## 10.3.	Sleeping Beauty Paradoxon
 ## 10.4.	Realität ist abhängig von den Eigenschaften der Beobachter (Knuth-Bendix Komplettierung als Kollaps der Wellenfunktion)
-# 11.	Universalismus
+# Universalismus
 ## 11.1.	Eternalismus
 ## 11.2.	Universalien und Partikularitäten
 ## 11.3.	Typen und Token (Identitätstheorie)
@@ -121,7 +121,7 @@ Inhaltsübersicht:
 ## 11.9.	Wahrscheinlichkeitsargument für den Universalismus
 ## 11.10.	Anthropisches Prinzip
 ## 11.11.	Bindungsproblem und verstreute Gehirne
-# 12.	Emergentismus
+# Emergentismus
 ## 12.1.	Informationstheorie
 ## 12.2.	Chemie
 ## 12.3.	Biologie und Evolution
@@ -130,7 +130,7 @@ Inhaltsübersicht:
 ## 12.6.	Schwarmintelligenz
 ## 12.7.	Wirtschaft
 ## 12.8.	Der menschliche Superorganismus
-# 13.	Funktionalismus
+# Funktionalismus
 ## 13.1.	Substitutionsexperiment
 ## 13.2.	Epiphänomenalismus
 ## 13.3.	Qualia-Eliminativismus
@@ -139,11 +139,11 @@ Inhaltsübersicht:
 ## 13.6.	Funktionelle Qualia
 ## 13.7.	P-Zombie Unmöglichkeit
 ## 13.8.	Bewusstsein, Sprache und bikamerale Psyche
-# 14.	Funktioneller Realismus
+# Funktioneller Realismus
 ## 14.1.	Direkter Realismus
 ## 14.2.	Kritischer Realismus
 ## 14.3.	Funktioneller Realismus
-# 15.	Computationalismus
+# Computationalismus
 ## 15.1.	Informatik (Turing Maschinen)
 ## 15.2.	Automatentheorie
 ## 15.3.	Netzwerke
@@ -151,7 +151,7 @@ Inhaltsübersicht:
 ## 15.5.	Künstliche Intelligenz
 ## 15.6.	Chinesisches Zimmer
 ## 15.7.	HTM Theorie
-# 16.	Empirismus
+# Empirismus
 ## 16.1.	Probabilistische Rechtfertigung empirischer Urteile
 ## 16.2.	Induktionsproblem
 ## 16.3.	Nativismus
@@ -159,20 +159,20 @@ Inhaltsübersicht:
 ## 16.5.	Münchhausen-Trilemma
 ## 16.6.	Grue
 ## 16.7.	Pragmatismus (Nützlichkeit)
-# 17.	Kritischer Rationalismus
+# Kritischer Rationalismus
 ## 17.1.	Überwindung des Induktionsproblems
 ## 17.2.	Fallibilismus und Falsifikationismus
 ## 17.3.	Kreativität und Gettier-Probleme
 ## 17.4.	Per Anhalter durch die Galaxis
-# 18.	Perspektivischer Bayesianismus
+# Perspektivischer Bayesianismus
 ## 18.1.	Frequentismus
 ## 18.2.	Objektiver Bayesianismus
 ## 18.3.	Subjektiver Bayesianismus
 ## 18.4.	Perspektivischer Bayesianismus
-# 19.	Methodologischer Naturalismus
+# Methodologischer Naturalismus
 ## 19.1.	Übernatürliches (Astrologie, Geister, Magie, Psychedelika etc.)
 ## 19.2.	Ethischer Naturalismus
-# 20.	Skeptizismus
+# Skeptizismus
 ## 20.1.	Zweifeln und Meinungsenthaltung
 ## 20.2.	Descartes Meditationen (Cogito Ergo Sum)
 ## 20.3.	Gehirn im Tank, Simulationshypothese und das Phaneron
@@ -184,32 +184,32 @@ Inhaltsübersicht:
 ## 20.9.	Echokammern und Ideenlabore
 ## 20.10.	Pseudowissenschaft (Demarkationsproblem)
 ## 20.11.	Verschwörungstheorien
-# 21.	Agnostizismus
+# Agnostizismus
 ## 21.1.	Theismus, Atheismus und Agnostizismus
 ## 21.2.	Argumente für und gegen Gottes Existenz
 ## 21.3.	Religion als Bewältigungsmechanismus (Terror-Management Theorie)
 ## 21.4.	Projektionstheorie
 ## 21.5.	Fanatismus und religiöse Grausamkeiten
-# 22.	Metaethischer Kognitivismus
+# Metaethischer Kognitivismus
 ## 22.1.	Humes Gesetz
 ## 22.2.	Metatethischer Relativismus
 ## 22.3.	Moralischer Realismus
 ## 22.4.	Moralischer Anti-Realismus
 ## 22.5.	Emotivismus
-# 23.	Ethischer Subjektivismus
+# Ethischer Subjektivismus
 ## 23.1.	Kopenhagener Deutung der Ethik
 ## 23.2.	Ideal Observer Theorie
 ## 23.3.	Prinzip vom perfekten Verständnis
 ## 23.4.	Wahrheit und Intelligenz in der Ethik
 ## 23.5.	Empathie in der Ethik
-# 24.	Welfarismus
+# Welfarismus
 ## 24.1.	Hedonistische Tretmühle
 ## 24.2.	Utility Monster
 ## 24.3.	Trolley-Probleme und verwandte Probleme
 ## 24.4.	Messung von Zufriedenheit
 ## 24.5.	Mikroökonomische Entscheidungstheorie
 ## 24.6.	Prospekt Theorie
-# 25.	Präferenzutilitarismus
+# Präferenzutilitarismus
 ## 25.1.	Konsequentialismus vs. Deontologie
 ## 25.2.	Argumente für und gegen den Utilitarismus
 ## 25.3.	Unnötiges Leid (negativer Utilitarismus und Prioritarismus)
@@ -221,34 +221,34 @@ Inhaltsübersicht:
 ## 25.9.	Entwicklungspolitik
 ## 25.10.	Transparente Tragödien
 ## 25.11.	Veganismus
-# 26.	Effektiver Altruismus
+# Effektiver Altruismus
 ## 26.1.	Wohltätigkeitsorganisationen und Philanthropie
 ## 26.2.	Globale Gesundheit und WHO
 ## 26.3.	Systemische Transformationen
 ## 26.4.	Selbstbestimmungstheorie
 ## 26.5.	Index der menschlichen Entwicklung, Gini-Koeffizient und Gatsby-Kurve
-# 27.	Longtermismus
+# Longtermismus
 ## 27.1.	Nachhaltigkeit und Klimawandel
 ## 27.2.	Existenzielle Risiken
 ## 27.3.	Durchschnittsutilitarismus (Absurd Conclusion)
 ## 27.4.	Totaler Utilitarismus (Repugnant Conclusion)
 ## 27.5.	Innovation und Systemdiversifikation
 ## 27.6.	AI Alignment und ethischer Fortschritt
-# 28.	Konditionaler Pronatalismus
+# Konditionaler Pronatalismus
 ## 28.1.	Demografischer Wandel und Bevölkerungspolitik
 ## 28.2.	Anti-Natalismus
 ## 28.3.	Überwindung des Paradoxons künftiger Individuen (Nicht-Identitätsproblem)
 ## 28.4.	Nozicks Erlebnismaschine
 ## 28.5.	Lebenswertheit
 ## 28.6.	Planetare Tragfähigkeit und Nachhaltigkeit
-# 29.	Pragmatischer Kontraktualismus
+# Pragmatischer Kontraktualismus
 ## 29.1.	Verträge
 ## 29.2.	Kollektive Ideale
 ## 29.3.	Rawlsianismus und Schleier des Nichtwissens
 ## 29.4.	Schleier des Allwissens
 ## 29.5.	Flexibilität und Stabilität
 ## 29.6.	Verfassung
-# 30.	Rechtspositivismus
+# Rechtspositivismus
 ## 30.1.	Steuer- und Regelsysteme
 ## 30.2.	Primäre und sekundäre Regeln
 ## 30.3.	Machtsysteme und Überwachung
@@ -257,7 +257,7 @@ Inhaltsübersicht:
 ## 30.6.	Strafrecht
 ## 30.7.	Patentrecht
 ## 30.8.	Arbeitsrecht, Wettbewerbsverbot und Gewerkschaften
-# 31.	Anti-Autoritarismus
+# Anti-Autoritarismus
 ## 31.1.	Gehorsam und Loyalität
 ## 31.2.	Integrität
 ## 31.3.	Overton-Fenster und Schweigespirale
@@ -265,7 +265,7 @@ Inhaltsübersicht:
 ## 31.5.	Überwachung und Unterwachung
 ## 31.6.	Kryptografie und Cybersecurity
 ## 31.7.	Hacking
-# 32.	Meritokratischer Pragmatismus
+# Meritokratischer Pragmatismus
 ## 32.1.	Leistungsprinzip
 ## 32.2.	Kapitalistisches Manifest
 ## 32.3.	Bürokratie, Bullshit-Jobs und Rent-Seeking
@@ -273,7 +273,7 @@ Inhaltsübersicht:
 ## 32.5.	Machiavellismus
 ## 32.6.	48 Gesetze der Macht
 ## 32.7.	36 Strategeme
-# 33.	Politischer Konstruktivismus
+# Politischer Konstruktivismus
 ## 33.1.	Geopolitik
 ## 33.2.	Soziale Strukturen definieren internationale Beziehungen
 ## 33.3.	Bancor-System und Bretton-Woods-System
@@ -284,20 +284,20 @@ Inhaltsübersicht:
 ## 33.8.	Währungsunionen und die goldene Regel
 ## 33.9.	Migration
 ## 33.10.	Kapitalmärkte und Trading
-# 34.	Konditionaler Pazifismus
+# Konditionaler Pazifismus
 ## 34.1.	Kosmopolitismus
 ## 34.2.	Gerechte Kriege
 ## 34.3.	Erbfeindschaften, Gruppenschulden und Schuldenjubeljahre
 ## 34.4.	Globalisierung
 ## 34.5.	Bündnisse und Blockbildung
 ## 34.6.	Global Governance
-# 35.	Progressivismus
+# Progressivismus
 ## 35.1.	Aufklärung und Wohlstand
 ## 35.2.	Wissenschaftliche Entwicklung
 ## 35.3.	Technologische Entwicklung
 ## 35.4.	Wirtschaftliche Entwicklung
 ## 35.5.	Ethische Entwicklung
-# 36.	Wohlfahrtsliberalismus
+# Wohlfahrtsliberalismus
 ## 36.1.	Meinungsfreiheit
 ## 36.2.	Demokratie
 ## 36.3.	Sozialwahltheorie
@@ -315,7 +315,7 @@ Inhaltsübersicht:
 ## 36.15.	4-Tage Woche und Lohnstückkosten
 ## 36.16.	Bedingungsloses Grundeinkommen
 ## 36.17.	Georgismus
-# 37.	Futurismus
+# Futurismus
 ## 37.1.	Innovationstheorie (Disruptionen) und Innovationsdiffusion
 ## 37.2.	Megatrends
 ## 37.3.	Weltordnungszyklen nach Dalio
@@ -332,32 +332,32 @@ Inhaltsübersicht:
 ## 37.14.	Metakrise (Moloch)
 ## 37.15.	Prognosemärkte
 ## 37.16.	Raumfahrt und Astropolitik
-# 38.	Neo-Chartalismus
+# Neo-Chartalismus
 ## 38.1.	Tauschhandelsmythos
 ## 38.2.	Kredit und Schulden
 ## 38.3.	Monetärer Zirkulationismus und das Bankensystem
 ## 38.4.	Modern Monetary Theory und Geld- und Finanzpolitik
 ## 38.5.	Jobgarantie
-# 39.	Postkeynesianismus
+# Postkeynesianismus
 ## 39.1.	Sektorale Finanzierungssalden
 ## 39.2.	Stock-Flow konsistente Modellierung
 ## 39.3.	Schumpeters Theorie wirtschaftlicher Entwicklung
 ## 39.4.	Instabilität nach Minsky (Öffentliche vs. Private Verschuldung)
 ## 39.5.	Chaotische Makrodynamik nach Keen und Goodwin
-40.	Dezentraler Kollektivismus
+# Dezentraler Kollektivismus
 ## 40.1.	Tragödie der Allmende
 ## 40.2.	Komödie der Allmende
 ## 40.3.	Sharing Economy
 ## 40.4.	Technofeudalismus
 ## 40.5.	Kollektiveigentum
 ## 40.6.	Distributed Ledger Technologien
-# 41.	Zivilisatorischer Multiversalismus
+# Zivilisatorischer Multiversalismus
 ## 41.1.	Metaverse
 ## 41.2.	Proof of Unique Identity und Vertrauensmaschinen
 ## 41.3.	Virtuelle Staaten
 ## 41.4.	Liquid Democracy
 ## 41.5.	Multiversalökonomie
-# 42.	Post-Scarcity-Anarchismus
+# Post-Scarcity-Anarchismus
 ## 42.1.	Überflussgesellschaft
 ## 42.2.	Autopoiesis
 ## 42.3.	Anarchie und Föderalismus
