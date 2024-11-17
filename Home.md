@@ -3,7 +3,7 @@ Inhaltsübersicht:
 - [Absurdismus](#Absurdismus)
 
 
-# 1. Stoizismus
+# Stoizismus
 ## 1.1.	Kontrolle
 ## 1.2.	Das Hier und Jetzt
 ## 1.3.	Urteile und Hypnotismus
@@ -26,7 +26,7 @@ Inhaltsübersicht:
 ## 1.20.	Katharsis
 ## 1.21.	Kognitive Distanzierung
 ## 1.22.	Psychopragmatische Rollenethik (Archetypen)
-# 2.	Absurdismus
+# Absurdismus
 ## 2.1.	Nihilismus, Bindungsangst und Flucht in Hinterwelten
 ## 2.2.	Amor fati
 ## 2.3.	Logotherapie und Existenzanalyse
