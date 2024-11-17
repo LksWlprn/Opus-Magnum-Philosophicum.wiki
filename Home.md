@@ -417,10 +417,10 @@ Literatur/Videoverweise:
 
 
 ### Absurdismus
-"Der Mythos des Sisyphos" von Albert Camus
-"Also sprach Zarathustra" von Friedrich Nietzsche
-"Jenseits von Gut und Böse" von Friedrich Nietzsche
-"Zur Genealogie der Moral" von Friedrich Nietzsche
+"Der Mythos des Sisyphos" von Albert Camus  
+"Also sprach Zarathustra" von Friedrich Nietzsche  
+"Jenseits von Gut und Böse" von Friedrich Nietzsche  
+"Zur Genealogie der Moral" von Friedrich Nietzsche  
 
 
 ### Ludoismus
@@ -513,10 +513,10 @@ https://philarchive.org/rec/ZUBWSI
 ### Progressivismus
 
 ### Wohlfahrtsliberalismus
-"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama  
-"The Freedom Paradox" von Clive Hamilton
-"Die Idee der Gerechtigkeit" von Amartya Sen
-"Collective Choice and Social Welfare" von Amartya Sen 
+"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama    
+"The Freedom Paradox" von Clive Hamilton  
+"Die Idee der Gerechtigkeit" von Amartya Sen  
+"Collective Choice and Social Welfare" von Amartya Sen  
 
 
 ### Futurismus
@@ -569,7 +569,7 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 
 
 ### Post-Scarcity-Anarchismus
-"Post-Scarcity Anarchism" von Murray Bookchin
+"Post-Scarcity Anarchism" von Murray Bookchin  
 
 https://www.youtube.com/watch?v=gsl-GBEZ-_Y 
 https://www.youtube.com/watch?v=TqKQ94DtS54
