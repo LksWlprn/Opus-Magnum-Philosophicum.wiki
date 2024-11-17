@@ -1,7 +1,47 @@
 Inhaltsübersicht:
 - [Stoizismus](#Stoizismus)
-- [Absurdismus](#Absurdismus)
+- [Ludoismus](#Ludoismus)
+- [Physikalismus](#Physikalismus)
+- [Superdeterminismus](#Superdeterminismus)
+- [Inkompatibilismus](#Inkompatibilismus)
+- [Mathematizismus](#Mathematizismus)
+- [Mereologischer-Nihilismus](#Mereologischer-Nihilismus)
+- [Epistemischer-Strukturenrealismus](#Epistemischer-Strukturenrealismus)
+- [Perspektivismus](#Perspektivismus)
+- [Universalismus](#Universalismus)
+- [Emergentismus](#Emergentismus)
+- [Funktionalismus](#Funktionalismus)
+- [Funktioneller-Realismus](#Funktioneller-Realismus)
+- [Computationalismus](#Computationalismus)
+- [Empirismus](#Empirismus)
+- [Kritischer-Rationalismus](#Kritischer-Rationalismus)
+- [Perspektivischer-Bayesianismus](#Perspektivischer-Bayesianismus)
+- [Methodologischer-Naturalismus](#Methodologischer-Naturalismus)
+- [Skeptizismus](#Skeptizismus)
+- [Agnostizismus](#Agnostizismus)
+- [Metaethischer-Kognitivismus](#Metaethischer-Kognitivismus)
+- [Ethischer-Subjektivismus](#Ethischer-Subjektivismus)
+- [Welfarismus](#Welfarismus)
+- [Präferenzutilitarismus](#Präferenzutilitarismus)
+- [Effektiver-Altruismus](#Effektiver-Altruismus)
+- [Longtermismus](#Longtermismus)
+- [Konditionaler-Pronatalismus](#Konditionaler-Pronatalismus)
+- [Pragmatischer-Kontraktualismus](#Pragmatischer-Kontraktualismus)
+- [Rechtspositivismus](#Rechtspositivismus)
+- [Anti-Autoritarismus](#Anti-Autoritarismus)
+- [Meritokratischer-Pragmatismus](#Meritokratischer-Pragmatismus)
+- [Politischer-Konstruktivismus](#Politischer-Konstruktivismus)
+- [Konditionaler-Pazifismus](#Konditionaler-Pazifismus)
+- [Progressivismus](#Progressivismus)
+- [Wohlfahrtsliberalismus](#Wohlfahrtsliberalismus)
+- [Futurismus](#Futurismus)
+- [Neo-Chartalismus](#Neo-Chartalismus)
+- [Postkeynesianismus](#Postkeynesianismus)
+- [Dezentraler-Kollektivismus](#Dezentraler-Kollektivismus)
 - [Zivilisatorischer-Multiversalismus](#Zivilisatorischer-Multiversalismus)
+- [Post-Scarcity-Anarchismus](#Post-Scarcity-Anarchismus)
+
+
 
 # Stoizismus
 ## 1.1.	Kontrolle
@@ -100,8 +140,8 @@ Inhaltsübersicht:
 ## 7.5.	Platonischer Realismus
 ## 7.6.	Kosmogonie
 ## 7.7.	Hypergraphen Dynamik
-# Mereologischer Nihilismus
-# Epistemischer Strukturenrealismus
+# Mereologischer-Nihilismus
+# Epistemischer-Strukturenrealismus
 ## 9.1.	Epistemologie
 ## 9.2.	Ontologie
 # Perspektivismus
@@ -139,7 +179,7 @@ Inhaltsübersicht:
 ## 13.6.	Funktionelle Qualia
 ## 13.7.	P-Zombie Unmöglichkeit
 ## 13.8.	Bewusstsein, Sprache und bikamerale Psyche
-# Funktioneller Realismus
+# Funktioneller-Realismus
 ## 14.1.	Direkter Realismus
 ## 14.2.	Kritischer Realismus
 ## 14.3.	Funktioneller Realismus
@@ -159,17 +199,17 @@ Inhaltsübersicht:
 ## 16.5.	Münchhausen-Trilemma
 ## 16.6.	Grue
 ## 16.7.	Pragmatismus (Nützlichkeit)
-# Kritischer Rationalismus
+# Kritischer-Rationalismus
 ## 17.1.	Überwindung des Induktionsproblems
 ## 17.2.	Fallibilismus und Falsifikationismus
 ## 17.3.	Kreativität und Gettier-Probleme
 ## 17.4.	Per Anhalter durch die Galaxis
-# Perspektivischer Bayesianismus
+# Perspektivischer-Bayesianismus
 ## 18.1.	Frequentismus
 ## 18.2.	Objektiver Bayesianismus
 ## 18.3.	Subjektiver Bayesianismus
 ## 18.4.	Perspektivischer Bayesianismus
-# Methodologischer Naturalismus
+# Methodologischer-Naturalismus
 ## 19.1.	Übernatürliches (Astrologie, Geister, Magie, Psychedelika etc.)
 ## 19.2.	Ethischer Naturalismus
 # Skeptizismus
@@ -190,13 +230,13 @@ Inhaltsübersicht:
 ## 21.3.	Religion als Bewältigungsmechanismus (Terror-Management Theorie)
 ## 21.4.	Projektionstheorie
 ## 21.5.	Fanatismus und religiöse Grausamkeiten
-# Metaethischer Kognitivismus
+# Metaethischer-Kognitivismus
 ## 22.1.	Humes Gesetz
 ## 22.2.	Metatethischer Relativismus
 ## 22.3.	Moralischer Realismus
 ## 22.4.	Moralischer Anti-Realismus
 ## 22.5.	Emotivismus
-# Ethischer Subjektivismus
+# Ethischer-Subjektivismus
 ## 23.1.	Kopenhagener Deutung der Ethik
 ## 23.2.	Ideal Observer Theorie
 ## 23.3.	Prinzip vom perfekten Verständnis
@@ -221,7 +261,7 @@ Inhaltsübersicht:
 ## 25.9.	Entwicklungspolitik
 ## 25.10.	Transparente Tragödien
 ## 25.11.	Veganismus
-# Effektiver Altruismus
+# Effektiver-Altruismus
 ## 26.1.	Wohltätigkeitsorganisationen und Philanthropie
 ## 26.2.	Globale Gesundheit und WHO
 ## 26.3.	Systemische Transformationen
@@ -234,14 +274,14 @@ Inhaltsübersicht:
 ## 27.4.	Totaler Utilitarismus (Repugnant Conclusion)
 ## 27.5.	Innovation und Systemdiversifikation
 ## 27.6.	AI Alignment und ethischer Fortschritt
-# Konditionaler Pronatalismus
+# Konditionaler-Pronatalismus
 ## 28.1.	Demografischer Wandel und Bevölkerungspolitik
 ## 28.2.	Anti-Natalismus
 ## 28.3.	Überwindung des Paradoxons künftiger Individuen (Nicht-Identitätsproblem)
 ## 28.4.	Nozicks Erlebnismaschine
 ## 28.5.	Lebenswertheit
 ## 28.6.	Planetare Tragfähigkeit und Nachhaltigkeit
-# Pragmatischer Kontraktualismus
+# Pragmatischer-Kontraktualismus
 ## 29.1.	Verträge
 ## 29.2.	Kollektive Ideale
 ## 29.3.	Rawlsianismus und Schleier des Nichtwissens
@@ -265,7 +305,7 @@ Inhaltsübersicht:
 ## 31.5.	Überwachung und Unterwachung
 ## 31.6.	Kryptografie und Cybersecurity
 ## 31.7.	Hacking
-# Meritokratischer Pragmatismus
+# Meritokratischer-Pragmatismus
 ## 32.1.	Leistungsprinzip
 ## 32.2.	Kapitalistisches Manifest
 ## 32.3.	Bürokratie, Bullshit-Jobs und Rent-Seeking
@@ -273,7 +313,7 @@ Inhaltsübersicht:
 ## 32.5.	Machiavellismus
 ## 32.6.	48 Gesetze der Macht
 ## 32.7.	36 Strategeme
-# Politischer Konstruktivismus
+# Politischer-Konstruktivismus
 ## 33.1.	Geopolitik
 ## 33.2.	Soziale Strukturen definieren internationale Beziehungen
 ## 33.3.	Bancor-System und Bretton-Woods-System
@@ -284,7 +324,7 @@ Inhaltsübersicht:
 ## 33.8.	Währungsunionen und die goldene Regel
 ## 33.9.	Migration
 ## 33.10.	Kapitalmärkte und Trading
-# Konditionaler Pazifismus
+# Konditionaler-Pazifismus
 ## 34.1.	Kosmopolitismus
 ## 34.2.	Gerechte Kriege
 ## 34.3.	Erbfeindschaften, Gruppenschulden und Schuldenjubeljahre
@@ -344,7 +384,7 @@ Inhaltsübersicht:
 ## 39.3.	Schumpeters Theorie wirtschaftlicher Entwicklung
 ## 39.4.	Instabilität nach Minsky (Öffentliche vs. Private Verschuldung)
 ## 39.5.	Chaotische Makrodynamik nach Keen und Goodwin
-# Dezentraler Kollektivismus
+# Dezentraler-Kollektivismus
 ## 40.1.	Tragödie der Allmende
 ## 40.2.	Komödie der Allmende
 ## 40.3.	Sharing Economy
