@@ -489,6 +489,8 @@ https://philpapers.org/rec/ZUBNAE
 
 ### Physikalismus
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
+"Feynman Lectures" von Richard Feynman
+
 
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 
@@ -797,10 +799,13 @@ https://www.jstor.org/stable/23557456
 "Development as Freedom" von Amartya Sen  
 "Freiheit für alle" von Richard David Precht  
 "Das Ende der Massenarbeitslosigkeit" von Heiner Flassbeck  
+"The Race between Education and Technology" von Goldin und Katz   
 "Men without Work" von Nicholas Eberstadt  
-
+"The Ethics and Economics of the Basic Income Guarantee" von Karl Widerquist  
 
 https://philpapers.org/rec/SACCAI   
+https://www.nber.org/papers/w32255  
+
 
 ### Futurismus
 
