@@ -468,9 +468,12 @@ https://philarchive.org/rec/ZUBOST
 ### Funktionalismus
 
 "The Conscious Mind" von David Chalmers  
-"
+"Cognitive Science" von Kolak, Hirstein, Mandik und Waskan  
+"Sweet Dreams" von Daniel Dennett  
+"Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
+"Die Physik des Bewusstseins" von Michio Kaku
 
-
+https://plato.stanford.edu/entries/functionalism/  
 https://philarchive.org/rec/ZUBTAA
 https://philarchive.org/rec/ZUBWIA
 
@@ -478,7 +481,9 @@ https://philarchive.org/rec/ZUBWIA
 
 ### Computationalismus
 
-
+"Society of Mind" von Marvin Minsky   
+"On Intelligence" von Jeff Hawkins   
+"A thousand Brains" von Jeff Hawkins  
 
 
 ### Empirismus
