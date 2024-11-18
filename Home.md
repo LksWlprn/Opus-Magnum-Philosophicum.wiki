@@ -27,7 +27,7 @@ Inhaltsübersicht:
 - [26. Effektiver Altruismus](#Effektiver-Altruismus)
 - [27. Longtermismus](#Longtermismus)
 - [28. Konditionaler Pronatalismus](#Konditionaler-Pronatalismus)
-- [29. Pragmatischer Kontraktualismus](#Pragmatischer-Kontraktualismus)
+- [29. Pragmatischer Kontraktarianismus](#Pragmatischer-Kontraktarianismus)
 - [30. Rechtspositivismus](#Rechtspositivismus)
 - [31. Anti-Autoritarismus](#Anti-Autoritarismus)
 - [32. Meritokratischer Pragmatismus](#Meritokratischer-Pragmatismus)
@@ -282,7 +282,7 @@ Inhaltsübersicht:
 ## 28.4.	Nozicks Erlebnismaschine
 ## 28.5.	Lebenswertheit
 ## 28.6.	Planetare Tragfähigkeit und Nachhaltigkeit
-# Pragmatischer-Kontraktualismus
+# Pragmatischer-Kontraktarianismus
 ## 29.1.	Verträge
 ## 29.2.	Kollektive Ideale
 ## 29.3.	Rawlsianismus und Schleier des Nichtwissens
@@ -345,7 +345,7 @@ Inhaltsübersicht:
 ## 36.4.	Auswahlparadoxon
 ## 36.5.	Paradoxon des Liberalismus
 ## 36.6.	Befähigungsansatz
-## 36.7.	Wettbewerb
+## 36.7.	Wettbewerb und Konsumismus
 ## 36.8.	Marktversagen (Theorie des Zweitbesten)
 ## 36.9.	Steuern und soziale Ungleichheit
 ## 36.10.	Soziale Sicherung (Bürgergeld) und Sozialversicherungen
@@ -607,9 +607,15 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 
 ### Konditionaler Pronatalismus
 
-### Pragmatischer Kontraktualismus
+### Pragmatischer Kontraktarianismus
 
+"Leviathan" von Thomas Hobbes  
+"Of the Original Contract" von David Hume  
 "Theorie der Gerechtigkeit" von John Rawls  
+
+https://plato.stanford.edu/entries/contractarianism/  
+https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/13679/Sachs_2016_PAS_Contractarianism_AAM.pdf;jsessionid=928554C7BAFD0967343FF98476C9ADE0  
+https://philpapers.org/rec/SACCRO-3  
 
 ### Rechtspositivismus
 
@@ -619,15 +625,16 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 ### Meritokratischer Pragmatismus
 "The Aristocracy of Talent" von Adrian Wooldridge  
 "The Tyranny of Merit" von Michael Sandel  
+"Meritocracy and Economic Inequality" von Arrow, Bowels und Durlauf   
 "Zero to One" von Peter Thiel  
 
-
+https://plato.stanford.edu/entries/meritocracy/  
 
 ### Politischer Konstruktivismus
 
 ### Kontingenter Pazifismus
-"The Ethics of War" von Bertrand Russell
-"Contingent Pacifism: Revisiting Just War Theory" von Larry May
+"The Ethics of War" von Bertrand Russell  
+"Contingent Pacifism: Revisiting Just War Theory" von Larry May  
 
 https://www.jstor.org/stable/41204635  
 https://doi.org/10.1007/s10982-020-09390-7  
@@ -644,7 +651,12 @@ https://www.jstor.org/stable/23557456
 "Die Idee der Gerechtigkeit" von Amartya Sen  
 "Collective Choice and Social Welfare" von Amartya Sen  
 
+"Freiheit für alle" von Richard David Precht  
+"Das Ende der Massenarbeitslosigkeit" von Heiner Flassbeck  
 
+
+
+https://philpapers.org/rec/SACCAI   
 
 ### Futurismus
 
