@@ -555,11 +555,15 @@ https://www.youtube.com/watch?v=5LWQPGjAs3M
 
 ### Epistemischer Strukturenrealismus
 
+https://link.springer.com/book/10.1007/978-94-007-2579-9  
+https://link.springer.com/book/10.1007/978-3-319-04199-5  
+
 ### Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
 
-https://writings.stephenwolfram.com/2023/12/observer-theory/  
+https://link.springer.com/article/10.1007/s10701-024-00769-3  
+https://writings.stephenwolfram.com/2023/12/observer-theory/    
 https://bunchberry.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453  
 
 
@@ -591,6 +595,7 @@ https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
 "Der Ursprung des Bewusstseins durch den Zusammenbruch der bikameralen Psyche" von Julian Jaynes  
 
+https://link.springer.com/book/10.1007/978-1-4471-5125-8  
 https://plato.stanford.edu/entries/functionalism/   
 https://plato.stanford.edu/entries/qualia/   
 https://plato.stanford.edu/entries/qualia-inverted/  
