@@ -512,7 +512,7 @@ https://philarchive.org/rec/ZUBTPN
 
 
 "Demon-Haunted World" von Carl Sagan  
-
+"Manufacturing Consent" von Noam Chomsky   
 
 
 ### Agnostizismus
@@ -534,6 +534,14 @@ https://philarchive.org/rec/ARNMAW
 https://philarchive.org/rec/ZUBWSI
 
 ### Welfarismus
+
+
+"Microeconomics - An Intuitive Approach with Calculus" von Thomas Nechyba  
+"Factfulness" von Hans Rosling   
+
+
+https://ourworldindata.org/ 
+
 
 ### Präferenzutilitarismus
 
@@ -572,6 +580,7 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 ### Meritokratischer Pragmatismus
 "The Aristocracy of Talent" von Adrian Wooldridge  
 "The Tyranny of Merit" von Michael Sandel  
+"Zero to One" von Peter Thiel  
 
 
 
@@ -582,7 +591,9 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 ### Progressivismus
 
 ### Wohlfahrtsliberalismus
-"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama    
+"Free Speech  A History from Socrates to Social Media" von Jacob Mchangama   
+"Basic Economics - A Common Sense Guide" von Thomas Sowell  
+"The Crisis of Democratic Capitalism" von Martin Wolf    
 "The Paradox of Choice" von Barry Schwartz  
 "Die Idee der Gerechtigkeit" von Amartya Sen  
 "Collective Choice and Social Welfare" von Amartya Sen  
@@ -618,7 +629,6 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 "Trade, Development and Foreign Debt" von Michael Hudson  
 
 ### Postkeynesianismus
-"The Crisis of Democratc Capitalism" von Martin Wolf   
 "The Value of Everything" von Mariana Mazzucato   
 "Mission Economy" von Mariana Mazzucato  
 "Theory of Monetary Production" von Augusto Graziani  
@@ -634,11 +644,13 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 "Monetary Economics" von Wynne Godley & Marc Lavoie  
 "Debunking economics: The naked emperor dethroned?" von Steve Keen  
 "The New Economics: A Manifesto" von Steve Keen  
+"Chaotic Economic Dynamics" von Richard Goodwin  
 "A Brief History of Doom" von Richard Vague  
 "Reintroducing Macroeconomics" von Steven Cohn   
 "Die Ökonomie der Zerstörung: Die Geschichte der Wirtschaft im Nationalsozialismus" von Adam Tooze   
 "Crashed: Wie zehn Jahre Finanzkrise die Welt verändert haben" von Adam Tooze   
 "Shutdown: How Covid Shook the World's Economy" von Adam Tooze  
+"Narrative Economics" von Robert Shiller   
 
 https://www.levyinstitute.org/pubs/wp_837.pdf 
 https://www.cigionline.org/sites/default/files/inet2012lavoie_post-keynesianeconomics.pdf
