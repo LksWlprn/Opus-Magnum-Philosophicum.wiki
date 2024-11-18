@@ -264,12 +264,14 @@ Inhaltsübersicht:
 ### Axiologischer Beweis
 ### Das Problem des Bösen
 ### Wissenschaftliche Unvereinbarkeit
+### Unwirksamkeit von Gebeten
 ### Widersprüche in den göttlichen Eigenschaften
-### Argument des kulturellen Einflusses
-### Widersprüchlichkeit verschiedener Religionen
+### Argument des kulturellen Einflusses (Outsider Test)
+### Widersprüchlichkeit verschiedener Religionen (Santa Clause Argument)
 ### Argument der Evidenzlast
 ### Gottes Verstecktheit (Schellenberg)
 ### Argument der inkonsistenten Offenbarungen
+### Wieso existiert Gott erschaffen?
 ### Widersprüche in den Traditionen
 ### Fortschritt und moralische Entwicklung
 ### Argument vom freien Willen zur Sünde
@@ -670,6 +672,7 @@ https://www.youtube.com/watch?v=J1KGnCj_cfM
 "Five Proofs of the Existence of God" von Edward Feser  
 "Existential Inertia and Classical Theistic Proofs" von Schmid und Linford  
 
+https://religions.wiki/index.php/Arguments_against_the_existence_of_god  
 
 ### Metaethischer Kognitivismus
 
