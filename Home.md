@@ -422,6 +422,8 @@ Literatur/Videoverweise:
 "Jenseits von Gut und Böse" von Friedrich Nietzsche  
 "Zur Genealogie der Moral" von Friedrich Nietzsche  
 
+https://philpapers.org/rec/ZUBNAE  
+
 
 ### Ludoismus
 
@@ -452,6 +454,18 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 
 ### Mathematizismus
 
+
+"A Project to find the Fundamental Theory of Physics" von Stephen Wolfram  
+"A New Kind of Science" von Stephen Wolfram  
+
+https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/  
+https://www.wolframphysics.org/technical-introduction/  
+https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-gravitational-properties-of-the-wolfram-model.pdf  
+https://www.wolframcloud.com/obj/wolframphysics/Documents/some-quantum-mechanical-properties-of-the-wolfram-model.pdf  
+https://arxiv.org/abs/2303.07282  
+https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/  
+
+
 ### Mereologischer Nihilismus
 
 ### Epistemischer Strukturenrealismus
@@ -459,6 +473,10 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 ### Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
+
+https://writings.stephenwolfram.com/2023/12/observer-theory/  
+https://bunchberry.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453  
+
 
 https://philarchive.org/rec/ZUBTPN  
 
@@ -471,8 +489,9 @@ https://philarchive.org/rec/ZUBTPN
 
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
 https://philarchive.org/rec/ZUBOST  
-
-
+https://nickbostrom.com/papers/experience.pdf  
+https://philpapers.org/archive/ZUBIUA  
+https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-to-avoid-infinitarian  
 
 ### Emergentismus
 
@@ -490,12 +509,16 @@ https://philarchive.org/rec/ZUBWIA
  
 ### Funktioneller Realismus
 
+https://www.jstor.org/stable/2027085?seq=6  
+https://www.jstor.org/stable/2179892?seq=1  
+
 ### Computationalismus
 
 "Society of Mind" von Marvin Minsky   
 "On Intelligence" von Jeff Hawkins   
 "A thousand Brains" von Jeff Hawkins  
 
+https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
 
 ### Empirismus
 https://philarchive.org/rec/ZUBAJO  
