@@ -671,6 +671,10 @@ https://www.youtube.com/watch?v=J1KGnCj_cfM
 "Knowledge and Christian Belief" von Alvin Plantinga  
 "Five Proofs of the Existence of God" von Edward Feser  
 "Existential Inertia and Classical Theistic Proofs" von Schmid und Linford  
+"Ontological Arguments and Belief in God" von Graham Oppy  
+"Atheism and Agnosticism" von Graham Oppy  
+"Theism and Atheism: Opposing Arguments in Philosophy" von Graham Oppy  
+
 
 https://religions.wiki/index.php/Arguments_against_the_existence_of_god  
 
