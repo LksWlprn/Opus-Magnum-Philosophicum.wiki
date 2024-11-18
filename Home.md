@@ -228,6 +228,57 @@ Inhaltsübersicht:
 # Agnostizismus
 ## 21.1.	Theismus, Atheismus und Agnostizismus
 ## 21.2.	Argumente für und gegen Gottes Existenz
+### Aristotelisches Argument
+### Neo-Platonisches Argument
+### Augustinisches Argument
+### Thomistischer Beweis
+### Rationalistischer Beweis
+### Anselms erster Ontologischer Gottesbeweis
+### Descartes Ontologischer Gottesbeweis
+### Anselms zweiter Ontologischer Gottesbeweis
+### Anselms drittes Argument
+### Plantingas Ontologischer Gottesbeweis
+### Gödels Ontologischer Gottesbeweis und Pruss's Version
+### Modaler ontologischer Gottesbeweis (Modale Perfektion nach Maydole)
+### Bernsteins Ontologischer Gottesbeweis
+### Nagasawas maximaler Gott
+### Huxleys sarkastischer Gottesbeweis
+### Pragmatischer Gottesbeweis und Pascals Wette
+### Argument der Schönheit
+### Argument der persönliche Erlebnisse/Erleuchtungen
+### Lewis und Plantingas Argument von der Begierde und Vernunft
+### Argument der Heiligen Schrift
+### Moralischer Gottesbeweis
+### Argument der religiösen Wissenschaftler
+### Intelligentes Design und die Uhrenmacher Analogie  
+### Argument des Bewusstseins
+### Anbetung der Lücken
+### Fine-Tuning Argument
+### Metaphysisches Argument
+### Nomologisches Argument
+### Noologisches Argument
+### Linguistisches Argument
+### Anthropologisches Argument
+### Kosmologischer Beweis (Leibniz, Kalam etc.)
+### Teleologischer Beweis
+### Axiologischer Beweis
+### Das Problem des Bösen
+### Wissenschaftliche Unvereinbarkeit
+### Widersprüche in den göttlichen Eigenschaften
+### Argument des kulturellen Einflusses
+### Widersprüchlichkeit verschiedener Religionen
+### Argument der Evidenzlast
+### Gottes Verstecktheit (Schellenberg)
+### Argument der inkonsistenten Offenbarungen
+### Widersprüche in den Traditionen
+### Fortschritt und moralische Entwicklung
+### Argument vom freien Willen zur Sünde
+### Nicht eingetroffene Prophezeiungen
+### Argument der Nützlichkeit von Religion
+### Schmerz und Genuss widersprechen dem Theismus nach Paul Draper
+### Russells Teekanne
+### Selbst Gläubige glauben nicht an den Himmel
+
 ## 21.3.	Religion als Bewältigungsmechanismus (Terror-Management Theorie)
 ## 21.4.	Projektionstheorie
 ## 21.5.	Fanatismus und religiöse Grausamkeiten
@@ -414,7 +465,7 @@ Literatur/Videoverweise:
 "Briefe an Lucilius" von Seneca  
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
-
+"The Stoic Guide to a Happy Life" von Massimo Pigliucci  
 
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
@@ -429,16 +480,21 @@ https://philpapers.org/rec/ZUBNAE
 
 
 "Motivation and Desire" von David Buss  
+"The Nature of Rationality" von Robert Nozick  
 "The Scout Mindset" von Julia Galef   
+"Beziehungen zwischen dem Ich und dem Unbewussten" von Carl Jung  
+"Aion" von Carl Jung  
+
 
 
 ### Physikalismus
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
 
-
+https://www.youtube.com/watch?v=QhTRbXpfKw8  
 
 ### Superdeterminismus
 
+https://plato.stanford.edu/entries/determinism-causal/  
 https://www.youtube.com/watch?v=ytyjgIyegDI  
 https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00139/full  
 https://arxiv.org/pdf/2010.01324  
@@ -451,6 +507,22 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 
 
 ### Inkompatibilismus
+
+"Deep Control" von John Martin Fischer   
+"Freedom, Responsibility, and Value" von Cyr, Law und Tognazzini  
+"Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
+"How Free are We?" von Cyr und Flummer  
+
+https://plato.stanford.edu/entries/incompatibilism-arguments/  
+https://www.youtube.com/watch?v=FgTiO5zoLUo  
+https://www.youtube.com/watch?v=zBSs-5OxUs8  
+https://plato.stanford.edu/entries/compatibilism/  
+https://www.youtube.com/watch?v=zBSs-5OxUs8  
+https://www.jstor.org/stable/2219772   
+https://www.youtube.com/watch?v=Bq60AR-SRUs  
+https://www.youtube.com/watch?v=xOvu5mmTrmg   
+https://thefreewillshow.com/  
+
 
 ### Mathematizismus
 
@@ -487,6 +559,7 @@ https://philarchive.org/rec/ZUBTPN
 "Reasons and Persons" von Derek Parfit  
 "On What Matters" von Derek Parfit  
 "The Unity of Consciousness" von Tim Bayne  
+"Disturbing the Universe" von Freeman Dyson  
 
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
 https://philarchive.org/rec/ZUBOST  
@@ -503,6 +576,8 @@ https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-
 "Sweet Dreams" von Daniel Dennett  
 "Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
 "Die Physik des Bewusstseins" von Michio Kaku
+"The Routledge Handbook of Consciousness" von Rocco Gennaro  
+
 
 https://plato.stanford.edu/entries/functionalism/   
 https://philarchive.org/rec/ZUBTAA  
@@ -533,13 +608,25 @@ https://www.jstor.org/stable/2179892
 https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
 
 ### Empirismus
+"Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
+
+https://www.jstor.org/stable/27744680  
+https://www.jstor.org/stable/10.5406/pluralist.8.1.0031  
+https://www.youtube.com/watch?v=E7b_lEFCNe4  
 https://philarchive.org/rec/ZUBAJO  
+https://plato.stanford.edu/entries/rationalism-empiricism/  
+https://www.jstor.org/stable/4544270  
+https://plato.stanford.edu/entries/pragmatism/  
 
 ### Kritischer Rationalismus
 
 "Logik der Forschung" von Karl Popper  
 "Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn  
+"The Fabric of Reality" von David Deutsch  
 
+https://www.youtube.com/watch?v=3YcfnIhxUCQ  
+https://www.youtube.com/watch?v=W3Yymkzl7uo  
+https://medium.com/@brett_91027/knowledge-need-not-be-justified-true-nor-believed-dce6e5af09be  
 
 ### Perspektivischer Bayesianismus
 
@@ -576,9 +663,15 @@ https://www.youtube.com/watch?v=J1KGnCj_cfM
 
 "Der Gotteswahn" von Richard Dawkins  
 "Islam and the Future of Tolerance" von Sam Harris  
+"Das Wunder des Theismus" von J.L. Mackie   
+"Knowledge and Christian Belief" von Alvin Plantinga  
+"Five Proofs of the Existence of God" von Edward Feser  
+"Existential Inertia and Classical Theistic Proofs" von Schmid und Linford  
 
 
 ### Metaethischer Kognitivismus
+
+"An Introduction to contemporary Metaethics" von Alexander Miller  
 
 ### Ethischer Subjektivismus
 
@@ -591,11 +684,13 @@ https://philarchive.org/rec/ZUBWSI
 
 ### Welfarismus
 
-
+"The Methods of Ethics" von Henry Sidgwick  
 "Microeconomics - An Intuitive Approach with Calculus" von Thomas Nechyba  
 "Factfulness" von Hans Rosling   
 
-
+https://plato.stanford.edu/entries/well-being/  
+https://plato.stanford.edu/entries/utilitarianism-history/  
+https://plato.stanford.edu/entries/common-good/  
 https://ourworldindata.org/  
 
 
@@ -606,7 +701,11 @@ https://ourworldindata.org/
 "Animal Liberation" von Peter Singer   
 "This is Vegan Propaganda" von Ed Winters  
 
-
+https://plato.stanford.edu/entries/preferences/  
+https://plato.stanford.edu/entries/consequentialism/  
+https://en.wikipedia.org/wiki/Negative_utilitarianism  
+https://www.youtube.com/watch?v=EOhA_TgV54g  
+https://www.youtube.com/watch?v=5rErE7J_CxQ  
 
 ### Effektiver Altruismus
 
@@ -631,6 +730,10 @@ https://www.youtube.com/@RobertMilesAI
 "Better Never to Have Been" von David Benatar  
 
 https://www.youtube.com/watch?v=aLHmBX3Q850  
+https://www.youtube.com/watch?v=XP_0Nn6ATEo   
+https://www.youtube.com/watch?v=Z7NFgWQ5FYg  
+
+
 
 ### Pragmatischer Kontraktarianismus
 
@@ -652,7 +755,13 @@ https://www.youtube.com/watch?v=MfSRaXY4xh8
 
 ### Anti-Autoritarismus
 
+"Überwachen und Strafen" von Michel Foucault
 
+https://plato.stanford.edu/entries/legal-obligation/  
+https://plato.stanford.edu/entries/civil-disobedience/  
+https://plato.stanford.edu/entries/loyalty/  
+https://forum.effectivealtruism.org/posts/CfcvPBY9hdsenMHCr/integrity-for-consequentialists-1    
+     
 ### Meritokratischer Pragmatismus
 "The Aristocracy of Talent" von Adrian Wooldridge  
 "The Tyranny of Merit" von Michael Sandel  
@@ -662,6 +771,9 @@ https://www.youtube.com/watch?v=MfSRaXY4xh8
 https://plato.stanford.edu/entries/meritocracy/  
 
 ### Politischer Konstruktivismus
+
+"Die Schatten der Globalisierung" von Joseph Stiglitz  
+
 
 ### Kontingenter Pazifismus
 "The Ethics of War" von Bertrand Russell  
@@ -681,7 +793,8 @@ https://www.jstor.org/stable/23557456
 "The Paradox of Choice" von Barry Schwartz  
 "Die Idee der Gerechtigkeit" von Amartya Sen  
 "Collective Choice and Social Welfare" von Amartya Sen  
-
+"The Idea of Justice" von Amartya Sen  
+"Development as Freedom" von Amartya Sen  
 "Freiheit für alle" von Richard David Precht  
 "Das Ende der Massenarbeitslosigkeit" von Heiner Flassbeck  
 "Men without Work" von Nicholas Eberstadt  
@@ -726,6 +839,7 @@ https://philpapers.org/rec/SACCAI
 ### Postkeynesianismus
 "The Value of Everything" von Mariana Mazzucato   
 "Mission Economy" von Mariana Mazzucato  
+"Mismeasuring our Lives" von Stiglitz, Sen und Fitoussi  
 "Theory of Monetary Production" von Augusto Graziani  
 "Grundlagen einer relevanten Ökonomik" von Heiner Flassbeck  
 "Nur Deutschland kann den Euro retten" von Heiner Flassbeck  
@@ -766,6 +880,7 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 ### Post-Scarcity-Anarchismus
 "Post-Scarcity Anarchism" von Murray Bookchin  
 "Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
+"The Prosperous Society" von Yoram Kirsh  
 
 
 https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
