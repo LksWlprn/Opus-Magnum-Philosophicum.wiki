@@ -425,6 +425,11 @@ Literatur/Videoverweise:
 
 ### Ludoismus
 
+
+"Motivation and Desire" von David Buss  
+"The Scout Mindset" von Julia Galef   
+
+
 ### Physikalismus
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
 
@@ -442,18 +447,29 @@ Literatur/Videoverweise:
 
 ### Perspektivismus
 
+"Perspectival Realism" von Michela Massimi  
+
 https://philarchive.org/rec/ZUBTPN
 
 ### Universalismus
+"Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
+"I Am You" von Daniel Kolak  
+"Reasons and Persons" von Derek Parfit  
+"On What Matters" von Derek Parfit  
+"The Unity of Consciousness" von Tim Bayne  
+
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)
 https://philarchive.org/rec/ZUBOST
-https://digitalphysics.ru/pdf/Kaminskii_A_V/Kolak_I_Am_You.pdf
 
 
 
 ### Emergentismus
 
 ### Funktionalismus
+
+"The Conscious Mind" von David Chalmers  
+"
+
 
 https://philarchive.org/rec/ZUBTAA
 https://philarchive.org/rec/ZUBWIA
@@ -462,12 +478,29 @@ https://philarchive.org/rec/ZUBWIA
 
 ### Computationalismus
 
+
+
+
 ### Empirismus
 https://philarchive.org/rec/ZUBAJO
 
 ### Kritischer Rationalismus
 
+"Logik der Forschung" von Karl Popper  
+"Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn  
+
+
 ### Perspektivischer Bayesianismus
+
+"Probability Theory - The Logic of Science" von E.T. Jaynes  
+
+https://www.youtube.com/watch?v=4hHA-oqpNig
+https://www.youtube.com/watch?v=o1MdtyLL3Uw
+https://www.youtube.com/watch?v=HZGCoVF3YvM
+https://www.youtube.com/watch?v=U_85TaXbeIo
+https://www.youtube.com/watch?v=lG4VkPoG3ko
+https://www.youtube.com/watch?v=R13BD8qKeTg
+
 
 https://philarchive.org/rec/ZUBTPN
 
@@ -475,11 +508,28 @@ https://philarchive.org/rec/ZUBTPN
 
 ### Skeptizismus
 
+
+
+
+"Demon-Haunted World" von Carl Sagan  
+
+
+
 ### Agnostizismus
+
+
+"Der Gotteswahn" von Richard Dawkins  
+"Islam and the Future of Tolerance" von Sam Harris  
+
 
 ### Metaethischer Kognitivismus
 
 ### Ethischer Subjektivismus
+
+"The Moral Landscape" von Sam Harris  
+"Against Empathy" von Paul Bloom   
+
+
 https://philarchive.org/rec/ARNMAW
 https://philarchive.org/rec/ZUBWSI
 
@@ -487,13 +537,32 @@ https://philarchive.org/rec/ZUBWSI
 
 ### Präferenzutilitarismus
 
+
+"Practical Ethics" von Peter Singer  
+"Animal Liberation" von Peter Singer   
+"This is Vegan Propaganda" von Ed Winters  
+
+
+
 ### Effektiver Altruismus
 
+"The Most Good You can do" von Peter Singer  
+"Doing Good Better" von William MacAskill  
+
+
 ### Longtermismus
+"What We owe the Future" von William MacAskill  
+"The Precipice" von Toby Ord   
+
+https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/
+https://www.youtube.com/watch?v=vvehj0KvzK8
+https://www.youtube.com/watch?v=B_M64BSzcRY
 
 ### Konditionaler Pronatalismus
 
 ### Pragmatischer Kontraktualismus
+
+"Theorie der Gerechtigkeit" von John Rawls  
 
 ### Rechtspositivismus
 
@@ -514,12 +583,28 @@ https://philarchive.org/rec/ZUBWSI
 
 ### Wohlfahrtsliberalismus
 "Free Speech  A History from Socrates to Social Media" von Jacob Mchangama    
-"The Freedom Paradox" von Clive Hamilton  
+"The Paradox of Choice" von Barry Schwartz  
 "Die Idee der Gerechtigkeit" von Amartya Sen  
 "Collective Choice and Social Welfare" von Amartya Sen  
 
 
 ### Futurismus
+
+"Superforecasting" von Tetlock und Gardner  
+"Die Singularität ist nah" von Ray Kurzweil  
+"Die Singularität ist näher" von Ray Kurzweil    
+"Brighter" von Adam Dorr  
+"Abundance - The Future is better than you think" von Peter Diamandis   
+"Theory of Innovation" von Jati Sengupta  
+"Das Megatrend Prinzip" von Matthias Horx  
+"End Times" von Peter Turchin  
+"Ages of Discord" von Peter Turchin  
+"Secular Cycles" von Peter Turchin  
+"Ultrasociety" von Peter Turchin  
+"War and Peace and War" von Peter Turchin  
+"The Forth Turning" von Strauss und Howe   
+"Generations - The History of Americas Future" von Strauss und Howe  
+"Age of Em" von Robin Hanson  
 
 
 ### Neo-Chartalismus
