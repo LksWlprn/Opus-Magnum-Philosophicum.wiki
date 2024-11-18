@@ -449,7 +449,7 @@ Literatur/Videoverweise:
 
 "Perspectival Realism" von Michela Massimi  
 
-https://philarchive.org/rec/ZUBTPN
+https://philarchive.org/rec/ZUBTPN  
 
 ### Universalismus
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
@@ -459,7 +459,7 @@ https://philarchive.org/rec/ZUBTPN
 "The Unity of Consciousness" von Tim Bayne  
 
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
-https://philarchive.org/rec/ZUBOST
+https://philarchive.org/rec/ZUBOST  
 
 
 
@@ -473,10 +473,10 @@ https://philarchive.org/rec/ZUBOST
 "Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
 "Die Physik des Bewusstseins" von Michio Kaku
 
-https://plato.stanford.edu/entries/functionalism/  
-https://philarchive.org/rec/ZUBTAA
-https://philarchive.org/rec/ZUBWIA
-
+https://plato.stanford.edu/entries/functionalism/   
+https://philarchive.org/rec/ZUBTAA  
+https://philarchive.org/rec/ZUBWIA  
+ 
 ### Funktioneller Realismus
 
 ### Computationalismus
@@ -487,7 +487,7 @@ https://philarchive.org/rec/ZUBWIA
 
 
 ### Empirismus
-https://philarchive.org/rec/ZUBAJO
+https://philarchive.org/rec/ZUBAJO  
 
 ### Kritischer Rationalismus
 
@@ -499,15 +499,15 @@ https://philarchive.org/rec/ZUBAJO
 
 "Probability Theory - The Logic of Science" von E.T. Jaynes  
 
-https://www.youtube.com/watch?v=4hHA-oqpNig
-https://www.youtube.com/watch?v=o1MdtyLL3Uw
-https://www.youtube.com/watch?v=HZGCoVF3YvM
-https://www.youtube.com/watch?v=U_85TaXbeIo
-https://www.youtube.com/watch?v=lG4VkPoG3ko
-https://www.youtube.com/watch?v=R13BD8qKeTg
+https://www.youtube.com/watch?v=4hHA-oqpNig  
+https://www.youtube.com/watch?v=o1MdtyLL3Uw  
+https://www.youtube.com/watch?v=HZGCoVF3YvM  
+https://www.youtube.com/watch?v=U_85TaXbeIo  
+https://www.youtube.com/watch?v=lG4VkPoG3ko  
+https://www.youtube.com/watch?v=R13BD8qKeTg  
 
 
-https://philarchive.org/rec/ZUBTPN
+https://philarchive.org/rec/ZUBTPN  
 
 ### Methodologischer Naturalismus
 
@@ -535,8 +535,8 @@ https://philarchive.org/rec/ZUBTPN
 "Against Empathy" von Paul Bloom   
 
 
-https://philarchive.org/rec/ARNMAW
-https://philarchive.org/rec/ZUBWSI
+https://philarchive.org/rec/ARNMAW  
+https://philarchive.org/rec/ZUBWSI  
 
 ### Welfarismus
 
@@ -545,7 +545,7 @@ https://philarchive.org/rec/ZUBWSI
 "Factfulness" von Hans Rosling   
 
 
-https://ourworldindata.org/ 
+https://ourworldindata.org/  
 
 
 ### Präferenzutilitarismus
@@ -567,9 +567,9 @@ https://ourworldindata.org/
 "What We owe the Future" von William MacAskill  
 "The Precipice" von Toby Ord   
 
-https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/
-https://www.youtube.com/watch?v=vvehj0KvzK8
-https://www.youtube.com/watch?v=B_M64BSzcRY
+https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
+https://www.youtube.com/watch?v=vvehj0KvzK8  
+https://www.youtube.com/watch?v=B_M64BSzcRY  
 
 ### Konditionaler Pronatalismus
 
@@ -657,12 +657,12 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 "Shutdown: How Covid Shook the World's Economy" von Adam Tooze  
 "Narrative Economics" von Robert Shiller   
 
-https://www.levyinstitute.org/pubs/wp_837.pdf 
-https://www.cigionline.org/sites/default/files/inet2012lavoie_post-keynesianeconomics.pdf
-https://doi.org/10.1080/01603477.1997.11490146
-https://doi.org/10.1111/pbaf.12249
-https://www.relevante-oekonomik.com/
-https://de.wikipedia.org/wiki/Sektorale_Salden
+https://www.levyinstitute.org/pubs/wp_837.pdf   
+https://www.cigionline.org/sites/default/files/inet2012lavoie_post-keynesianeconomics.pdf  
+https://doi.org/10.1080/01603477.1997.11490146  
+https://doi.org/10.1111/pbaf.12249  
+https://www.relevante-oekonomik.com/  
+https://de.wikipedia.org/wiki/Sektorale_Salden  
 
 ### Dezentraler Kollektivismus
 
@@ -673,9 +673,9 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 ### Post-Scarcity-Anarchismus
 "Post-Scarcity Anarchism" von Murray Bookchin  
 
-https://www.youtube.com/watch?v=gsl-GBEZ-_Y 
-https://www.youtube.com/watch?v=TqKQ94DtS54
-https://www.youtube.com/watch?v=XAJeYe-abUA
+https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
+https://www.youtube.com/watch?v=TqKQ94DtS54  
+https://www.youtube.com/watch?v=XAJeYe-abUA  
 
 
 
