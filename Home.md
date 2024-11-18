@@ -32,7 +32,7 @@ Inhaltsübersicht:
 - [31. Anti-Autoritarismus](#Anti-Autoritarismus)
 - [32. Meritokratischer Pragmatismus](#Meritokratischer-Pragmatismus)
 - [33. Politischer Konstruktivismus](#Politischer-Konstruktivismus)
-- [34. Konditionaler Pazifismus](#Konditionaler-Pazifismus)
+- [34. Kontingenter Pazifismus](#Kontingenter-Pazifismus)
 - [35. Progressivismus](#Progressivismus)
 - [36. Wohlfahrtsliberalismus](#Wohlfahrtsliberalismus)
 - [37. Futurismus](#Futurismus)
@@ -325,7 +325,7 @@ Inhaltsübersicht:
 ## 33.8.	Währungsunionen und die goldene Regel
 ## 33.9.	Migration
 ## 33.10.	Kapitalmärkte und Trading
-# Konditionaler-Pazifismus
+# Kontingenter-Pazifismus
 ## 34.1.	Kosmopolitismus
 ## 34.2.	Gerechte Kriege
 ## 34.3.	Erbfeindschaften, Gruppenschulden und Schuldenjubeljahre
@@ -509,8 +509,8 @@ https://philarchive.org/rec/ZUBWIA
  
 ### Funktioneller Realismus
 
-https://www.jstor.org/stable/2027085?seq=6  
-https://www.jstor.org/stable/2179892?seq=1  
+https://www.jstor.org/stable/2027085  
+https://www.jstor.org/stable/2179892   
 
 ### Computationalismus
 
@@ -625,7 +625,14 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 
 ### Politischer Konstruktivismus
 
-### Konditionaler Pazifismus
+### Kontingenter Pazifismus
+"The Ethics of War" von Bertrand Russell
+"Contingent Pacifism: Revisiting Just War Theory" von Larry May
+
+https://www.jstor.org/stable/41204635  
+https://doi.org/10.1007/s10982-020-09390-7  
+https://plato.stanford.edu/entries/pacifism/  
+https://www.jstor.org/stable/23557456  
 
 ### Progressivismus
 
@@ -636,6 +643,7 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 "The Paradox of Choice" von Barry Schwartz  
 "Die Idee der Gerechtigkeit" von Amartya Sen  
 "Collective Choice and Social Welfare" von Amartya Sen  
+
 
 
 ### Futurismus
@@ -655,7 +663,6 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 "The Forth Turning" von Strauss und Howe   
 "Generations - The History of Americas Future" von Strauss und Howe  
 "Age of Em" von Robin Hanson  
-
 
 ### Neo-Chartalismus
 "Schulden: Die ersten 5000 Jahre" von David Graeber  
@@ -710,7 +717,8 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
 https://www.youtube.com/watch?v=TqKQ94DtS54  
 https://www.youtube.com/watch?v=XAJeYe-abUA  
-
+https://www.youtube.com/watch?v=8lJJ_QqIVnc  
+https://www.youtube.com/watch?v=R2rPcnWdino&list=PLIIOUpOge0LvQYACAZwizb8gqtXL-10PC  
 
 
 
