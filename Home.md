@@ -437,6 +437,17 @@ Literatur/Videoverweise:
 
 ### Superdeterminismus
 
+https://www.youtube.com/watch?v=ytyjgIyegDI  
+https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00139/full  
+https://arxiv.org/pdf/2010.01324  
+https://arxiv.org/pdf/2108.07292  
+https://arxiv.org/pdf/2309.12299   
+https://arxiv.org/pdf/2010.01327   
+https://arxiv.org/pdf/1105.4326   
+https://arxiv.org/pdf/2211.01331  
+https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7  
+
+
 ### Inkompatibilismus
 
 ### Mathematizismus
