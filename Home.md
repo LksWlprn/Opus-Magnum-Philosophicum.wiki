@@ -464,7 +464,8 @@ https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-quantum-mechanical-properties-of-the-wolfram-model.pdf  
 https://arxiv.org/abs/2303.07282  
 https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/  
-
+https://www.youtube.com/watch?v=ymGt7I4Yn3k  
+https://www.youtube.com/watch?v=5LWQPGjAs3M  
 
 ### Mereologischer Nihilismus
 
@@ -506,6 +507,13 @@ https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-
 https://plato.stanford.edu/entries/functionalism/   
 https://philarchive.org/rec/ZUBTAA  
 https://philarchive.org/rec/ZUBWIA  
+https://www.youtube.com/watch?v=tBE06SdgzwM  
+https://www.youtube.com/watch?v=zO0slzSuxpI  
+https://www.youtube.com/watch?v=rd8sITBnijg  
+https://www.youtube.com/watch?v=aaZbCctlll4  
+https://www.youtube.com/watch?v=QhTRbXpfKw8  
+https://www.youtube.com/watch?v=7KWFhW0klf4  
+https://www.youtube.com/watch?v=VLzmYjviDsk  
  
 ### Funktioneller Realismus
 
@@ -515,8 +523,12 @@ https://www.jstor.org/stable/2179892
 ### Computationalismus
 
 "Society of Mind" von Marvin Minsky   
+"Das Geheimnis des menschlichen Denkens" von Ray Kurzweil   
 "On Intelligence" von Jeff Hawkins   
 "A thousand Brains" von Jeff Hawkins  
+"The Computing Dendrite - From Structure to Function" von Cuntz, Remme und Torben-Nielsen  
+"From Neuron to Cognition via Computational Neuroscience" von Arbib und Bonaiuto  
+ 
 
 https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
 
@@ -552,6 +564,11 @@ https://philarchive.org/rec/ZUBTPN
 
 "Demon-Haunted World" von Carl Sagan  
 "Manufacturing Consent" von Noam Chomsky   
+"What's Our Problem" von Tim Urban  
+"Merchants of Doubt" von Oreskes und Conway  
+
+https://www.youtube.com/@SimonClark  
+https://www.youtube.com/watch?v=J1KGnCj_cfM  
 
 
 ### Agnostizismus
@@ -600,12 +617,20 @@ https://ourworldindata.org/
 ### Longtermismus
 "What We owe the Future" von William MacAskill  
 "The Precipice" von Toby Ord   
+"Superintelligence" von Nick Bostrom  
+"Life 3.0" von Max Tegmark  
+"Human Compatible - Artifical Intelligence and The Problem of Control" von Stuart Russell  
 
 https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
 https://www.youtube.com/watch?v=vvehj0KvzK8  
 https://www.youtube.com/watch?v=B_M64BSzcRY  
+https://www.youtube.com/@RobertMilesAI  
 
 ### Konditionaler Pronatalismus
+
+"Better Never to Have Been" von David Benatar  
+
+https://www.youtube.com/watch?v=aLHmBX3Q850  
 
 ### Pragmatischer Kontraktarianismus
 
@@ -618,6 +643,12 @@ https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/13679/Sachs_
 https://philpapers.org/rec/SACCRO-3  
 
 ### Rechtspositivismus
+
+
+https://www.youtube.com/watch?v=ATtqAjOkqwk  
+https://www.youtube.com/watch?v=0F62gA1LGfw&list=PL7YPshZMeLIbkhDcwdyhyCFlA6Na9nvn8  
+https://www.youtube.com/watch?v=914iRvd1_Ck  
+https://www.youtube.com/watch?v=MfSRaXY4xh8  
 
 ### Anti-Autoritarismus
 
@@ -653,7 +684,7 @@ https://www.jstor.org/stable/23557456
 
 "Freiheit für alle" von Richard David Precht  
 "Das Ende der Massenarbeitslosigkeit" von Heiner Flassbeck  
-
+"Men without Work" von Nicholas Eberstadt  
 
 
 https://philpapers.org/rec/SACCAI   
@@ -665,6 +696,8 @@ https://philpapers.org/rec/SACCAI
 "Die Singularität ist näher" von Ray Kurzweil    
 "Brighter" von Adam Dorr  
 "Abundance - The Future is better than you think" von Peter Diamandis   
+"Die Physik der Zukunft" von Michio Kaku  
+"Abschied von der Erde" von Michio Kaku  
 "Theory of Innovation" von Jati Sengupta  
 "Das Megatrend Prinzip" von Matthias Horx  
 "End Times" von Peter Turchin  
@@ -675,6 +708,10 @@ https://philpapers.org/rec/SACCAI
 "The Forth Turning" von Strauss und Howe   
 "Generations - The History of Americas Future" von Strauss und Howe  
 "Age of Em" von Robin Hanson  
+"Asteroid Mining 101" von John Lewis  
+"Asteroids - Prospective Energy and Material Resources" von Viorel Badescu  
+"Mars - Prospective Energy and Material Resources" von Viorel Badescu  
+"How to Live on Mars" von Robert Zubrin  
 
 ### Neo-Chartalismus
 "Schulden: Die ersten 5000 Jahre" von David Graeber  
@@ -721,10 +758,15 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 
 
 ### Zivilisatorischer Multiversalismus
+"The New Digital Age" von Schmidt und Cohen   
+"Virtual Society" von Herman Narula  
+
 
 
 ### Post-Scarcity-Anarchismus
 "Post-Scarcity Anarchism" von Murray Bookchin  
+"Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
+
 
 https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
 https://www.youtube.com/watch?v=TqKQ94DtS54  
