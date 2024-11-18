@@ -589,9 +589,11 @@ https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-
 "Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
 "Die Physik des Bewusstseins" von Michio Kaku
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
-
+"Der Ursprung des Bewusstseins durch den Zusammenbruch der bikameralen Psyche" von Julian Jaynes  
 
 https://plato.stanford.edu/entries/functionalism/   
+https://plato.stanford.edu/entries/qualia/   
+https://plato.stanford.edu/entries/qualia-inverted/  
 https://philarchive.org/rec/ZUBTAA  
 https://philarchive.org/rec/ZUBWIA  
 https://www.youtube.com/watch?v=tBE06SdgzwM  
