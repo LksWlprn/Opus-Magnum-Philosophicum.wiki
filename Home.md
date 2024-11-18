@@ -468,12 +468,14 @@ Literatur/Videoverweise:
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
+"Antifragilität" von Nassim Taleb  
 
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
 "Also sprach Zarathustra" von Friedrich Nietzsche  
 "Jenseits von Gut und Böse" von Friedrich Nietzsche  
 "Zur Genealogie der Moral" von Friedrich Nietzsche  
+
 
 https://philpapers.org/rec/ZUBNAE  
 
@@ -483,11 +485,14 @@ https://philpapers.org/rec/ZUBNAE
 
 "Motivation and Desire" von David Buss  
 "The Nature of Rationality" von Robert Nozick  
+"The Elephant in the Brain" von Robin Hanson  
 "The Scout Mindset" von Julia Galef   
 "Beziehungen zwischen dem Ich und dem Unbewussten" von Carl Jung  
 "Aion" von Carl Jung  
+"Der Dunkle Wald" von Cixin Liu  
 
-
+https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiMHCD  
+https://grabbyaliens.com/  
 
 ### Physikalismus
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
@@ -512,10 +517,13 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 
 ### Inkompatibilismus
 
+"Free Will" von Sam Harris  
+"Determined: A Science of Life without Free Will" von Robert Sapolsky  
 "Deep Control" von John Martin Fischer   
 "Freedom, Responsibility, and Value" von Cyr, Law und Tognazzini  
 "Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
 "How Free are We?" von Cyr und Flummer  
+
 
 https://plato.stanford.edu/entries/incompatibilism-arguments/  
 https://www.youtube.com/watch?v=FgTiO5zoLUo  
@@ -733,6 +741,7 @@ https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-
 https://www.youtube.com/watch?v=vvehj0KvzK8  
 https://www.youtube.com/watch?v=B_M64BSzcRY  
 https://www.youtube.com/@RobertMilesAI  
+https://www.youtube.com/watch?v=VvVVO3SZn4I  
 
 ### Konditionaler Pronatalismus
 
@@ -776,8 +785,13 @@ https://forum.effectivealtruism.org/posts/CfcvPBY9hdsenMHCr/integrity-for-conseq
 "The Tyranny of Merit" von Michael Sandel  
 "Meritocracy and Economic Inequality" von Arrow, Bowels und Durlauf   
 "Zero to One" von Peter Thiel  
+"Bullshit-Jobs" von David Graeber  
+"The Capitalist Manifesto" von Johan Norberg  
 
 https://plato.stanford.edu/entries/meritocracy/  
+https://www.youtube.com/watch?v=FssU4lxmJgA   
+https://www.youtube.com/watch?v=fM6Yte8-75s  
+
 
 ### Politischer Konstruktivismus
 
@@ -838,6 +852,8 @@ https://www.nber.org/papers/w32255
 "Mars - Prospective Energy and Material Resources" von Viorel Badescu  
 "How to Live on Mars" von Robert Zubrin  
 
+https://www.youtube.com/watch?v=vLUpmvjNmcM  
+
 ### Neo-Chartalismus
 "Schulden: Die ersten 5000 Jahre" von David Graeber  
 "Staatliche Theorie des Geldes" von Georg F. Knapp  
@@ -882,6 +898,8 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 
 ### Dezentraler Kollektivismus
 
+https://husqy.medium.com/the-trust-machine-part1-sybil-protection-1799861fa56  
+https://www.youtube.com/watch?v=c9wTNu5ToQU  
 
 ### Zivilisatorischer Multiversalismus
 "The New Digital Age" von Schmidt und Cohen   
