@@ -458,7 +458,7 @@ https://philarchive.org/rec/ZUBTPN
 "On What Matters" von Derek Parfit  
 "The Unity of Consciousness" von Tim Bayne  
 
-https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)
+https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
 https://philarchive.org/rec/ZUBOST
 
 
