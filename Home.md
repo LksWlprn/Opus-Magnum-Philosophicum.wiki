@@ -596,6 +596,10 @@ https://philarchive.org/rec/ZUBOST
 https://nickbostrom.com/papers/experience.pdf  
 https://philpapers.org/archive/ZUBIUA  
 https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-to-avoid-infinitarian  
+https://www.researchgate.net/publication/282052756_Time_Self_and_Sleeping_Beauty  
+https://www.youtube.com/watch?v=bnHl9gdSJqk  
+https://www.youtube.com/watch?v=wjjh5tl3fcI   
+https://www.youtube.com/watch?v=k9nCpRpUP0M   
 
 ### Emergentismus
 
@@ -617,6 +621,7 @@ https://plato.stanford.edu/entries/qualia/
 https://plato.stanford.edu/entries/qualia-inverted/  
 https://philarchive.org/rec/ZUBTAA  
 https://philarchive.org/rec/ZUBWIA  
+https://www.researchgate.net/publication/282120673_The_Philosophical_High_Ground_Our_World_through_the_Eyes_of_Descartes_Spinoza_Leibniz_Locke_Berkeley_Hume_and_Kant  
 https://www.youtube.com/watch?v=tBE06SdgzwM  
 https://www.youtube.com/watch?v=zO0slzSuxpI  
 https://www.youtube.com/watch?v=rd8sITBnijg  
@@ -649,6 +654,7 @@ https://www.jstor.org/stable/27744680
 https://www.jstor.org/stable/10.5406/pluralist.8.1.0031  
 https://www.youtube.com/watch?v=E7b_lEFCNe4  
 https://philarchive.org/rec/ZUBAJO  
+https://www.researchgate.net/publication/282343162_A_Justification_of_Empirical_Inference_with_Two_Sections_Added_on_Probability  
 https://plato.stanford.edu/entries/rationalism-empiricism/  
 https://www.jstor.org/stable/4544270  
 https://plato.stanford.edu/entries/pragmatism/  
