@@ -477,6 +477,7 @@ Literatur/Videoverweise:
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
 "Antifragilität" von Nassim Taleb  
+"The Rise of Victimhood Culture" von Campbell und Manning   
 
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
@@ -493,10 +494,15 @@ https://philpapers.org/rec/ZUBNAE
 
 "Motivation and Desire" von David Buss  
 "The Nature of Rationality" von Robert Nozick  
+"Neuropsychodynamische Psychiatrie" von Böker, Hartwich und Northoff   
 "The Elephant in the Brain" von Robin Hanson  
+"Evolution and the Social Mind" von Forgas, Haselton und Hippel  
+"Cognitive Gadgets" von Cecilia Heyes   
 "The Scout Mindset" von Julia Galef   
 "Beziehungen zwischen dem Ich und dem Unbewussten" von Carl Jung  
 "Aion" von Carl Jung  
+"The Couples Therapy Companion" von Russell Grieger   
+"Wittgenstein and the Limits of Language" von Hanne Appelqvist  
 "Der Dunkle Wald" von Cixin Liu  
 
 https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiMHCD  
@@ -504,8 +510,8 @@ https://grabbyaliens.com/
 
 ### Physikalismus
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
-"Feynman Lectures" von Richard Feynman
-
+"Feynman Lectures" von Richard Feynman  
+"Information-Consciousness-Reality" von James Glattfelder  
 
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 
@@ -600,6 +606,8 @@ https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-
 "Sweet Dreams" von Daniel Dennett  
 "Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
 "Die Physik des Bewusstseins" von Michio Kaku
+"The Tell-Tale Brain" von V.S. Ramachandran  
+"We are Our Brains" von D.F. Swaab  
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
 "Der Ursprung des Bewusstseins durch den Zusammenbruch der bikameralen Psyche" von Julian Jaynes  
 
@@ -648,6 +656,7 @@ https://plato.stanford.edu/entries/pragmatism/
 ### Kritischer Rationalismus
 
 "Logik der Forschung" von Karl Popper  
+"Realism and the Aim of Science" von Karl Popper  
 "Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn  
 "The Fabric of Reality" von David Deutsch  
 
@@ -675,11 +684,12 @@ https://philarchive.org/rec/ZUBTPN
 
 
 
-
+"Schnelles Denken, langsames Denken" von Daniel Kahneman  
 "Demon-Haunted World" von Carl Sagan  
 "Manufacturing Consent" von Noam Chomsky   
 "What's Our Problem" von Tim Urban  
 "Merchants of Doubt" von Oreskes und Conway  
+"Truth Decay" von Kavanagh und Rich  
 
 https://www.youtube.com/@SimonClark  
 https://www.youtube.com/watch?v=J1KGnCj_cfM  
@@ -689,6 +699,7 @@ https://www.youtube.com/watch?v=J1KGnCj_cfM
 
 
 "Der Gotteswahn" von Richard Dawkins  
+"The End of Faith" von Sam Harris   
 "Islam and the Future of Tolerance" von Sam Harris  
 "Das Wunder des Theismus" von J.L. Mackie   
 "Knowledge and Christian Belief" von Alvin Plantinga  
@@ -799,6 +810,7 @@ https://forum.effectivealtruism.org/posts/CfcvPBY9hdsenMHCr/integrity-for-conseq
 "The Aristocracy of Talent" von Adrian Wooldridge  
 "The Tyranny of Merit" von Michael Sandel  
 "Meritocracy and Economic Inequality" von Arrow, Bowels und Durlauf   
+"Intellectuals and Society" von Thomas Sowell  
 "Zero to One" von Peter Thiel  
 "Bullshit-Jobs" von David Graeber  
 "The Capitalist Manifesto" von Johan Norberg  
@@ -827,6 +839,9 @@ https://www.jstor.org/stable/23557456
 ### Wohlfahrtsliberalismus
 "Free Speech  A History from Socrates to Social Media" von Jacob Mchangama   
 "Basic Economics - A Common Sense Guide" von Thomas Sowell  
+"Wealth, Poverty and Politics" von Thomas Sowell  
+"Social Justice Fallacies" von Thomas Sowell  
+"Discrimination and Disparities" von Thomas Sowell  
 "The Crisis of Democratic Capitalism" von Martin Wolf    
 "The Paradox of Choice" von Barry Schwartz  
 "Die Idee der Gerechtigkeit" von Amartya Sen  
@@ -890,6 +905,7 @@ https://www.youtube.com/watch?v=vLUpmvjNmcM
 "Makroökonomik für Betriebswirte" von Michael Paetz  
 "Macroeconomics after Kalecki and Keynes" von Eckhard Hein  
 "Post-Keynesian Economics" von Marc Lavoie  
+"Theorie der wirtschaftlichen Entwicklung" von Joseph Schumpeter   
 "Why Minsky matters" von Randall Wray  
 "Stabilizing an unstable economy" von Hyman Minsky  
 "John Maynard Keynes" von Hyman Minsky  
