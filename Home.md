@@ -394,7 +394,7 @@ Irrationale Emotionen können wie folgt kategorisiert werden:
 Ellis empfiehlt in „Reason and Emotion in Psychotherapy (S.71):
 > „er sollte seine eigene Neigung, unausweichliche unglückliche Situationen zu katastrophisieren – sich selbst zu sagen: „Oh Gott! Wie schrecklich diese Situation ist; ich kann es entschieden nicht aushalten!“ –, erkennen und sollte dieses Katastrophisieren hinterfragen und bestreiten, und seine internalisierten Sätze ersetzen durch: „Es ist schlimm, dass die Bedingungen so entmutigend sind. Aber sie werden mich nicht umbringen; und ich kann gewiss in dieser Lage leben, die zwar unglücklich, aber kaum katastrophal ist.“
 
-Personalisierung (Personalization): Dabei wird die Schuld für etwas auf sich selbst bezogen, obwohl es nicht die eigene Verantwortung ist. Stoiker hätten betont, dass wir nicht die Kontrolle über das Verhalten anderer haben, sondern nur über unsere Reaktion darauf. Personalisierung wäre daher unlogisch und unnötig.
+**Personalisierung (Personalization)**: Dabei wird die Schuld für etwas auf sich selbst bezogen, obwohl es nicht die eigene Verantwortung ist. Stoiker hätten betont, dass wir nicht die Kontrolle über das Verhalten anderer haben, sondern nur über unsere Reaktion darauf. Personalisierung wäre daher unlogisch und unnötig.
 
 **Schuldzuweisung (Blaming)**: Diese Verzerrung beschreibt, anderen die Schuld für Probleme zu geben, anstatt Verantwortung zu übernehmen. Stoiker hätten Eigenverantwortung und Selbstdisziplin betont. Sie hätten gesagt, dass wir unsere Reaktionen auf äußere Ereignisse kontrollieren und nicht in eine Opferrolle verfallen sollten.
 
