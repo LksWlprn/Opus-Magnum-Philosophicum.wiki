@@ -46,27 +46,334 @@ Inhaltsübersicht:
 
 # Stoizismus
 ## 1.1.	Kontrolle
+
+
 ## 1.2.	Das Hier und Jetzt
+
+Das Hier und Jetzt hat in der stoischen Lehre eine besondere Stellung, weil es den Moment ausmacht, über den wir Kontrolle haben. Jeder Gedanke, sei er über die Vergangenheit oder die Zukunft, ist in Wirklichkeit im Hier und Jetzt gegenwärtig. Für die Stoiker ist das Existieren im Hier und Jetzt durch die Aufmerksamkeit geprägt, die man sich selbst schenken muss (Prosoche). Achtsamkeit wird häufig eher mit buddhistischer Meditationspraxis verbunden, hat aber auch stoische Wurzeln. Es gibt durchaus auch Kritik an modernen Achtsamkeitsmethoden in der Verhaltenstherapie. „Achtsamkeit erstrebe demnach eine beinahe resignative Anerkennung des Ist-Zustands.“ Man verstärkte den Wert der Gegenwart auf Kosten der Zukunft. Aber das ist nicht das Ziel der Achtsamkeit. In Wirklichkeit kommt es nämlich bei der Achtsamkeit gar nicht darauf an, nicht über Vergangenheit oder Gegenwart nachzudenken, sondern zu verstehen, dass auch dies in der Gegenwart passiert und dass man niemals wirklich in der Vergangenheit oder der Zukunft lebt, sondern im Hier und Jetzt. Achtsamkeit soll damit das Denken auf eine Metaebene heben, die ihre historische Einordnung erkennt, aber den Moment akzeptiert, wie er kommt. 
+
+Seneca schrieb über das Hier und Jetzt:
+
+> „Der Hoffnung folgt die Furcht auf dem Fuße. Ich wundere mich auch nicht, dass das so zugeht. Beide Empfindungen weisen auf einen ungefestigten, beide auf einen in Erwartung des Künftigen hocherregten Geist. Der gewichtigste Grund für beides aber ist, dass wir uns nicht der Gegenwart stellen, sondern unsere Gedanken weit in die Feme vorausschicken. Darum wurde die Voraussicht, das größte Gut im Menschenleben, zu einem Übel. Wilde Tiere meiden Gefahren, die sie sehen. Wenn sie entkamen, sind sie sorglos. Wir quälen uns sowohl mit Künftigem wie mit Vergangenem. Viele unserer guten Gaben schaden uns, denn quälende Furcht bringt uns die Erinnerung wieder, und die Voraussicht nimmt sie vorweg. Niemand ist nur im Hier und Heute elend.“ (Brief an Lucilius, 5,7-9)
+
+Hier ist darauf zu achten, dass Seneca die Voraussicht als das größte Gut beschreibt, das nur deshalb zum größten Übel wird, weil es unsere Furcht befeuert. Damit sollte klar werden, dass Voraussicht nicht an sich schlecht ist, sondern die damit einhergehende Furcht aufgrund von Unsicherheit der quälende Faktor ist. Beck und seine Kollegen sagen:
+
+> Angst ist das Resultat einer mentalen Projektion in eine gefährliche Zukunftssituation. Solange die Person in der Gegenwart lebt, gibt es keine Gefahr.
+
+Auch hier ist nicht die Zukunft an sich gefährlich, sondern das negative gefährliche Bild der Zukunft, das wir uns ausdenken. Ein Gegenmittel, um diese Angst zu überwinden, ist in der Gegenwart zu leben. Aber es ist nicht das einzige Gegenmittel. Wir können unsere Einstellungen zur Zukunft ebenfalls ändern, das Unbekannte fröhlich empfangen und positive Zukunftsbilder visualisieren, statt zu katastrophisieren. 
+Für Sokrates, der als idealer Weiser ein Vorbild der Stoiker ist, waren das Bewundern und Staunen über die Welt die Ursprünge der Philosophie. Dieses Gefühl ist eng verbunden mit dem Hier und Jetzt bzw. der Achtsamkeit. Das Bewundern verleiht der Gegenwart einen größeren Wert, eine Dankbarkeit, eine Würdigung. Die Stimmung und Einstellung gegenüber der Welt, die daraus resultiert, werden wir noch häufiger besprechen. Ich halte sie für essenziell, um eine bessere Welt zu erschaffen. Sie bewahrt unsere Kindlichkeit, unsere Neugier, unsere Kuriosität über die Dinge und ist der Antrieb für unseren Forschergeist. 
+Für den Stoiker gehört es zum allgemeinen Training, achtsam und aufmerksam seine eigene Gedanken zu beobachten und zu reflektieren, als auch seine winzige Existenz im großen Ganzen zu kontemplieren. Die Achtsamkeit im Hier und Jetzt ist für die Stoiker wie ihr täglich Brot. 
+
+> „Gewöhne dich an eine gründliche Achtsamkeit auf die Rede eines anderen und versetze dich so viel als möglich in die Seele des Redenden.“ (Selbstbetrachtungen 6,53 von Marcus Aurelius)
+
+> „den Dingen, die im Bereich unserer moralischen Entscheidung liegen, müssen wir unsere gesamte Aufmerksamkeit widmen, und den übrigen Dingen, wie es sich gerade ergibt.“ (Lehrgespräche 4,12 von Epiktet)
+
+> „Als ob eine Prüfung näher käme und jener Tag, der über all meine Jahre das Urteil fällen soll, so aufmerksam beobachte ich mich und rede mir ins Gewissen.“ (Brief 26 von Seneca)
+
+Dabei geht es insbesondere darum, seine Werturteile zu erkennen und über sie nachzudenken. In seinen Lehrgesprächen fürchtet Epiktet auch, dass Unaufmerksamkeit zu Selbstgefälligkeit und Nachlässigkeit führt, weil man sich sagt, dass man etwas auch auf morgen verschieben kann. 
+Er meinte über die Aufmerksamkeit:
+> Wenn du in deiner Aufmerksamkeit nur ein Weilchen nachlässt, dann - das bilde dir nicht ein - kannst du sie nicht mehr nach Belieben wieder aufnehmen. Es muss dir vielmehr klar sein, dass sich deine Lage aufgrund des heute gemachten Fehlers auch in anderer Beziehung zwangsläufig verschlechtert hat. Denn zuerst entsteht die schlimmste aller Gewohnheiten, nicht aufmerksam zu sein und die Aufmerksamkeit erst später wieder aufnehmen zu wollen. So gewöhnst du dich daran, das Glück, die Anständigkeit, das naturgemäße Verhalten und ein entsprechendes Leben von einer Gelegenheit zur anderen zu verschieben. Wenn dieses Aufschieben nützlich wäre, dann wäre es noch nützlicher, auf die Aufmerksamkeit ganz zu verzichten. Wenn Aufschieben aber nichts nützt, warum achtest du dann nicht auf dauernde Aufmerksamkeit? «Heute will ich spielen.» Was hindert dich daran, wenn du zugleich aufmerksam bist? «Ich will singen.» Warum nicht, wenn du zugleich aufmerksam bist? Denn es gibt doch wohl keine Tätigkeit im Leben, die nicht auf Aufmerksamkeit angewiesen wäre. Wirst du diese etwa schlechter ausüben, wenn du aufmerksam, oder besser, wenn du unaufmerksam bist? Und was wird sonst im Leben von den Unaufmerksamen besser gemacht? Baut etwa der unaufmerksame Baumeister mit größerer Genauigkeit? Steuert etwa der unaufmerksame Steuermann sicherer? Oder wird eine andere unbedeutendere Arbeit aufgrund von Unaufmerksamkeit besser ausgeführt? Merkst du nicht, dass es dir nicht mehr möglich ist, wenn du deinen Verstand einmal nicht gebrauchst, ihn nachher wieder in Gang zu setzen, um anständig, zurückhaltend und maßvoll zu sein? Du tust vielmehr alles, was dir gerade einfällt; du folgst deinen Neigungen und Regungen. […] Wenn du jetzt aber sagst: «Morgen werde ich aufmerksam sein», dann sei dir darüber im Klaren, dass du damit sagst: «Heute werde ich schamlos, taktlos und niederträchtig sein; von anderen wird es abhängen, mich zu kränken; heute werde ich in Zorn geraten und neidisch sein. Sieh dir das Übel an, das du dir selbst zuziehst. Doch wenn es dir morgen gefällt, (aufmerksam zu sein,) wieviel besser wäre es schon heute? Wenn es dir morgen nützlich ist, dann ist es das heute noch viel mehr, damit du auch morgen die Kraft dazu hast und es nicht wieder auf übermorgen verschiebst. (Lehrgespräche 4,12)
+
+Für die Stoiker geht es weniger darum, die Zukunft oder Vergangenheit auszublenden, als vielmehr darum, sie so realitätsgetreu wie möglich zu verstehen und keine irrationalen Ängste über Situationen, die wir sowieso nicht kontrollieren können, zu entwickeln. 
+
+> „Nimm die Dinge nicht so, wie sie den Begleiter beurteilt oder von dir beurteilt haben will; sieh dieselben vielmehr so an, wie sie in Wahrheit sind!“ (Selbstbetrachtungen 4,11)
+> Lass dich die Zukunft nicht anfechten! Wirst du sie ja doch, wenn es so sein soll, einmal erreichen, mit derselben Vernunft ausgerüstet, welche dir jetzt in der Gegenwart Dienste leistet. (Selbstbetrachtungen 7,8)
+> Nur den gegenwärtigen Augenblick kann man verlieren, da man nur diesen allein besitzt; was man aber nicht besitzt, das kann man auch nicht verlieren. (Selbstbetrachtungen 4,26)
+
+> „Für den Körper ist alles gleichgültig, denn er ist unfähig, Unterschiede wahrzunehmen. Für den Verstand aber ist nur das gleichgültig, was nicht von ihm ausgeht. Seine eigenen Wirkungen hängen aber wiederum nur von ihm selbst ab. Dies ist nur von denen zu verstehen, die sich auf den gegenwärtigen Augenblick konzentrieren, denn seine künftigen und vergangenen Wirkungen sind für sie gleichfalls bereits gleichgültig.“ (Selbstbetrachtungen 6,32)
+
+Im Moment zu leben, bedeutet den Moment zu nutzen. Viele Philosophen haben darauf hingewiesen, dass die Vergänglichkeit des Lebens den Moment wertvoller macht. Je weniger Zeit man hat, desto wertvoller wird jeder Moment dieser Zeit. Und gleichermaßen wie 10 Dollar für den Obdachlosen wertvoll sind, während sie für den Milliardär völlig unbedeutend sind, würde auch der Wert des Moments verschwinden, wenn wir Unsterblichkeit erreichen würden. Ich persönlich denke nicht, dass dies der Fall wäre. Die Analogie zum Geld ist gut, aber fehlgeleitet, denn jeder Moment bleibt weiterhin für jeden Spieler ein solcher Moment und es spricht nichts dagegen, im Hier und Jetzt zu leben und den Moment zu nutzen, auch wenn wir deutlich länger leben. Vielmehr sehe ich es als einen reflexiven Bewältigungsmechanismus, zu sagen, wir würden den Augenblick nicht mehr wertschätzen können, wenn wir eine Milliarde Jahre leben würden. Der Milliardär entscheidet sich nämlich dafür, 10 Dollar als unbedeutend anzusehen und hat durchaus die Entscheidungsmacht, diese genauso wertzuschätzen, wie der Obdachlose. Unsere Wertschätzung ist kein Automatismus, sondern eine Entscheidung. Wer sich ernsthaft gegen Unsterblichkeit aus den genannten Gründen ausspricht, handelt den Stoikern zufolge irrational und unethisch. Denn was wir wirklich wollen würden, wenn wir ein perfektes Verständnis der Tatsachen hätten, wäre zu leben. In fast allen Situationen sollten wir weiterleben und jeder Todeswunsch ist in Wirklichkeit nur ein Wunsch, uns von Leid zu befreien. Als Stoiker können wir jedoch das meiste Leid ganz einfach durch die Kontrolle unserer Einstellungen zu den Tatsachen beenden. Daher würde der Stoiker natürlich in fast jeder Situation weiterleben wollen und sollte demnach auch weiterleben können, wenn es die Möglichkeit gibt.
+
 ## 1.3.	Urteile und Hypnotismus
+In der Rational-emotiven Verhaltenstherapie, die von Albert Ellis begründet wurde, stehen drei Prämisse im Mittelpunkt:
+1. Eine Kombination aus Unglück und irrationalen Überzeugungen führt zu emotionalen Störungen.
+2. Ungeachtet der historischen Ursachen emotionaler Störungen, werden diese größtenteils durch fortlaufende irrationale Überzeugungen im Hier und Jetzt am Leben gehalten.
+3. Verankerte irrationale Überzeugungen zu überwinden, erfordert viel Anstrengung und Übung.
+
+Ellis war davon überzeugt, dass Menschen sich durch Autosuggestion selbst konditionieren. Nach den Hebb’schen Lernregeln neuronaler Netze, werden die Verbindungen zwischen Neuronen durch wiederholte Aktivierung stärker. Dieser Effekt ist effektiv auf makroskopischer Ebene im Gehirn am Werk, wenn wir bestimmte Gedanken immer wieder haben, die unseren Glauben an etwas somit unbewusst verstärken. Es handelt sich dabei um eine Selbsthypnose.
+
+Ellis schrieb 1962:
+> Bernheim war einer der Ersten, die erkannten, dass Suggestion, mit oder ohne Hypnose, oft ein äußerst wirksames therapeutisches Mittel ist. Aber weder er noch einer seiner Anhänger scheinen sehr klar erfasst zu haben, warum das so ist – wahrscheinlich, ironischerweise, weil die Antwort auf das Problem so einfach ist. Die Antwort auf dieses Rätsel, im Licht der Theorie der rational-emotiven Psychotherapie, ist schlichtweg, dass Suggestion und Autosuggestion deshalb wirksam bei der Beseitigung neurotischer und psychotischer Symptome sind, weil sie genau die Instrumente sind, die diese Symptome ursprünglich verursacht oder gefördert haben. Praktisch alle komplexen und anhaltenden menschlichen Emotionen werden durch Ideen oder Einstellungen verursacht; und diese Ideen oder Einstellungen werden erstens von Personen und Dingen außerhalb des Individuums suggeriert (insbesondere von seinen Eltern, Lehrern, Büchern usw.); und sie werden zweitens kontinuierlich von ihm selbst autosuggeriert.  
+
+Ähnlich wie Ellis, schreibt Emile Coué, der Begründer des Couéismus:
+
+> Von unserer Geburt bis zu unserem Tod sind wir Sklaven der Suggestion. Unsere Schicksale sind durch Suggestion bestimmt. Es ist ein omnipotenter Tyrann, für den wir nichts als blinde Instrumente sind, es sei denn wir achten darauf.
+
+Worauf Ellis hier immer wieder anspielt, ist die Rolle von Überzeugungen auf unsere mentale Gesundheit. Es sind nicht die Umstände, in denen wir uns befinden, die uns unglücklich stimmen, sondern unsere eigenen Einstellungen zu diesen Umständen. Und weil wir diese Gedanken immer wieder wiederholen, wie sehr wir doch bestimmte Dinge verabscheuen, verstärken wir automatisch unsere Reaktion auf diese Dinge und konditionieren uns darauf, darunter zu leiden. Wir entscheiden uns zu leiden, weil wir uns für diese Einstellungen entscheiden. Diese Erkenntnis stammt ursprünglich von den Stoikern. Ellis weist sogar selbst darauf hin:
+> „glücklicherweise jedoch, wie Epiktet vor 2000 Jahren zeigte – es sind nicht nur die unerwünschten und ungebetenen Dinge, die dir widerfahren, die dich beunruhigen – ist es auch deine Sichtweise auf sie. Auch Aristoteles wies weise darauf hin, dass man unglückliche Ereignisse leicht, gemäßigt oder katastrophal aufnehmen kann. In erheblichem Maße ist es deine Entscheidung.“ (Ellis, 2004, S.94)
+
+In Emile Coués Theorie wird ebenfalls angenommen, dass die Vorstellungskraft unglaublich starke physische und emotionale Reaktionen auslösen kann, während der Intellekt dagegen kaum so starke Reaktionen erzeugen kann. Um diesen starken Vorstellungen entgegenzuwirken, reicht es deshalb nicht, einfach nur den Intellekt zu bedienen, sondern man muss ebenso starke oder noch stärkere Vorstellungen und Bilder erschaffen. Der Therapeut muss also mit Gegen-Suggestionen aufwarten, um die irrationalen Überzeugungen seiner Patienten bekämpfen zu können.
+Die Stoiker bedienten sich in diesem Kontext der Visualisierungstechniken. Über die negative Visualisierung sprechen wir an anderer Stelle. Coué ging es um positive Visualisierung und eine positive Einstellung in allen Lebenslagen. Albert Ellis kritisierte später den Couéismus dafür, dass er auf positive Gedanken setze, ohne die negativen Gedanken zu bestreiten. Es reicht nicht, sich einfach positive Sprüche auszudenken, die man sich täglich sagt, wenn man trotzdem weiterhin immer wieder negative Gedanken hat und diese Seite nicht völlig zerstört. 
+
+> „Dein Übel hat seinen Grund nicht in der herrschenden Denkweise eines anderen und gewiss auch nicht in der Veränderung und Umstimmung deiner körperlichen Hülle. Wo also? Da, wo das Vermögen, über Übel gewisse Meinungen zu hegen, seinen Sitz in dir hat. Dieses lass seine Meinungen aufgeben, und alles steht gut. Ja, selbst wenn der mit ihm so eng verbundene Körper geschnitten, zersägt wird, vereitert, verfault, soll doch der Teil deines Wesens, welcher über das alles Meinungen hegt, ruhig bleiben, das heißt, er fälle das Urteil, dass das, was dem bösen und dem guten Mann gleicherweise zustoßen kann, weder ein Übel noch ein Gut sei.“ (Meditationen, 4,39)
+
+> „Der herrschende und gebietende Teil deines Wesens bleibe bei leisen oder heftigen Regungen in deinem Fleisch unerschüttert. Auch mische er sich nicht ein, sondern weise jene Reizungen in ihre Schranken. Wenn sie jedoch in Einigung mit dem Körper aufsteigen und in deine Gedanken vordringen, dann versuche es nicht, einer naturgemäßen Empfindung entgegenzuwirken. Aber lasse nicht den Verstand mit dem Urteil beginnen, dass es sich um ein Gut oder um ein Übel handele.“ 
+(Meditationen 5,26)
+
+> „Die Außendinge selbst berühren die Seele auf keinerlei Weise. Sie haben keinen Eingang zu ihr und können die Seele weder umstimmen noch irgendwie bewegen. Die Seele erteilt sich vielmehr selber ihre Stimmung und Bewegung nach Maßgabe und Urteil, welche sie über ihren eigenen Wert fällt.“ (Meditationen 5,19)
+
+> „Einige Dinge sind in unserer Gewalt, andere nicht. In unserer Gewalt sind: Meinung, Trieb, Begierde, Widerwille: kurz: Alles, was unser eigenes Werk ist. - Nicht in unserer Gewalt sind: Leib, Vermögen, Ansehen, Ämter, kurz: Alles, was nicht unser eigenes Werk ist.
+Und die Dinge, welche in unserer Gewalt stehen, sind von Natur frei; sie können nicht verhindert, noch in Fesseln geschlagen werden. Die Dinge aber, welche nicht in unserer Gewalt stehen, sind schwach, und völlig abhängig; sie können verhindert und entfremdet werden.
+Wofern du nun Dinge, die von Natur völlig abhängig sind, für frei, und Fremdes für Eigentum ansiehst, so vergiss nicht, dass du auf Hindernisse stoßen, in Trauer und Unruhe geraten, und Götter und Menschen anklagen wirst. Wenn du aber nur, was wirklich dein ist, als dein Eigentum betrachtest, das Fremde aber so, wie es ist, als Fremdes, so wird dir niemand je Zwang antun, niemand wird dich hindern; du wirst keinen schelten, keinen anklagen, wirst nichts tun wider Willen, niemand wird dich kränken, du wirst keinen Feind haben, kurz: du wirst keinerlei Schaden leiden.“ (Encheiridion 1)
+
+> „Nicht die Dinge selbst, sondern die Meinungen von den Dingen beunruhigen die Menschen. So ist z.B. der Tod nichts Schreckliches, sonst wäre er auch dem Sokrates so erschienen; sondern die Meinung von dem Tod, dass er etwas Schreckliches sei, das ist das Schreckliche. Wenn wir nun auf Hindernisse stoßen, oder beunruhigt, oder bekümmert sind, so wollen wir niemals einen andern anklagen, sondern uns selbst, das heißt: unsere eigenen Meinungen. - Sache des Unwissenden ist es, andere wegen seines Missgeschicks anzuklagen; Sache des Anfängers in der Weisheit, sich selbst anzuklagen; Sache des Weisen, weder einen andern noch sich selbst anzuklagen.“ (Encheiridion 2,5)
+
+> „Du kannst unbesiegbar sein, wenn du dich auf keinen Kampf einlässt, in dem der Sieg nicht von dir abhängt. Wenn du jemanden siehst, der hochgeehrt, sehr mächtig oder sonst in großem Ansehen steht, lass dich nicht von dem äußeren Eindruck blenden und preise ihn nicht glücklich. Denn wenn das wahre Wesen des Guten zu dem gehört, was in unserer Macht steht, dann ist weder Neid noch Eifersucht am Platze. Du selbst willst doch kein Feldherr, Senator oder Konsul sein, sondern ein freier Mann. Dahin führt aber nur ein einziger Weg: Alles gering zu schätzen, was nicht in unserer Macht steht.
+Sei dir dessen bewusst, dass dich derjenige nicht verletzen kann, der dich beschimpft oder schlägt; es ist vielmehr deine Meinung, dass diese Leute dich verletzen. Wenn dich also jemand reizt, dann wisse, dass es deine eigene Auffassung ist, die dich gereizt hat. Deshalb versuche vor allem, dich von deinem ersten Eindruck nicht hinreißen zu lassen. Denn wenn du dir Zeit zum Nachdenken nimmst, dann wirst du die Dinge leichter in den Griff bekommen.“ 
+(Encheiridion, 19-20)
+
+> „Die Vorstellungen und Eindrücke, durch die der Geist des Menschen gleich bei der ersten Begegnung mit einem äußeren Vorgang in Berührung kommt, unterliegen nicht seinem Willen und seiner Kontrolle. Sie drängen sich gleichsam mit Gewalt in das Bewusstsein des Menschen. Die Zustimmung aber, mit der eben diese Vorstellungen und Eindrücke aufgenommen werden, ist freiwillig und beruht auf einer bewussten Entscheidung des Menschen. Deshalb wird auch der Philosoph, wenn irgendein furchtbares Geräusch vom Himmel kommt, ein Gebäude einstürzt, sich plötzlich eine Gefahr ankündigt oder Ähnliches passiert, zwangsläufig einen Augenblick lang beunruhigt, beklommen und blass, aber nicht weil er etwas Schlimmes erwartete, sondern weil bestimmte heftige und unerwartete Bewegungen der Tätigkeit des Geistes und der Vernunft zuvorkommen. Doch nach kurzer Zeit versagt der Philosoph den Vorstellungen von scheinbar schrecklichen Vorgängen seine Zustimmung. Er weist sie entschieden zurück und sieht in ihnen keinen Grund zur Furcht. Und das - so heißt es - sei der Unterschied zwischen einem Toren und einem Philosophen: der Tor glaubt, dass die Dinge, die auf ihn einstürmten, tatsächlich so schrecklich und schlimm seien, wie es ihm auf den ersten Blick erschien, und er gibt seinen Vorstellungen, die er von den Dingen gewonnen hat, seine ausdrückliche Zustimmung, als ob sie mit Recht zu fürchten seien. Der Philosoph aber verweigert seine Zustimmung, nachdem sich nur ganz kurz seine Gesichtsfarbe und sein Ausdruck verändert haben. Er bewahrt seine Haltung und die Stärke seiner Überzeugung, der er angesichts derartiger Erscheinungen stets treu geblieben ist, weil diese keinesfalls zu fürchten sind, sondern unter falscher Maske unbegründet Angst verbreiten.“ (Lehrgespräche 9)
+
+> „Ich aber verschreibe Dir, was ein Heilmittel nicht nur für diese Krankheit, sondern für das ganze Leben ist: Verachte den Tod. Nichts mehr ist traurig, wenn wir vor ihm keine Angst mehr haben.“ (Brief an Lucilius 78,5)
+
+> „Mach Dir Deine Qualen nicht selbst schwerer und belaste Dich nicht mit Jammern und Klagen: Der Schmerz ist erträglich, wenn ihn nicht Deine Einstellung (opinio) verstärkt. Wenn Du dagegen beginnst, Dir Mut zu machen und zu sagen: »Es ist doch gar nichts oder es ist nur von geringer Bedeutung; wir wollen uns abhärten; es wird schon wieder aufhören«, dann wirst Du den Schmerz erträglich machen, solange Du ihn für erträglich hältst. Alles hängt von Deiner Einstellung ab; nicht nur Ehrgeiz, Verschwendungssucht und Habgier lassen sich auf eine entsprechende Einstellung zurückführen: Auch unsere Schmerzen beruhen darauf. Jeder ist so unglücklich, wie er sich fühlt.“ (Brief 78,13)
+
+> „Ich glaube, man muss mit dem Klagen über vergangene Schmerzen Schluss machen und auf solche Worte verzichten: »Niemandem ist es jemals schlechter gegangen. Welche Leiden, welche Übel habe ich ertragen! Niemand glaubte, ich würde wieder aufstehen. Wie oft wurde ich von meinen Freunden beweint, wie oft von meinen Ärzten aufgegeben! Wer auf der Folterbank liegt, wird nicht so auseinander gerissen.« Auch wenn dies wahr ist, es ist vorbei: Was nützt es, sich immer wieder an vergangene Leiden zu erinnern und unglücklich zu sein, weil man es einmal war? Wie kommt es, dass jeder seine eigenen Leiden gewaltig übertreibt und sich selbst belügt? Und dann - etwas ertragen zu haben, was nur unter Qualen zu ertragen war, ist ein gutes Gefühl: Es ist natürlich, sich über das Ende seines Leides zu freuen. Demnach muss man zwei Dinge einschränken; die Angst vor künftigem und die Erinnerung an vergangenes Leid: Dieses betrifft mich nicht mehr, jenes noch nicht.“ (Brief 78,14)
+
+Um Schmerz zu lindern, rät Seneca, über etwas anderes nachzudenken:
+
+> „Es wird auch nützlich sein, sich auf andere Gedanken zu bringen und sich vom Schmerz abzulenken. Denk an alles, was Du auf anständige Weise, was Du mit Mut vollbracht hast; beschäftige Dich selbst mit Deinen guten Eigenschaften; erinnere Dich an alles, was Du besonders bewundert hast“.
+
+Und er rät uns, stets das Positive in den Dingen zu sehen:
+
+> „Krankheit beschränkt zwar die körperlichen Freuden, aber hebt sie nicht auf; im Gegenteil, wenn Du es richtig einschätzt, regt sie sie sogar an. Es macht mehr Freude zu trinken, wenn man Durst hat, das Essen schmeckt besser, wenn man Hunger hat; alles, was man nach dem Ende der Enthaltsamkeit bekommt, nimmt man mit größerem Appetit zu sich. […] Wenn dann wiederum der Tod naht und ruft, und mag er auch zur Unzeit kommen, mag er auch den Lebensfaden in der Mitte durchschneiden, so wurde doch die Ernte eines sehr langen Lebens eingebracht.“
+
+
 ## 1.4.	Mentale Probe, Elenchus, Phantasia Kataleptike und Doppelstandard-Methodik
+
+### Elenchus 
+Das sokratische Gespräch ist Teil vieler psychotherapeutischen Richtungen. In der Philosophie bezeichnet man das sokratische Gespräch als Elenchus, was so viel wie „Testen“ oder „Entkräften“ bedeutet. In Platons Laches wird beispielsweise ein Elenchus zwischen Sokrates und Laches dargelegt, in welchem Sokrates Unwissen in sokratischer Ironie vorgibt, um Laches zu testen, wie dieser Tapferkeit definieren würde. Laches beginnt dabei mit einer sehr engen auf das Schlachtfeld bezogenen Definition der Tapferkeit:
+> „Wenn jemand pflegt in Reihe und Glied Stand haltend die Feinde abzuwehren und nicht zu fliehen, so wisse das ein solcher tapfer ist.“
+
+Sokrates führt Laches daraufhin zu einer allgemeineren Definition, indem er verschiedene Beispielsituationen beleuchtet und Widersprüche aufdeckt. Oft wird im sokratischen Gespräch klar, dass herkömmliche Definitionen zu eng oder zu weit gegriffen sind. So kommt Laches beispielsweise auf die Beharrlichkeit als Teil der Tapferkeit, aber Sokrates exponiert, dass jemand, der sein Geld beharrlich spart, obwohl er nur durch Ausgeben des Geldes gewinnen wird, oder der Arzt, der beharrlich seinem Patienten Essen und Trinken vorbehält, nicht tapfer ist. Später gesellt sich Nikias hinzu und definiert die Tapferkeit als die Kunde der Gefahr, bzw. das auf Basis der Verständnis von Gefahr geschehende Handeln. Da ein Tier kein tieferes Verständnis von Gefahr entwickeln kann, könne es nur töricht oder kühn, aber niemals tapfer handeln. Sokrates hält aber entgegen, dass das Gefahr das zukünftige Übel sei und Tapferkeit nicht nur das Verständnis des künftigen Übels erfordere, sondern auch des gegenwärtigen und des vergangenen. Damit kommt er jedoch zum Schluss, dass Nikias in Wirklichkeit die Tugend und nicht die Tapferkeit beschreibt, da die Tapferkeit nur ein Teil der Tugend ist. Im Endeffekt schaffen die Männer es nicht, eine gute Definition zu finden, aber sie kommen zumindest der Wahrheit näher, indem sie verschiedene Gedankengänge durchgehen und ausschließen. 
+Sokrates, dessen Mutter Hebamme war, hat seine Gesprächstechnik als eine Hebammenkunst für philosophische Weisheit (Mäeutik) bezeichnet. Er sah seine Rolle darin, anderen dabei zu helfen, philosophische Wahrheiten zu gebären und der Arroganz der Menschen über ihr Verständnis des Tugendhaften ein bisschen entgegenzuwirken. Skinner sah die Mäeutik als wichtiges Werkzeug in der Verhaltenstherapie an, um Menschen Wahrheiten zu entlocken, die bereits auf ihrer Zunge lagen und die sie beinahe schon selbst wussten, aber nur noch nicht ausgesprochen hatten. Oft findet man, wenn man die Gedanken und Werte der Personen genauer hinterfragt, subtile Widersprüche in ihren Weltbildern und insbesondere Konflikte zwischen ihren Ansichten und ihren Handlungen. Um Menschen davon zu überzeugen, ihre Lebensphilosophie grundlegend zu verändern, muss man ihnen aufzeigen, auf welche Arten und Weisen ihre Taten und ihre Gedanken inkonsistent/unvereinbar mit ihren realen Werten sind. Indem man auch gleichzeitig akzeptiert, dass manche Begriffe einfach keine so recht passende Definition besitzen und manche Verwirrung bleiben wird, lernt man auch besser mit dem Unbekannten umzugehen, zu akzeptieren, dass man nicht alles weiß und wie Sokrates zuzugeben, dass man weiß, dass man nichts weiß. Man beginnt seine Mängel zu erkennen und mit ihnen umzugehen. Man wird zu einem aufmerksameren Menschen. Sokrates würde sagen, dass jeder Fehler auf einen Widerspruch zurückführbar ist und somit auf irgendjemandes unzureichendes Verständnis der Realität reduzierbar ist. Schafft man es, dieser Person ein besseres Verständnis zu geben und den Widerspruch aufzudecken, wird sie gezwungen sein, den Fehler zu beheben, denn die Menschen haben einen natürlich Trieb, einen in sich konsistenten Zustand zu erreichen. Heute nennt man einen nicht-konsistenten widersprüchlichen Gefühlszustand „kognitive Dissonanz“. Smith und Mackie beschreiben vier Schritte, die durchlaufen werden müssen, damit Dissonanz entsteht:
+1.	Verhalten und Einstellung werden als widersprüchlich empfunden;
+2.	Das Verhalten geschah freiwillig;
+3.	Physische Erregung tritt ein;
+4.	Das Verhalten wird für die Erregung verantwortlich gemacht.  
+
+Beispielsweise kommt es oft zu kognitiver Dissonanz, wenn man versucht, etwas gutes zu tun, aber negative Konsequenzen entstehen, die einem das Gefühl geben, inkompetent gehandelt zu haben. 
+
+
+### Mentale Probe 
+
+> „Nimm die Dinge nicht so, wie sie den Begleiter beurteilt oder von dir beurteilt haben will; sieh dieselben vielmehr so an, wie sie in Wahrheit sind!“ (Meditationen 4,11)
+
+> „Folgende Aussagen sind unvereinbar: «Ich bin reicher als du - also bin ich dir überlegen. Ich kann besser reden als du - also bin ich dir überlegen.» Folgende Aussagen passen besser zusammen: «Ich bin reicher als du - also ist mein Besitz größer als dein Besitz. Ich kann besser reden als du - also bin ich ein besserer Redner als du. » Du selbst bist doch weder dein Besitz noch deine Redekunst.
+Jemand wäscht sich eilig. Sag nicht: er wäscht sich schlecht, sondern: er wäscht sich eilig. Jemand trinkt viel Wein. Sag nicht: das ist schlecht, sondern: er trinkt viel. Denn bevor du dir deine Meinung bilden kannst - woher weißt du denn, ob er schlecht handelt? So wird es dir nicht passieren, dass du von einigen Dingen eine richtige Vorstellung gewinnst, anderen aber unüberlegt deine Zustimmung gibst.“ (Encheiridion, 44-45)
+
+> „Du hast ja von der Natur die Fähigkeit zur Auffindung der Wahrheit erhalten. Wenn du aber selbst nicht imstande bist, nur aufgrund deines gesunden Menschenverstandes das weitere zu finden, so höre es von denen, die es mit Erfolg gesucht haben.“ (Lehrgespräche 4,1)
+
+### Doppelstandard-Methode
+
+Beck bemerkte:
+> „Wenn Patienten die Überzeugungen anderer Menschen in Betracht ziehen, gewinnen sie oft psychische Distanz zu ihren eigenen dysfunktionalen Überzeugungen. Sie beginnen eine Inkonsistenz zu erkennen zwischen dem, was sie für sich selbst als wahr oder richtig erachten, und dem, was sie objektiv über andere Menschen als wahr glauben.“ (Beck, 1995)
+
+Und bereits Plutarch schrieb:
+> „Wenn wir ein Fieber haben, schmeckt alles bitter und unangenehm, aber sobald wir andere Menschen das gleiche Essen ohne Abscheu zu sich nehmend gesehen haben, unterlassen wir es, dem Essen und Trinken die Schuld zu geben, sondern beschuldigen stattdessen uns selbst und unsere Krankheit. Gleichermaßen unterlassen wir es, unsere Umstände für unser Leid zu beschuldigen, sobald wir sehen, wie andere Menschen in identischen Situationen, fröhlich und ohne sich aufzuregen, ihre Umstände akzeptieren.“
+
+Oftmals verwenden wir unterschiedliche Standards für uns selbst und andere. Entweder sind wir unser schärfster Kritiker und kritisieren an uns Verhaltensweisen, die wir an anderen niemals kritisieren würden oder wir projizieren unseren Selbsthass auf andere und kritisieren sie für etwas, das wir an uns selbst eigentlich auch kritisieren müssten. Diese Art der Kritisierung ist irrational, weil sie darauf zurückgeführt werden muss, dass man einen Teil seiner Sicht auf die Dinge völlig ausblenden muss, damit die Kritik Sinn ergibt. Sobald wir ein besseres umfassenderes Verständnis erlangen und uns selbst oder andere mit ins Bild holen, wird uns klar, wie aberwitzig unser Denken war. Epiktet erklärte, dass man lernen kann, sich seinen Umständen anzupassen, indem man darüber nachdenkt, wie die eigenen Werturteile erscheinen würden, wenn sie auf andere Personen angewandt würden:
+
+> Den Willen der Natur kann man dort erkennen, wo wir uns nicht voneinander unterscheiden. Wenn zum Beispiel der Diener eines anderen das Trinkglas zerbricht, dann sagt man sogleich: «Das kann schon einmal passieren.» Also sei dir darüber im Klaren: Wenn dein eigenes Trinkglas zerbricht, dann musst du dich konsequenterweise genauso verhalten wie damals, als das Glas des anderen zerbrach. Übertrage dies nun auch auf wichtigere Dinge. Ein Kind oder die Frau eines anderen ist gestorben. Es gibt keinen, der nicht sagen würde: «Das ist nun einmal das Los des Menschen.» Aber wenn einem das eigene Kind stirbt, dann jammert er sofort: «Ach, ich Armer.» Aber es wäre nötig, dass wir bedenken, was wir empfinden, wenn wir bei einem anderen von einem solchen Unglück hören.
+
+Arrian berichtet beispielsweise in Epiktets Lehrgesprächen auch von einem Mann, der es nicht ertragen konnte, seine kranke Tochter zu sehen und es nicht schaffte, mit ihr in einem Raum zu bleiben, bis ihm jemand sagte, dass sie sich erholt habe. Epiktet weist ihn darauf hin, dass der Mann niemals gewollt hätte, dass seine Frau oder die Krankenschwester oder die Bediensteten seine Tochter einfach verlassen hätten, denn dann hätte sich niemand um sie gekümmert. Und er überzeugt ihn, dass auch er, wenn der Mann einmal krank sein würde, natürlich nicht wolle, dass ihn alle verließen. Auf diese Weise kam der Mann zur Einsicht, dass er sich irrational verhalten hatte. Epiktet argumentierte, dass der Mann sich nicht wirklich, wie er es glaubte, aus echter Sorge um seine Tochter zurückzog, sondern weil er der natürlichen Angst, also seiner erstbesten emotionalen Reaktion, zustimmte und ihr folgte. Epiktet verwendet hier den sokratischen Dialog und die Doppelstandard Methode zusammen. 
+
+### Konterrhetorik (Phatansia Kataleptike)
+
+
+
+
 ## 1.5.	Ataraxie und Adiaphora
+
+Schopenhauer schrieb:
+> „Überhaupt aber zeigt Der, welcher bei allen Unfällen gelassen bleibt, daß er weiß, wie kolossal und tausendfältig die möglichen Uebel des Lebens sind; weshalb er das jetzt eingetretene ansieht als einen sehr kleinen Theil dessen, was kommen könnte: Dies ist die stoische Gesinnung.“
+
+
+
 ## 1.6.	Stoische kognitive Triade (Physik, Ethik, Logik)
-## 1.7.	Sollen und Müssen (Zwangsstörungen)
+
+In Aaron Becks kognitiver Theorie der Depression stehen drei negative Kognitionen im Mittelpunkt:
+1.	Negative Ansichten über das Selbst
+2.	Negative Ansichten über die Welt
+3.	Negative Ansichten über die Zukunft.
+
+Dazu gehören drei irrationale Überzeugungen:
+1.	Über sich selbst
+2.	Über das Leben (die Welt)
+3.	Über andere (die Zukunft)
+
+Ellis argumentierte, dass die irrationalen Forderungen an sich selbst durch unbedingte Akzeptanz bekämpft werden können. Gleichermaßen definierte Marcus Aurelius drei bedeutende Beziehungen. 
+1.	Die Beziehung zum Körper.
+2.	Die Beziehung zur Natur.
+3.	Die Beziehung zu den Menschen in deinem Umfeld.
+
+Diese drei Beziehungen sind in der stoischen Lehre fundamental. Es handelt sich nämlich um die Grundlagen für die stoische Physik, Ethik und Logik. Die Physik der Stoiker untersucht die Beziehung des Menschen zur Welt. Die Ethik untersucht die Beziehung zu anderen Menschen. Und die Logik untersucht unsere Beziehung zu unserer inneren Natur, unserer Vernunft und unseren Einstellungen. Die Begriffe sind nicht mit den uns heute geläufigen Pendants zu verwechseln. Auch wenn die Physik der Stoiker unsere Beziehung zur Welt untersucht, handelt es sich dabei nicht um mathematische Kenntnisse der Natur, sondern um unsere Einstellung gegenüber den Dingen, die in der Welt passieren. 
+
+### Physik
+Stoiker müssen ihre Begierden meistern, indem sie die Aspekte kontrollieren, die direkt unter ihrer mentalen Kontrollen sind: Einstellungen, Intentionen und Beurteilungen. Es ist das Anliegen der Stoiker, die Realität objektiv sehen zu können und sich nicht von Vorurteilen benebeln zu lassen. Es wird eine Gleichgültigkeit (Apatheia) gegenüber den Dingen erwartet, die in der Welt passieren. Der Stoiker akzeptiert jeden Aspekt der Natur voll und ganz, da er versteht, dass er die Natur der Dinge nicht ändern kann. Die Natur ist ultimativ deterministisch und auf eine Weise somit vom Schicksal vorherbestimmt. Apatheia kann auch erreicht werden, indem man das ganze größere Bild betrachtet, die gesamte Welt und Raum und Zeit betrachtet, um innere Ruhe und inneren Frieden im Gedanken zu finden, dass man selbst ein kleiner vergänglicher Teil eines gigantischen Organismus, oder ein kleines Rädchen im Universum ist. So sollen die Sorgen und irrationalen Ängste kleiner erscheinen, da sie im Großen und Ganzen ziemlich unbedeutend sind. Unsere Beziehung zur Natur sollte also durch folgende Einstellungen geprägt sein:
+1.	Apatheia/Indifferenz
+2.	Seelenruhe
+3.	Objektivität
+4.	Akzeptanz
+
+
+### Ethik
+Für die Stoiker liegt ist verantwortungsbewusstes Handeln der Kern der Ethik. Marcus Aurelius schreibt:
+> „Mit Ehrgeiz bindet man sein Wohl an das, was andere sagen oder tun. Mit Wollust bindet man sein Wohl an das, was einem widerfährt. Vernunft heißt, sein Wohl an die eigenen Taten zu binden.“ (Selbstbetrachtungen 6,51).
+
+Die stoische Ethik ist keine Ethik im heutigen Sinne, denn sie betrachtet nicht zwingend wie wir handeln sollten, sondern eher, welche Funktion und Rolle wir haben. Es geht darum, wie man zwischenmenschliche Beziehungen führen sollte, aber auch welche Beziehung man zur Menschheit hat. Der Kosmopolitismus geht auf den Stoizismus zurück. Für Stoiker sind Menschen an erster Stelle Weltbürger und erst an zweiter Stelle Staatsbürger. Aber man muss doch sagen, dass die stoische Ethik viele Gemeinsamkeiten mit dem Utilitarismus hat und weniger mit moralischen Regeln, wie sie die Religionen damals vorgaben. Die stoische Ethik ist mit dem Konsequentialismus deutlich besser vereinbar als mit Deontologischer Ethik. Cicero beschreibt die stoische Ethik nach Cato von Utica als geleitet durch das Motiv des Selbstinteresses. Tiere suchen aufgrund ihres natürlichen Selbstinteresses nach Selbsterhaltung in Form des Überlebenstriebs und des körperlichen Wohlbefindens. Der Mensch hebt sich durch seine Vernunft und Sprache von den Tieren ab, wodurch die Bewahrung des Verstandes für uns zu den Selbstinteressen, die wir mit den Tieren teilen, hinzukommt. Man stellte sich die Frage, welche Handlungen zu wahrer Erfüllung, Rollenerfülltheit, Seelenruhe, Zufriedenheit und mentaler Gesundheit beitragen. Später werden wir Epiktets Rollenethik genauer betrachten und feststellen, dass es sich dabei nicht wirklich um Ethik, sondern um Verantwortlichkeitsbeziehungen und Sinnstiftung handelt. Die Ethik der Stoiker beschäftigte sich eingehend mit angemessenem Verhalten im sozialen Kontext. Oft beziehen sich die Stoiker dann auf die Kardinaltugenden der Weisheit, der Mäßigung, der Tapferkeit und der Gerechtigkeit. Dies ist klar von idealem Verhalten zu unterscheiden, das heute meistens Gegenstand der Ethik ist. Die Disziplin der Handlung erfordert laut den Stoikern unsere natürlichen sozialen Instinkte der Zuneigung zu anderen zu erweitern, womit sie effektiv Empathie meinen. Dies ist auch heute weiterhin das Ziel der Ethik und stimmt überein mit dem Prinzip vom perfekten Verständnis, das uns ebenfalls auffordert, sich so gut es geht in andere Spieler hineinzuversetzen. Aber dennoch sollte man die stoische Ethik eher mit heutigen Übungen für Kommunikation, Social Skills und Durchsetzungsvermögen vergleichen, wie sie auch in der kognitiven Verhaltenstherapie trainiert werden. Es handelte sich mehr um eine therapeutische Methode für einen guten sozialen Umgang, als um eine Methode, die uns vorgeben soll, wie wir uns ethisch zu verhalten haben. Begründen lässt sich das bereits im Wort Ethos, das ursprünglich für das Studium und die Entwicklung exzellenten Charakters und exzellenter Persönlichkeit - kurz, die Entwicklung von Exzellenz - stand. Das Ziel antiker Ethik ist somit eher mit Selbsthilfe zu verbinden als mit Moral.
+Unsere Beziehungen zu anderen sollten durch folgende Einstellungen geprägt sein:
+1.	Offenheit
+2.	Rollenerfülltheit
+3.	Integrität
+4.	Weisheit
+5.	Mäßigung
+6.	Tapferkeit
+7.	Gerechtigkeit
+8.	Empathie
+
+
+### Logik
+Die Disziplin der Einwilligung verweist auf den Prozess der Einwilligung, bestimmte Gedanken oder Emotionen zu haben. Stoiker, wie Seneca, unterschieden beispielsweise zwischen Handlungen und Worten. Handlungen haben stets konkrete Auswirkungen. Greift mich eine Person an und schlägt mich, werde ich unweigerlich Schmerzen fühlen und zu Boden fallen. Worte hingegen, so sagt Seneca, können dem stoischen Weisen nichts anhaben. Denn der Unterschied der Worte zu den Handlungen ist, dass man sich dafür entscheiden kann, ob sie ihre Wirkung entfalten. Viele Menschen verurteilen andere Menschen dafür, undurchdachte irrationale Meinungen zu äußern, besonders wenn sie ein großes Publikum genießen. So werden heutzutage viele Influencer und Milliardäre dafür kritisiert, dass sie ihre Reichweite ausnutzen, um leicht beeinflussbare Menschen zu manipulieren. Aber es wird vergessen, dass all diese Menschen nicht einfach passive Zuhörer sind, die automatisch wiederkäuen, was man ihnen gesagt hat. Wer sich von der Meinung eines anderen überzeugen lässt, entscheidet aktiv, sich überzeugen zu lassen. Es wird heutzutage gerne mehr Wert auf die Worte eines Menschen als auf die Taten des Menschen gelegt, als wären seine Worte irgendwie gefährlich. Von Worten geht aber in keiner Weise eine Gefahr aus, wie sie von Taten ausgeht. Worte haben nur dann Auswirkungen, wenn sich Menschen dafür entscheiden, von ihnen überzeugt zu werden und sie als Handlungsgrundsätze zu nutzen. Marcus Aurelius schrieb hierzu:
+> „Es steht bei dir, über dies und das keine Meinung zu bilden und so deiner Seele die Unruhe zu ersparen. Denn die Dinge selbst können ihrer Natur nach uns keine Urteile abnötigen.“ (6,52)
+
+Aber wie könnte der Schaden dieser Worte von dem Menschen ausgehen, der sie einem anderen nur gesagt hat. Dieser andere muss für sich entschieden haben, diese Worte überzeugend zu finden. Er hat die Entscheidung getroffen, nach diesen Worten zu handeln. Die Verantwortlichkeit liegt ganz bei der Person, die die Worte zum Handeln nutzt. 
+
+Um dem Einfluss der Worte anderer Herr zu werden, wird in der dritten Welle der CBT beispielsweise viel Wert auf kognitive Distanz gelegt. Für die Stoiker war dies selbstverständlich, da sie stets die Meinung über einen Sachverhalt von der tatsächlichen Sache unterschieden und gut auf ihre Urteilsprozesse achteten.
+
+Die Disziplin der Logik kümmert sich also darum, voreilige Schlussfolgerungen zu unterbinden und den Stoiker immer dazu zu veranlassen, all seine Empfindungen durch die Prinzipien der Logik zu überprüfen. Epiktet zufolge sollte die Logik die letzte der drei Disziplinen im Studium der Stoiker sein, weil sie erst dann wirksam einsetzbar wird, wenn man zuvor seine Begierden und Ethik zumindest in Teilen gemeistert hat. Durch die konstante Anwendung von Logik wird kognitive Veränderung herbeigeführt, die permanent sein soll. Die ist vergleichbar mit Rückfallprävention durch die kognitive Modifikation fundamentaler Überzeugungen in der kognitiven Verhaltenstherapie. 
+Unsere Beziehung zu unserer inneren Natur sollte also durch folgende Einstellungen geprägt sein:
+1.	Logik
+2.	Rationalität/Objektivität
+3.	Fokus/Aufmerksamkeit
+4.	Weitsichtigkeit
+
+
+
+## 1.7.	Sollen und Müssen (Überforderung)
+In Ellis‘ Theorie sind irrationale Forderungen die bedeutendste Quelle emotionaler Störungen. Danach folgen globale negative Selbstbewertung, Katastrophisieren und niedrige Frustrationstoleranz. Irrationale absolute Forderungen drücken sich durch „Sollen“ und „Müssen“ aus. Spieler behaupten gerne, sie müssten bestimmte Dinge tun oder sollten bestimmte Dinge machen. Vielleicht behauptet ein Student: „Ich sollte für meinen Test lernen.“ Oder ein Arbeiter: „Ich muss heute noch mindestens zehn Aufgaben erledigen.“ Diese Forderungen sind anders als das moralische Sollen, das wir oben definiert hatten, als „wollen, sofern ich ein perfektes Verständnis aller involvierten Tatsachen hätte“. Stattdessen wird bei der Art von „Sollen“ und „Müssen“, die hier zum Ausdruck kommen, eine gesellschaftliche Erwartung und extrinsische Motivation zum Ausdruck gebracht. „Ich sollte für meinen Test lernen“ bedeutet hier, dass der Student es als Bürde ansieht, für seinen Test zu lernen, aber sich selbst daran erinnert, dies besser zu tun, wenn er seine Ziele erreichen will. „Ich muss heute noch mindestens zehn Aufgaben erledigen“ bezieht sich auf eine Erwartungshaltung, womöglich des Arbeitgebers, welcher der Arbeitnehmer gerecht werden will. Das Problem überspitzter Forderungen ist natürlich einerseits, dass man sich ziemlich schlecht fühlt, wenn man sie nicht erreicht, aber noch grundlegender, dass sie überhaupt stets in die Zukunft gerichtet sind. Wenn man etwas sollte oder müsste, dann ist automatisch klar, dass man es bisher nicht getan oder versäumt hat. Man stellt sich dann vor, wie man all die Dinge tun könnte, die man sich vorgenommen hat, aber muss dafür noch nicht wirklich etwas tun. Wenn man es dann tun will, bemerkt man erst, wie sich die Umsetzung tatsächlich anfühlt und häufig fühlt sie sich nicht so gut an, wie man es sich vorgestellt hat. Auf diese Weise lernt das Gehirn träge zu werden, denn es hat bei der Arbeit keinen Spaß. Das Ziel rechtfertigt für es nicht die harte Arbeit. „Sollen“ und „Müssen“ sind keine guten Motivatoren. Gute Motivatoren motivieren intrinsisch und sorgen dafür, dass die Arbeit an sich als erfüllend wahrgenommen wird, nicht nur um des Ziels willen. 
+
+Absolute Forderungen an sich selbst oder andere sind nicht nur schlechte Motivatoren, weil sie nicht intrinsisch, sondern auferlegt sind, sondern sind zudem irrational. Ellis und MacLaren schreiben:
+> Rational-Emotive Verhaltenstherapie ermutigt ihren Klienten, starke Gefühle für wichtige Aufgaben und Beziehungen zu entwickeln, aber nicht der menschlichen Neigung zum Opfer zu fallen, ihre starken Wünsche zu absoluten Forderungen zu steigern – „Ich muss erfolgreich sein, sonst bin ich wertlos!“ Solche produzieren dysfunktionale negative Gefühle, insbesondere Panik und Depression, die wiederum die Wünsche blockieren.
+
+Die Stoiker hatten bereits ähnliche Gedanken. Epiktet schreibt beispielsweise über die Sorgen:
+
+> „Willst du Fortschritte machen, so musst du Gedanken, wie die folgenden, fahren lassen: Wenn ich das Meinige vernachlässige, so werde ich kein Brot haben; wenn ich meinen Jungen nicht züchtige, so wird er ein Bösewicht werden. Denn besser ist es, Hunger sterben, frei von Traurigkeit und Furcht, als im Überfluss leben mit Unruhe im Herzen; und besser ist's, dass der Junge ein Bösewicht werde, als dass du unglücklich seiest.“ (Encheiridion 11)
+
+> „Wenn du willst, dass deine Kinder, dein Weib und deine Freunde ewig leben sollen, so bist du ein Thor. Du willst damit, dass Dinge, die nicht in deiner Gewalt sind, in deiner Gewalt sein sollen, und was nicht dein ist, soll dir gehören. So auch, wenn du willst, dein Sohn soll keine Fehler machen, so bist du ein Narr; du willst nämlich, Schlechtigkeit soll nicht Schlechtigkeit sein, sondern etwas anderes. Willst du aber, dass deine Wünsche nicht fehlschlagen, das vermagst du schon. Das Mögliche also - darin übe dich.“ (Encheiridion 14,1)
+
+Ellis rät den Spielern, zu akzeptieren, was passiert und gesunde flexible Präferenzen zu entwickeln. „Ich muss erfolgreich sein, Scheitern wäre schrecklich.“ wird zu „Ich bevorzuge einen Erfolg, aber auch wenn ich scheitere, akzeptiere ich mein Selbst voll und ganz.“ 
+Epiktet kommt zu ähnlichen Schlüssen:
+> „Verlange nicht, dass die Dinge gehen, wie du es wünschest, sondern wünsche sie so, wie sie gehen, und dein Leben wird ruhig dahin fließen.“ (Encheirdion 8)
+
 ## 1.8.	Werte statt Ziele
+Mache Meinungen nicht zu einem Teil deiner Persönlichkeit, sondern mache Werte zu einem Teil deiner Persönlichkeit. Alles, was Teil deiner Persönlichkeit ist, ist ein integraler Bestandteil deiner Identität. Daher wirst du dich leicht angegriffen fühlen, wenn man einen Teil deiner Persönlichkeit kritisiert. Wenn Meinungen Teil deiner Persönlichkeit sind, wirst du dich von ihnen abhängig machen und an Offenheit einbüßen. Du wirst leichter wütend werden und aus Sicht anderer oft irrational erscheinen, weil du an Meinungen festhältst, die offensichtlich falsch sind. Werte sind hingegen fundamentaler und erhalten deine Offenheit für andere Sichtweisen und neue Meinungen.
+
+In der Akzeptanz- und Commitmenttherapie wird harsch zwischen Zielen und Werten unterschieden, denn Ziele sind immer etwas zukünftiges. Hat man ein Ziel einmal erreicht, freut man sich womöglich einmal kurz darüber und muss dann ein neues Ziel finden, dass den nächsten Glücksmoment vorlegt. Ziele weisen außerdem die Gefahr auf, dass sie erreicht oder nicht erreicht werden können. Man macht sein Wohlergehen somit von externen Prozessen abhängig, die man nur teilweise kontrollieren kann. Man macht sich angreifbar für ein miserables Leben, wenn die Ziele nicht so erreicht werden, wie man es gehofft hatte. Authentische Werte hingegen manifestieren sich kontinuierlich und machen uns intrinsisch glücklich, einfach weil wir in Einklang mit ihnen leben. Wenn ich mich mit meinen Werten identifiziere, fühle ich bereits ein Gefühl von Errungenschaft und Erfolg, wenn ich in Übereinstimmung damit gehandelt habe. Die Belohnung und Konditionierung ist viel präsenter und kontinuierlicher als sie es wäre, wenn ich sie von dem Erfolg meiner Ziele abhängig machte. 
+Donald Robertson schreibt:
+> „Wenn wir eine Verhaltensweise wertschätzen, nehmen wir sie als ihre eigene Belohnung wahr. Im Gegensatz dazu sind die meisten externen Ziele nur als Instrumente wertvoll, um etwas anderes zu erreichen. Gesundheit, Wohlstand und Reputation werden von vielen Menschen wertgeschätzt, weil sie annehmen, dass sie zu Zufriedenheit oder Erfüllung irgendeiner Art führen – etwas, dass in der Praxis wahr oder falsch sein kann. Klienten vergessen oft aber, dass solche Ziele bloß wertvoll als Mittel zum Zweck sind und verwechseln sie mit Selbstzwecken.“ 
+
+Für Sokrates war Tugend ihre eigene Belohnung. Auf diese Weise stehen sich die Werte (wie sie die Akzeptanz- und Commitmenttherapie definiert) und die stoische Tugend sehr nahe. Werte sind etwas freier definiert als die stoischen Tugenden, da die Stoiker glaubten, dass jeder rationale Spieler dieselben Tugenden anstreben würde, weil er zu denselben logischen Schlussfolgerungen kommen müsste. Die Werte aktueller Therapien beinhalten aber viele Motivatoren, die über die Kardinaltugenden hinausgehen. Beispielsweise können authentische Werte auch Kreativität, Integrität, Aufmerksamkeit, Freundschaft, Freundlichkeit, Solidarität, Offenheit, Gewissenhaftigkeit, Empathie, Ehrlichkeit, Bescheidenheit, usw. sein. Wichtig ist nur, dass man sie selbst kontrollieren kann, um seine eigene Glückseligkeit von externen Schocks unabhängig zu machen.
+
+Den Grund, aus welchem die meisten Menschen sich eher an externen Zielen orientieren und nicht an ihren internen Werten, liegt laut der ACT daran, dass sie die Gegenwart für unvollkommen halten und eine bessere Zukunft ersehnen.
+
+Oftmals werden Klienten eine große Diskrepanz zwischen ihren authentischen Werten und ihren Verhaltensweisen feststellen. Das führt ganz automatisch zum nächsten therapeutischen Schritt, seine Verhaltensweisen an seine wahren Werte anzupassen. Marcus Aurelius forderte sich auf:
+> „Lass davon ab, über die nötigen Eigenschaften eines guten Mannes nachzudenken – sei einer!“ (10,16)
+
+Es wichtig, in dieser Art der Therapie die eigenen Werte gut zu definieren und uns sich durch ihre Anwendung ihrer Bedeutung immer bewusster und klarer zu werden.
+
+Für die Stoiker ist Wertschätzung gleichzusetzen mit einem Kontrollversuch. Was wir wertschätzen ist, was wir zu kontrollieren versuchen. Wenn mir etwas egal ist, und somit keinen Wert für mich hat, überlasse ich es einfach sich selbst. Was jedoch von Wert für mich ist, damit beschäftige ich mich, um es lenken zu können, damit es mich glücklich macht. Gehen wir ein paar Beispiele durch. 
+
+Gesundheit: Viele Menschen schätzen ihre Gesundheit und versuchen daher, sie durch Ernährung, Bewegung und medizinische Vorsorge zu kontrollieren. Sie glauben, dass durch Kontrolle ihrer Gesundheit langfristiges Wohlbefinden erreicht werden kann.
+
+Beziehungen: Menschen schätzen oft enge Beziehungen und versuchen, sie zu pflegen und zu beeinflussen. Sie investieren Zeit und Energie, um diese Beziehungen zu gestalten, Konflikte zu vermeiden und Harmonie zu fördern.
+
+Beruflicher Erfolg: Wer seine Karriere wertschätzt, versucht in der Regel, die Umstände zu kontrollieren, indem er sich weiterbildet, Netzwerke aufbaut und sich auf neue Möglichkeiten vorbereitet. Hier steht die Idee im Vordergrund, durch Kontrolle beruflichen Erfolg und Sicherheit zu erreichen.
+
+Wie wir wissen, haben die Stoiker immer kritisiert, solche Dinge, die außerhalb der eigenen Kontrolle liegen, kontrollieren zu wollen, weil das irrational wäre. Es gibt aber zwei Wege, die man bestreiten kann, um etwas wertzuschätzen und rational zu handeln. Der erste Weg besteht, wie besprochen, darin, all solche Dinge wertzuschätzen, die völlig in der eigenen Hand liegen und die man immer kontrollieren kann. Das sind die eigenen Einstellungen und die Tugenden. Der zweite Weg ist eine Art von kosmischer Akzeptanz der Dinge, die uns Seelenruhe bringen kann, aber gleichzeitig nicht versucht, irgendetwas zu kontrollieren. Um etwas nicht kontrollieren zu wollen und trotzdem wertzuschätzen, muss man es ganz einfach so hinnehmen und akzeptieren wie es ist. Oftmals verliert es dann aber an schnell an Bedeutung, weil man durch die Akzeptanz des Externen damit abschließt. Es wird unnötig, darüber nachzudenken, weil man es akzeptiert hat. Daher unterscheide ich hier normale Akzeptanz von kosmischer Akzeptanz. Kosmische Akzeptanz ist eine Art Dankbarkeit für die eigenen Umstände, die sich an niemanden richtet. Man ist niemandem dankbar, aber man würdigt das eigene Privileg der eigenen Umstände und akzeptiert diese nicht neutral, sondern mit einer kosmischen allumfassenden Liebe, die der Faszination nicht unähnlich ist.
+
+Ich halte diesen Einblick der Stoiker für eine der wahrscheinlich wichtigsten und schnell übergangenen Weisheiten. Deshalb möchte ich dies hier noch einmal auf solidere Fundamente stellen, indem wir aus einfachen Prämissen herleiten, dass wir tatsächlich alle Dinge kontrollieren wollen, die wir wertschätzen. Dazu müssen wir drei Definitionen akzeptieren. 
+1.	Zufriedenheit ist jede Erfahrung, die wir erleben wollen.
+2.	Leid ist jede Erfahrung, die wir verhindern/vermeiden wollen.
+3.	Kontrollieren ist jedes Handeln, das dadurch motiviert ist, eine bestimmte Erfahrung erleben zu wollen.
+4.	Wertschätzung ist der Meta-Motivator aller Motivationen.
+Nach Prämisse 3 ist Kontrolle durch das Streben nach Zufriedenheit motiviert. Nach Prämisse 4 ist der Motivator für das Streben nach Zufriedenheit die Wertschätzung. Transitiv ist somit Wertschätzung der Motivator für alles, was wir kontrollieren wollen. Das bedeutet, dass wir alles, was wir kontrollieren wollen, wertschätzen müssen. Ist es auch der Fall, dass wir alles, was wir wertschätzen, kontrollieren wollen? Nach Prämisse 1 gibt es Erfahrungen, die wir haben wollen. Nach Prämisse 4 sind all diese gewollten Erfahrungen durch Wertschätzung motiviert. Wenn wir solche Erfahrungen haben wollen, werden wir natürlich versuchen, so zu handeln, dass diese Erfahrungen eintreten. Würden wir anders handeln, würden wir in Wirklichkeit etwas anderes wollen. Es ist unmöglich, etwas eigenständig zu tun, ohne es zu wollen. Nach Prämisse 3 bedeutet das, dass wir versuchen werden, Kontrolle auszuüben. Die einzige Möglichkeit, etwas zu wollen und keine Kontrolle auszuüben, ist die Enthaltsamkeit bzw. nicht zu handeln. Wenn wir also etwas wertschätzen, können wir gar nicht anders, als es zu kontrollieren, außer wir enthalten uns jeder Handlung im Bezug zur spezifischen gewollten Erfahrung. Diese Enthaltung nennen wir Akzeptanz bzw. kosmische Akzeptanz, wie eben definiert. Sie ist jedoch nur möglich, wenn wir in Wirklichkeit bereits unseren Willen, eine bestimmte Erfahrung zu erleben, überwunden haben. Demnach müssen wir zwingendermaßen alles was wir wertschätzen entweder kontrollieren wollen oder akzeptieren. 
+
+Noch einmal anders ausgedrückt, ist Kontrolle jede Handlung, hinter der ein Motivator steckt. Denn jeder Motivator hat eine gewisse Lenkungswirkung. Weil wir etwas wertschätzen, wird dieses etwas zu einer Motivation für uns. Da Wertschätzung der Motivator aller Motivationen ist, muss sie der ultimative Motivator für jede Handlung und folgerichtig für jede Kontrolle sein. Die Stoiker entwickeln dieses Argument nun noch einen Schritt weiter. Da es Dinge gibt, die in unserer Kontrolle liegen und Dinge, die außerhalb unserer Kontrolle liegen, muss es auch zwei Arten von Motivationen geben. Die erste Art von Motivationen motiviert uns zur Kontrolle externer (unkontrollierbarer) Dinge. Die zweite Art von Motivationen motiviert uns zur Kontrolle interner (kontrollierbarer) Dinge. Wenn es irrational ist, externe Dinge kontrollieren zu wollen, dann ist die Wertschätzung der dazugehörenden Motivationen ebenfalls irrational. 
+
+
+
 ## 1.9.	Tugenden, Weisheit, Eudaimonia (Irrationalität als Ursache emotionaler Störungen)
+
+
 ## 1.10.	Proto-Leidenschaften, rationale Emotionen und selektive Wahrnehmung
+
+
+
 ## 1.11.	ABC-Modell und Psychedelische Therapien im Umgang mit Depression
+
+Seneca schreibt in „De Ira“:
+> Die erste Erregung ist nicht freiwillig, sie ist nur eine Vorbereitung der Leidenschaft, gleichsam eine Androhung derselben. Die dann folgende steht in Verbindung mit dem Willen, der aber nicht hartnäckig darauf besteht, als müsste ich mich rächen, da ich beleidigt sei, oder als ob der andere gestraft werden müsste, da er sich vergangen habe; die dritte Erregung hat bereits die Macht über sich verloren, denn sie verlangt nach Rache nicht nur wenn es sein muss, sondern unter allen Umständen, also eine völlige Beseitigung der Vernunft. Jenem ersten heftigen Eindruck auf das Gemüt können wir uns nicht durch vernünftige Überlegung entziehen, so wenig wie bei jenen körperlichen Erscheinungen, von denen die Rede war: wenn andere gähnen, müssen wir auch gähnen; wenn einer plötzlich mit dem Finger nach meinem Auge fährt, dann muss ich es zudrücken: das sind Dinge, wo die Vernunft keine entscheidende Rolle spielen kann, wo höchstens die Gewohnheit und beständige Aufmerksamkeit eine Abschwächung bewirken kann. Die weitere Erregung, wie sie sich in der zweiten und dritten Stufe darstellt, hängt vom Urteil ab, sowohl was ihre Entstehung als was ihre Überwindung anlangt. (Über den Zorn, 2.4)
+
+Donald Robertson baut daraus ein zu Ellis‘ Modell analoges ABC Modell der Stoiker:
+
+A.	Initialer roher Affekt: Reflexartige Androhung einer Emotion, die durch eine automatische Beurteilung einer Situation als gut oder schlecht erzeugt wird und mit einem Schockmoment erhöhten Pulses verbunden ist.
+
+B.	Irrationaler Belief (Glaube): Die Androhung der Emotion wird bejaht und ein Urteil gefällt, dass es der Emotion erlaubt, zu wachsen. 
+
+C.	Consequence: Die Proto-Leidenschaft eskaliert zu einer tatsächlichen Leidenschaft, die sich im Falle der Wut aktiv dazu entschieden hat, sich unter allen Umständen zu rächen. 
+
+Sorabji stellte fest, dass die meisten Spieler gar nicht bemerken, dass das Anwachsen einer Emotion eine separate Operation zur Wahrnehmung unseres Gehirns ist. Stoizismus sorgt dafür, dass wir diesen Unterschied immer sofort bemerken und niemals einfach zulassen, dass Emotionen unkontrolliert anwachsen. Und noch weniger Spieler bemerken, dass ihre irrationalen Überzeugungen die Grundlage für das Anwachsen überzogener Emotionen sind. Der stoische Weise bemerkt dies und sieht, dass das externe Objekt keine inhärente Bösartigkeit besitzt, sondern unsere Urteile. Aber er sagt sich dogmatisch, dass externe Umstände uns nicht schaden können, nur unsere Urteile über diese Dinge können uns schaden.
+
+Ellis formuliert es ähnlich. Die meisten Menschen denken laut Ellis, dass A zu C führt. In Wirklichkeit gilt jedoch A + B = C. Die Überzeugungen, die unseren Leidenschaften freien Lauf lassen, sind oft größtenteils unbewusst. 
+
+Auch Epiktet beschreibt den Prozess auf diese Weise:
+
+> „Die Vorstellungen und Eindrücke, durch die der Geist des Menschen gleich bei der ersten Begegnung mit einem äußeren Vorgang in Berührung kommt, unterliegen nicht seinem Willen und seiner Kontrolle. Sie drängen sich gleichsam mit Gewalt in das Bewusstsein des Menschen. Die Zustimmung aber, mit der eben diese Vorstellungen und Eindrücke aufgenommen werden, ist freiwillig und beruht auf einer bewussten Entscheidung des Menschen. Deshalb wird auch der Philosoph, wenn irgendein furchtbares Geräusch vom Himmel kommt, ein Gebäude einstürzt, sich plötzlich eine Gefahr ankündigt oder Ähnliches passiert, zwangsläufig einen Augenblick lang beunruhigt, beklommen und blass, aber nicht weil er etwas Schlimmes erwartete, sondern weil bestimmte heftige und unerwartete Bewegungen der Tätigkeit des Geistes und der Vernunft zuvorkommen. Doch nach kurzer Zeit versagt der Philosoph den Vorstellungen von scheinbar schrecklichen Vorgängen seine Zustimmung. Er weist sie entschieden zurück und sieht in ihnen keinen Grund zur Furcht. Und das - so heißt es - sei der Unterschied zwischen einem Toren und einem Philosophen: der Tor glaubt, dass die Dinge, die auf ihn einstürmten, tatsächlich so schrecklich und schlimm seien, wie es ihm auf den ersten Blick erschien, und er gibt seinen Vorstellungen, die er von den Dingen gewonnen hat, seine ausdrückliche Zustimmung, als ob sie mit Recht zu fürchten seien. Der Philosoph aber verweigert seine Zustimmung, nachdem sich nur ganz kurz seine Gesichtsfarbe und sein Ausdruck verändert haben. Er bewahrt seine Haltung und die Stärke seiner Überzeugung, der er angesichts derartiger Erscheinungen stets treu geblieben ist, weil diese keinesfalls zu fürchten sind, sondern unter falscher Maske unbegründet Angst verbreiten.“ 
+(Gespräche, Fragment 9)
+
+
+
+
 ## 1.12.	Disziplin, Training, kognitive Umstrukturierung und Umgang mit Wut
+
+
+
 ## 1.13.	Antifragilität
+
+
 ## 1.14.	Opferrolle und Mikroaggressionen
+
+
+
 ## 1.15.	Therapeutische Allianzbildung
+
+
 ## 1.16.	Konfrontationstherapie und Schambekämpfung
+
+
+
 ## 1.17.	Der ideale stoische Weise und therapeutische Modellierung
+
+
+
 ## 1.18.	Akzeptanz- und Commitmenttherapie
+
+
+
 ## 1.19.	Schematherapie
+
+
 ## 1.20.	Katharsis
+
+
+
 ## 1.21.	Kognitive Distanzierung
+
+
 ## 1.22.	Psychopragmatische Rollenethik (Archetypen)
+
+
 # Absurdismus
 ## 2.1.	Nihilismus, Bindungsangst und Flucht in Hinterwelten
 ## 2.2.	Amor fati
@@ -317,7 +624,7 @@ Um Hume's Gesetz zu überwinden, definieren wir an dieser Stelle ganz einfach "S
 ## 25.3.	Unnötiges Leid (negativer Utilitarismus und Prioritarismus)
 ## 25.4.	Abtreibung und Infantizid
 ## 25.5.	Sterbehilfe
-## 25.6.	Armut
+## 25.6.	Armut und Hungersnöte  
 ## 25.7.	Rassismus
 ## 25.8.	Flüchtlingspolitik
 ## 25.9.	Entwicklungspolitik
