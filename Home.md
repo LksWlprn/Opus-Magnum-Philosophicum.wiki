@@ -566,7 +566,7 @@ Cicero schrieb:
 
 Man fragt sich: Was hätte man besser machen können, was ist gut gelaufen? Das bedeutet nicht, dass man sich unnötig in Dinge hineinsteigern sollte, die schlecht gelaufen sind. Es reicht, sich den Tag einmal zu vergegenwärtigen und danach damit abzuschließen, denn was vergangen ist, ist vergangen und nicht mehr zu ändern. Die wahre Lektion, die man aus dieser Meditation gewinnen sollte, gilt für die Zukunft, um sein Verhalten verbessern zu können und seine Fortschritte anzuerkennen. Und wenn man schlecht gehandelt hat und gescheitert ist, wird man in der nächsten Morgenmeditation einfach doppelt so viel Mühe für die Präparationen des kommenden Tages aufwenden. 
 
-Pythagoräer wiederholten den vergangenen Tag vor dem Schlaf drei Mal. Ein oder zwei Mal ist natürlich auch völlig in Ordnung. Bei jedem Durchgang fragten sie sich, was sie richtig gemacht, was sie falsch gemacht hatten und was sie vermieden hatten (um zu erkenne, wo ihre Ängste, Sorgen und Unsicherheiten lagen). Die nächste morgendliche Meditation beinhaltete dann unter anderem auch die Schwachstellen des letzten Tages nun zu überwinden.
+Pythagoräer wiederholten den vergangenen Tag vor dem Schlaf drei Mal. Ein oder zwei Mal ist natürlich auch völlig in Ordnung. Bei jedem Durchgang fragten sie sich, was sie richtig gemacht, was sie falsch gemacht hatten und was sie vermieden hatten (um zu erkennen, wo ihre Ängste, Sorgen und Unsicherheiten lagen). Die nächste morgendliche Meditation beinhaltete dann unter anderem auch die Schwachstellen des letzten Tages nun zu überwinden.
 
 Knapp zusammengefasst schreibt Donald Robertson:
 1.	Der Philosoph reflektiert seine Fehler, die er über den Tag hinweg begangen hat und diskutiert seine eigenen Handlungen.
