@@ -632,6 +632,20 @@ Diogenes sah jede gesellschaftliche Konvention und Tradition als einen äußeren
 
 
 ## 1.21.	Kognitive Distanzierung
+Kognitive Distanzierung ist die Realisation, dass unsere Gedanken uns nicht ausmachen. Was uns ausmacht, ist die Unmittelbarkeit unserer Erfahrung, das Beobachten. Sam Harris hat sich intensiv mit kognitiver Distanzierung in seinen Meditationen auseinandergesetzt und erklärte die Methodik besonders eindringlich:
+> „Was Achtsamkeit tut und was jede Meditationsmethode ultimativ tun sollte, ist es, dich darin auszubilden, aus dem Bann auszubrechen, in deinen Gedanken versunken zu sein und Gedanken als Gedanken zur Notiz zu nehmen. Der enorme Unterschied besteht darin, dass man solange man nicht gelernt hat zu meditieren, hilflos, machtlos am Denken ist. Man führt eine Konversation mit sich selbst. Inhalte, seien sie bildlich oder linguistisch, quellen in dein Bewusstsein hervor und das so unaufhörlich, dass man es gar nicht mehr bemerkt, wie weißes Rauschen. Und nicht nur färbt dies deine Erfahrungen vollkommen von Augenblick zu Augenblick – wenn wütende Gedanken entstehen, ist man wütend, wenn depressive Gedanken kommen, ist man depressiv, wenn sie traurig sind, ist man traurig, man wird zu seinen Gedanken – man identifiziert sich auch noch mit ihnen und fühlt sich, als wäre man der Denker seiner Gedanken, man fühlt sich als Selbst, das komplett durch den Fluss des Denkens strukturiert ist. Es produziert alles, was du tust, all deine Intentionen, deine Ziele, deine Handlungen […] und Meditation ist eine Möglichkeit zu erkennen, dass Bewusstsein, was du subjektiv bist, eine vorausgesetzte Bedingung ist. Die Wahrnehmung in der alles auftaucht, Geräusche, Gefühle und Gedanken. Gedanken können zu bloßen Objekten der Wahrnehmung werden.“
+
+Diese Art der Meditation, in der über das Denken denkt und sich von seinen Gedanken abstrahiert, ist eine Möglichkeit der kognitiven Distanzierung.
+Eine andere Möglichkeit besteht darin, sich im Philosophieren zu trainieren. Philosophen zeichnen sich dadurch aus, nicht von einer Idee besessen zu sein, sondern gesunden Skeptizismus gegenüber allen Haltungen zu wahren. Das bedeutet aber auch, dass sie sich in widersprüchliche Weltbilder hineindenken müssen, ohne von Anfang an einem Weltbild den absoluten Vorrang zu geben. Eine Übung für den Philosophen kann es sein, für eine Woche Muslim zu werden, für die nächste Woche Buddhist, eine Woche Christ und eine Woche Atheist. Mal abgesehen davon, dass man natürlich die verschiedenen Lehren erstmal studieren müsste, fällt es den meisten Menschen schwer, sich mit solch widersprüchlichen Weltbildern zu identifizieren. Aber dies ist nötig, um möglichst gute Argumente für bestimmte Positionen zu finden, denn wenn wir nicht an unsere Positionen glauben, werden wir auch keine guten Argumente für sie finden. Wer es schafft, an bestimmte Dinge zu glauben, ohne sich damit übermäßig zu identifizieren, hat es geschafft, sich kognitiv von den Objekten seiner Überzeugung zu distanzieren. 
+
+In Becks Verhaltenstherapie müssen Klienten ihre Gedanken und Überzeugungen kritisch evaluieren. Der erste Schritt ist es, Kognitionen von realen Gegebenheiten zu unterscheiden. Der zweite Schritt ist es, diese Kognitionen dann als Hypothesen zu betrachten, die an der Erfahrung scheitern können. Darin besteht der Unterschied zwischen den introspektiven Gedanken:
+
+„Diese Situation ist eine Katastrophe“ und
+
+„Ich sehe diese Situation, als wäre sie eine Katastrophe.“
+
+In der dritten Welle der kognitiven Verhaltenstherapie nennt man das, was Sam Harris als hilfloses in Gedanken versunken sein bezeichnete, „Fusion“. Fusion ist die Vermischung verbaler und kognitiver Prozesse mit der direkten Erfahrung, sodass das Individuum nicht zwischen beiden unterscheiden kann. Fusion liegt also vor, wenn es keine kognitive Distanzierung gibt. 
+
 
 
 ## 1.22.	Psychopragmatische Rollenethik (Archetypen)
