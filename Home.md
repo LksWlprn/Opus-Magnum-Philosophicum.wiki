@@ -844,7 +844,7 @@ Diogenes sah jede gesellschaftliche Konvention und Tradition als einen äußeren
 ### Argument der Evidenzlast
 ### Gottes Verstecktheit (Schellenberg)
 ### Argument der inkonsistenten Offenbarungen
-### Wieso existiert Gott erschaffen?
+### Wodurch wurde Gott erschaffen?
 ### Widersprüche in den Traditionen
 ### Fortschritt und moralische Entwicklung
 ### Argument vom freien Willen zur Sünde
