@@ -341,7 +341,7 @@ Man darf hier auch nicht falsch verstehen, dass die Stoiker womöglich externe F
 3.	Wohlwollen
 
 Darunter fallen Einstellungen, wie Heiterkeit, Geselligkeit, Respekt, Freundlichkeit und Zuneigung. Epiktetus sagt ganz klar, dass Emotionslosigkeit nicht das stoische Ziel ist:
-> Der Stoiker ist jemand, der mit positiven und negativen Impulsen umgeht und damit, was angemessen ist, um methodisch mit gutem Grund und nicht unvorsichtig zu handeln […], denn ich sollte nicht ungerührt wie Statue sein, sondern meine natürlichen und erworbenen Beziehungen, als ein tugendhafter Mann und als Sohn, Bruder, Vater und Bürger pflegen. (Lehrgespräche, 3.2.2-4)
+> Der Stoiker ist jemand, der mit positiven und negativen Impulsen umgeht und damit, was angemessen ist, um methodisch mit gutem Grund und nicht unvorsichtig zu handeln […], denn ich sollte nicht ungerührt wie eine Statue sein, sondern meine natürlichen und erworbenen Beziehungen, als ein tugendhafter Mann und als Sohn, Bruder, Vater und Bürger pflegen. (Lehrgespräche, 3.2.2-4)
 
 Die zentrale These der Stoiker ist, dass Eudaimonie nicht durch externe Dinge erlangt werden kann. Wenn wir unser Wohlbefinden von externen Dingen abhängig machen, dann ist unser Wohlbefinden nicht echt, sondern künstlich und viel zu fragil. Jeder externe Schock wird unsere mentale Gesundheit zerstören. 
 > Das Erreichen echter Zufriedenheit läuft ultimativ darauf hinaus, wie unsere Lebenseinstellung ist und wie wir unseren Intellekt einsetzen. Nur weil uns etwas gefällt, muss es uns nicht notwendigerweise wirklich glücklich und erfüllt machen. 
