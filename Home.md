@@ -1046,6 +1046,7 @@ Literatur/Videoverweise:
 "Encheiridion" von Epiktet  
 "Lehrgespräche" von Epiktet  
 "Briefe an Lucilius" von Seneca  
+"Über den Zorn" von Seneca  
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
