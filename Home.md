@@ -534,7 +534,7 @@ Epiktet sagt uns, dass wir in der Morgenmeditation über folgende Fragen nachden
 3.	Wer oder was bin ich?
 
 Marcus Aurelius schreibt (2,1):
-> „Gleich in der ersten Morgenstunde sage zu dir: Heute werde ich mit einem vorwitzigen, undankbaren, übermütige, ränkevollen, verleumderischen, ungeselligen Menschen zusammentreffen.“
+> „Gleich in der ersten Morgenstunde sage zu dir: Heute werde ich mit einem vorwitzigen, undankbaren, übermütigen, ränkevollen, verleumderischen, ungeselligen Menschen zusammentreffen.“
 
 Dies muss nicht in Wirklichkeit der Fall sein, sondern kann als Training dafür betrachtet werden, wenn es einmal der Fall sein sollte.
 > All diese Fehler haften an ihnen nur wegen ihrer Unkenntnis des Guten und des Bösen. Ich hingegen sehe es ein, dass das Gute seinem Wesen nach schön, das Böse hässlich ist, und weiß von der Natur selbst des Fehlenden, dass sie mit der meinigen verwandt ist, nicht sowohl desselben Blutes und Samens als vielmehr derselben Vernunft, des gleichen göttlichen Funkens teilhaftig. Auch weiß ich, dass weder er noch sonst ein Mensch mich beschädigen kann; denn niemand vermag es, mich in etwas Schändliches zu verwickeln; aber ebenso wenig kann ich dem, der mir verwandt ist, zürnen oder ihm gram sein; sind wir ja vielmehr zu gemeinschaftlicher Wirksamkeit da, wie Füße, Hände, Augenlider, die oberen und unteren Reihe der Zähne. Einander entgegenwirken wäre mithin naturwidrig, sich über jemanden zu erzürnen und sich von ihm abzuwenden, hieße aber ihm entgegenzuwirken. 
