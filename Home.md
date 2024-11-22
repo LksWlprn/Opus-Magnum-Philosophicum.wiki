@@ -779,7 +779,7 @@ Dieser Mann verbringt sein Leben ohne Langeweile, indem er jeden Tag um einen kl
 > 
 > Woher kommt es, dass dieser Mann, der vor ein paar Monaten seinen einzigen Sohn verloren hat oder der heute Morgen so betrübt war durch Prozesse und Streitigkeiten, jetzt nicht mehr daran denkt? Wundern Sie sich nicht; er ist ganz in der Beobachtung des Wildschweins vertieft, das seine Hunde seit sechs Stunden so heftig jagen. Er braucht nichts weiter. Wie traurig ein Mensch auch sein mag, er ist für die Zeit glücklich, wenn man ihn zu irgendeiner Unterhaltung überreden kann; und wie glücklich ein Mensch auch sein mag, er wird bald unzufrieden und elend sein, wenn er nicht abgelenkt und beschäftigt wird durch eine Leidenschaft oder ein Streben, das verhindert, dass Langeweile ihn übermannt. Ohne Unterhaltung gibt es keine Freude; mit Unterhaltung gibt es keine Traurigkeit. Und das ist auch das Glück der Menschen in hohen Positionen, dass sie eine Vielzahl von Menschen haben, die sie unterhalten und die Macht haben, sich in diesem Zustand zu halten.
 
-Bereits durch den im Absurdismus behandelten Nihilismus sollte jedem Philosophen klar sein, dass wahrer Lebenssinn nicht existiert. Sinn in der Natur zu suchen basiert auf dem Fehlschluss, das Fragen bezüglich eines emergenten Phänomens auf niedrigere Emergenzebenen angewandt werden könnten. Sinn entsteht erst auf der Emergenzebene der Psychologie. Ihn in tieferen Ebenen, wie der Physik, zu suchen, ist wie die Frage danach, welche Viskosität ein Elektron hat. Viskosität ist, wie Temperatur, ein makroskopisches statistisches Phänomen, das für einzelne Teilchen keine Bedeutung hat. Die Antwort des Ludoismus auf die Frage nach dem Sinn des Lebens lautet daher, dass wir selbst als Spieler des Spiels, der entscheiden kann, welche Art von Spiel er oder sie spielen will, die Wahl über unseren Lebenssinn haben. Das Ziel des Spiels, das wir wählen zu spielen, bestimmt den Sinn, für den wir uns entscheiden. Da wir allerdings unzählige Spiele gleichzeitig spielen, ist die präzisere Perspektive, dass ein solches Spiel, für das wir unser Leben aufopfern (womit nicht gemeint ist, dass wir dafür sterben würden), ein Spiel ist, dessen Ziel unseren Lebenssinn manifestiert. Pascals Text ist hier lediglich eine gute Umrahmung des Konzepts, die aufzeigt, wie Sinn und Spielziele zusammenhängen und in welchem Rahmen ein Sinn in den Dingen gefunden werden kann.
+Bereits durch den im Absurdismus behandelten Nihilismus sollte jedem Philosophen klar sein, dass wahrer Lebenssinn nicht existiert. Sinn in der Natur zu suchen basiert auf dem Fehlschluss, dass Fragen bezüglich eines emergenten Phänomens auf niedrigere Emergenzebenen angewandt werden könnten. Sinn entsteht erst auf der Emergenzebene der Psychologie. Ihn in tieferen Ebenen, wie der Physik, zu suchen, ist wie die Frage danach, welche Viskosität ein Elektron hat. Viskosität ist, wie Temperatur, ein makroskopisches statistisches Phänomen, das für einzelne Teilchen keine Bedeutung hat. Die Antwort des Ludoismus auf die Frage nach dem Sinn des Lebens lautet daher, dass wir selbst als Spieler des Spiels, der entscheiden kann, welche Art von Spiel er oder sie spielen will, die Wahl über unseren Lebenssinn haben. Das Ziel des Spiels, das wir wählen zu spielen, bestimmt den Sinn, für den wir uns entscheiden. Da wir allerdings unzählige Spiele gleichzeitig und über unser Leben hinweg spielen, ist die präzisere Perspektive, dass ein solches Spiel, für das wir unser Leben aufopfern (womit nicht gemeint ist, dass wir dafür sterben würden), ein Spiel ist, dessen Ziel unseren Lebenssinn manifestiert. Pascals Text ist hier lediglich eine gute Umrahmung des Konzepts, die aufzeigt, wie Sinn und Spielziele zusammenhängen und in welchem Rahmen ein Sinn in den Dingen gefunden werden kann.
 
 
 
@@ -2169,15 +2169,4 @@ https://www.youtube.com/watch?v=c9wTNu5ToQU
 
 ### Post-Scarcity-Anarchismus
 "Post-Scarcity Anarchism" von Murray Bookchin  
-"Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
-"The Prosperous Society" von Yoram Kirsh  
-
-
-https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
-https://www.youtube.com/watch?v=TqKQ94DtS54  
-https://www.youtube.com/watch?v=XAJeYe-abUA  
-https://www.youtube.com/watch?v=8lJJ_QqIVnc  
-https://www.youtube.com/watch?v=R2rPcnWdino&list=PLIIOUpOge0LvQYACAZwizb8gqtXL-10PC  
-
-
-
+"Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifki
