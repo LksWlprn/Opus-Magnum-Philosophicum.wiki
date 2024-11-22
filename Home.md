@@ -153,7 +153,7 @@ Und er rät uns, stets das Positive in den Dingen zu sehen:
 
 ### Elenchus 
 Das sokratische Gespräch ist Teil vieler psychotherapeutischen Richtungen. In der Philosophie bezeichnet man das sokratische Gespräch als Elenchus, was so viel wie „Testen“ oder „Entkräften“ bedeutet. In Platons Laches wird beispielsweise ein Elenchus zwischen Sokrates und Laches dargelegt, in welchem Sokrates Unwissen in sokratischer Ironie vorgibt, um Laches zu testen, wie dieser Tapferkeit definieren würde. Laches beginnt dabei mit einer sehr engen auf das Schlachtfeld bezogenen Definition der Tapferkeit:
-> „Wenn jemand pflegt in Reihe und Glied Stand haltend die Feinde abzuwehren und nicht zu fliehen, so wisse das ein solcher tapfer ist.“
+> „Wenn jemand pflegt in Reihe und Glied Stand haltend die Feinde abzuwehren und nicht zu fliehen, so wisse, dass ein solcher tapfer ist.“
 
 Sokrates führt Laches daraufhin zu einer allgemeineren Definition, indem er verschiedene Beispielsituationen beleuchtet und Widersprüche aufdeckt. Oft wird im sokratischen Gespräch klar, dass herkömmliche Definitionen zu eng oder zu weit gegriffen sind. So kommt Laches beispielsweise auf die Beharrlichkeit als Teil der Tapferkeit, aber Sokrates exponiert, dass jemand, der sein Geld beharrlich spart, obwohl er nur durch Ausgeben des Geldes gewinnen wird, oder der Arzt, der beharrlich seinem Patienten Essen und Trinken vorbehält, nicht tapfer ist. Später gesellt sich Nikias hinzu und definiert die Tapferkeit als die Kunde der Gefahr, bzw. das auf Basis der Verständnis von Gefahr geschehende Handeln. Da ein Tier kein tieferes Verständnis von Gefahr entwickeln kann, könne es nur töricht oder kühn, aber niemals tapfer handeln. Sokrates hält aber entgegen, dass Gefahr das zukünftige Übel sei und Tapferkeit nicht nur das Verständnis des künftigen Übels erfordere, sondern auch des gegenwärtigen und des vergangenen. Damit kommt er jedoch zum Schluss, dass Nikias in Wirklichkeit die Tugend und nicht die Tapferkeit beschreibt, da die Tapferkeit nur ein Teil der Tugend ist. Im Endeffekt schaffen die Männer es nicht, eine gute Definition zu finden, aber sie kommen zumindest der Wahrheit näher, indem sie verschiedene Gedankengänge durchgehen und ausschließen. 
 
@@ -2173,4 +2173,4 @@ https://www.youtube.com/watch?v=c9wTNu5ToQU
 
 ### Post-Scarcity-Anarchismus
 "Post-Scarcity Anarchism" von Murray Bookchin  
-"Die Null-Grenzkosten-
+"Die Null-Gren
