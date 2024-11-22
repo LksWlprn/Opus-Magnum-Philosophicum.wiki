@@ -2133,6 +2133,7 @@ https://www.nber.org/papers/w32255
 "Mars - Prospective Energy and Material Resources" von Viorel Badescu  
 "How to Live on Mars" von Robert Zubrin  
 
+https://slatestarcodex.com/2014/07/30/meditations-on-moloch/  
 https://www.youtube.com/watch?v=vLUpmvjNmcM  
 
 ### Neo-Chartalismus
