@@ -549,6 +549,7 @@ Aurelius, Epiktet und Seneca sprechen alle auch von einer zweiten pythagoräisch
 4.	Wo habe ich gegen meine eigenen Prinzipien verstoßen?
 5.	Was tat ich, das unfreundlich, unsozial, rücksichtslos war?
 6.	Wo habe ich verfehlt zu tun, was ich hätte tun sollen?
+
 Hadot schrieb 2002:
 
 > Als erstens sollten wir am Morgen im Voraus durchgehen, was wir am Tag zu tun haben und darüber entscheiden, welche Prinzipien uns leiten und unsere Taten inspirieren sollten. Am Abend sollten wir uns selbst überprüfen, um uns unserer Fehler oder unserer Fortschritte bewusst zu werden.
