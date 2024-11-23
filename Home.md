@@ -504,7 +504,7 @@ Beck wandte diese Methode beispielsweise bei suizidalen Patienten an. Er schrieb
 > 	Diese Technik beinhaltet drei Schritte, denen der Klient folgt:
 > 1.	Sich in einer aussichtslosen und herausfordernden Situation zu sehen.
 > 2.	Sich selbst zu erlauben, Verzweiflung und suizidale Gedanken zu spüren.
-> 3.	Die eigenen Probleme zu bekämpfen, indem mögliche Lösungen einstudiert und wiederholt, trotz negativer Gefühle.
+> 3.	Die eigenen Probleme zu bekämpfen, indem mögliche Lösungen einstudiert und wiederholt werden, trotz negativer Gefühle.
 
 Beck schrieb 2005:
 > Indem der Patient das, was er fürchtet, überprüft, kann er beginnen, die Möglichkeit des befürchteten Ereignisses zu akzeptieren. Im Überprüfungsprozess wirkt er seiner Tendenz zur Vermeidung entgegen. Zu Beginn einer Überprüfung dachte eine Patientin, die Angst davor hatte, alt zu werden: 'Es ist zu schrecklich, um sich dem zu stellen. Ich kann nicht glauben, dass das passiert.' Später war sie in der Lage, sich direkt und mit minimaler Angst vorzustellen, wie es wäre, alt zu sein. Der Überprüfungsprozess bringt den Patienten dazu, sich der Realität der Situation zu stellen und macht es leichter, sie zu akzeptieren.
