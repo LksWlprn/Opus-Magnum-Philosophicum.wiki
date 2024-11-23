@@ -489,6 +489,28 @@ Man wird auch einsehen, dass man nicht darüber frustriert ist, keine Flügel zu
 Das Memorisieren stoischer Prinzipien geht über das einfache Erinnern der Doktrinen insoweit hinaus, als man vollwertige Visualisierungen erzeugen soll, womöglich indem man gute Analogien oder Beispielsituationen findet, durch die es einem möglich wird, die Prinzipien wirklich zu durchschauen und an verschiedene Lebenslagen anzupassen. Die Prinzipien müssen in Leib und Seele übergehen, man muss sie im Schlaf können. Denn wenn der Geist die Prinzipien vergisst, wird die Person ihr Verhalten nicht verbessern können. Xenophon schrieb dazu:
 > Ich beobachte nämlich, dass ebenso wie die epische Dichtung aus den Gedanken derjenigen verschwindet, die sie nicht wiederholen, auch diejenigen, die die Lehren ihrer Lehrer vernachlässigen, dazu neigen, sie zu vergessen. Wenn nun jemand den Rat, den er erhalten hat, vergisst, bedeutet dies auch, dass er den Einfluss vergessen hat, der sein Herz zur Selbstdisziplin anregte; und wenn er dies vergessen hat, ist es nicht überraschend, dass er auch die Selbstdisziplin vergisst.
 
+Visualisierung ist für die Stoiker auch in einem anderen Zusammenhang bedeutsam, der als emotionale Unterstützung der Doktrinen verwendet werden kann. Es handelt sich um eine Meditationsform, die sich Premeditatio Malorum (negative Vormeditation) nennt. Die Methode stammt ursprünglich von den kynischen Philosophen und wurde später von den stoischen Philosophen übernommen. Die Technik wurde durch die Veröffentlichungen von Seneca in den Epistulae Morales ad Lucilium populär gemacht. Es wird angenommen, dass sie eine der üblichen Formen stoischer spiritueller Übungen war.
+
+Im Gegensatz zum allgemeinen Fokus der kreativen Visualisierung, bei der eine imaginäre positive psychologische und physiologische Reaktion hervorgerufen werden soll, konzentriert sich die negative Visualisierung darauf, den Praktizierenden auf die negativen Folgen realistischer Lebensszenarien vorzubereiten. Ziel ist es, ihn zu desensibilisieren oder psychische Widerstandskraft zu entwickeln, um für echte Verluste gerüstet zu sein, sowie ein Gefühl der Dankbarkeit gegenüber den realen Dingen oder dem tatsächlichen Status zu erzeugen, den der Praktizierende hat. Der Schweregrad der negativen Visualisierung reicht von so mild wie dem Gedanken an ein kleines Ärgernis, z.B. den Verzicht auf ein kleines Vergnügen, bis hin zu so schwerwiegend wie dem völligen Eintauchen in ein vorgestelltes Szenario, in dem die schlimmsten Ängste des Praktizierenden tatsächlich eingetreten sind, z.B. der Verlust von Ressourcen, Status oder Leben.   
+Bevor man dies jedoch tut, möchte ich hinzufügen, dass man den Szenarien, die man sich ausmalt, keine Eintrittswahrscheinlichkeiten beimessen sollte. Es ist nicht das Ziel dieser Meditation, stets schlechte Erwartungen zu haben und sich so das Leben zur Hölle zu machen, weil man immer darauf wartet, dass etwas Schlimmes passiert. Während man sich die Katastrophe vorstellt, ist es ratsam, rationale Argumente durchzugehen und Bewältigungsleitsätze zu wiederholen. 
+
+Foucault beschrieb 1988 die negative Visualisierung durch Gliederung in drei Aspekte:
+
+1.	Es handelt sich nicht um eine Prognose, wie die Zukunft womöglich aussehen könnte, sondern es geht darum das schlimmstmögliche Szenario zu visualisieren, egal wie die Wahrscheinlichkeiten dafür stehen.
+2.	Man sollte die Dinge nicht visualisieren, wie sie in ferner Zukunft stattfinden, sondern als würden sie jetzt gerade passieren. Stelle dir beispielsweise nicht vor, dass du verbannt werden könntest, sondern dass du bereits verbannt wurdest und Folter und dem Sterbeprozess ausgesetzt bist.
+3.	Man tut dies nicht, um unbeschreibliches Leid zu spüren, sondern um sich zu vergewissern, dass dies keine echten Missstände sind. Wir lernen, es zu akzeptieren.
+
+Beck wandte diese Methode beispielsweise bei suizidalen Patienten an. Er schrieb 1979:
+> 	Diese Technik beinhaltet drei Schritte, denen der Klient folgt:
+> 1.	Sich in einer aussichtslosen und herausfordernden Situation zu sehen.
+> 2.	Sich selbst zu erlauben, Verzweiflung und suizidale Gedanken zu spüren.
+> 3.	Die eigenen Probleme zu bekämpfen, indem mögliche Lösungen einstudiert und wiederholt, trotz negativer Gefühle.
+
+Beck schrieb 2005:
+> Indem der Patient das, was er fürchtet, überprüft, kann er beginnen, die Möglichkeit des befürchteten Ereignisses zu akzeptieren. Im Überprüfungsprozess wirkt er seiner Tendenz zur Vermeidung entgegen. Zu Beginn einer Überprüfung dachte eine Patientin, die Angst davor hatte, alt zu werden: 'Es ist zu schrecklich, um sich dem zu stellen. Ich kann nicht glauben, dass das passiert.' Später war sie in der Lage, sich direkt und mit minimaler Angst vorzustellen, wie es wäre, alt zu sein. Der Überprüfungsprozess bringt den Patienten dazu, sich der Realität der Situation zu stellen und macht es leichter, sie zu akzeptieren.
+
+
+
 ### Umgang mit Wut
 Nun kommen wir speziell zum Thema der Wutbeherrschung. Auch hierzu hat Albert Ellis vier Prinzipien angegeben, die ganz direkt mit Marcus Aurelius‘ Prinzipien zur Wutbeherrschung verglichen werden können, die Aurelius im 11. Buch bespricht. Wir betrachten hier Ellis Prinzipien und ordnen verschiedene Bemerkung von Marcus Aurelius zu, die auf dieselben Ansätze zurückgeführt werden können.
 1.	Dies entspricht dem dritten Punkt aus der Elf-Ursachen Liste. Statt andere zu kritisieren oder zu beschuldigen, sollte man daran denken, dass solche Taten meistens aus Dummheit, Unwissenheit oder emotionaler Störung heraus entstehen. Akzeptiere, dass Menschen solche dummen Dinge tun. 
