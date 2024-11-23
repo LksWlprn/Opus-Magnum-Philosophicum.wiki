@@ -1871,6 +1871,7 @@ https://www.youtube.com/watch?v=k9nCpRpUP0M
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
 "Der Ursprung des Bewusstseins durch den Zusammenbruch der bikameralen Psyche" von Julian Jaynes  
 
+https://discovery.ucl.ac.uk/id/eprint/1420158/1/BielettoPhDThesis.pdf ("Consciousness, Functional Isomorphism and the Replacement Thought Experiment" von Mauricio Bueno)   
 https://link.springer.com/book/10.1007/978-1-4471-5125-8  
 https://plato.stanford.edu/entries/functionalism/   
 https://plato.stanford.edu/entries/qualia/   
