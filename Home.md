@@ -467,7 +467,7 @@ Auch Epiktet beschreibt den Prozess auf diese Weise:
 ## 1.12.	Disziplin, Training, kognitive Umstrukturierung und Umgang mit Wut
 
 ### Training
-Selbstbeherrschung ist für die Stoiker nur durch anhaltendes Training erreichbar. Man kann niemals erwarten, ohne ständige Anwendung stoischer Lehren zum gewünschten Resultat zu kommen. Daher war für die Philosophie für die Stoiker nicht nur eine mentale Tätigkeit, sondern hatte immer auch einen praktischen Charakter. Die Erkenntnisse, die man gewonnen hatte, musste man im Alltag anwenden, lehren und sich selbst immer wieder bewusst machen.
+Selbstbeherrschung ist für die Stoiker nur durch anhaltendes Training erreichbar. Man kann niemals erwarten, ohne ständige Anwendung stoischer Lehren zum gewünschten Resultat zu kommen. Daher war die Philosophie für die Stoiker nicht nur eine mentale Tätigkeit, sondern hatte immer auch einen praktischen Charakter. Die Erkenntnisse, die man gewonnen hatte, musste man im Alltag anwenden, lehren und sich selbst immer wieder bewusst machen.  
 Epiktet sagte:
 > „Das Lernen allein genügt nicht, sondern man muss auch die Gewöhnung hinzunehmen und dann die Übung.“
 
