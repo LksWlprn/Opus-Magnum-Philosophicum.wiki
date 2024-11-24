@@ -1249,7 +1249,7 @@ Aus dieser Beobachtung ziehe ich ein allgemeingültiges Prinzip: Meine einzigen 
 Dieses Prinzip werden wir gleich genauer unter die Lupe nehmen. 
 
 # Ethischer-Subjektivismus
-## 23.1.	Kopenhagener Deutung der Ethik
+## 23.1.	Kopenhagener Deutung der Ethik und moralisches Glück
 ## 23.2.	Ideal Observer Theorie
 ## 23.3.	Prinzip vom perfekten Verständnis
 
@@ -1764,9 +1764,8 @@ Literatur/Videoverweise:
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
 "Also sprach Zarathustra" von Friedrich Nietzsche  
-"Jenseits von Gut und Böse" von Friedrich Nietzsche  
-"Zur Genealogie der Moral" von Friedrich Nietzsche  
-
+"Jenseits von Gut und Böse" von Friedrich Nietzsche    
+"… trotzdem Ja zum Leben sagen" von Viktor Frankl  
 
 https://philpapers.org/rec/ZUBNAE  
 
@@ -1775,6 +1774,7 @@ https://philpapers.org/rec/ZUBNAE
 
 
 "Motivation and Desire" von David Buss  
+"Zur Genealogie der Moral" von Friedrich Nietzsche  
 "The Nature of Rationality" von Robert Nozick  
 "Neuropsychodynamische Psychiatrie" von Böker, Hartwich und Northoff   
 "The Elephant in the Brain" von Robin Hanson  
@@ -1783,6 +1783,7 @@ https://philpapers.org/rec/ZUBNAE
 "The Scout Mindset" von Julia Galef   
 "Beziehungen zwischen dem Ich und dem Unbewussten" von Carl Jung  
 "Aion" von Carl Jung  
+"Attached: The New Science of Adult Attachment" von Levine und Heller   
 "The Couples Therapy Companion" von Russell Grieger   
 "Wittgenstein and the Limits of Language" von Hanne Appelqvist  
 "Der Dunkle Wald" von Cixin Liu  
@@ -1795,10 +1796,12 @@ https://grabbyaliens.com/
 "Feynman Lectures" von Richard Feynman  
 "Information-Consciousness-Reality" von James Glattfelder  
 
+https://plato.stanford.edu/entries/physicalism/   
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 
 ### Superdeterminismus
 
+https://plato.stanford.edu/entries/bell-theorem/   
 https://plato.stanford.edu/entries/determinism-causal/  
 https://www.youtube.com/watch?v=ytyjgIyegDI  
 https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00139/full  
@@ -1808,6 +1811,9 @@ https://arxiv.org/pdf/2309.12299
 https://arxiv.org/pdf/2010.01327   
 https://arxiv.org/pdf/1105.4326   
 https://arxiv.org/pdf/2211.01331  
+https://link.springer.com/article/10.1007/s11229-022-03832-6   
+https://philpapers.org/archive/BAAWDT.pdf   
+
 https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7  
 
 
@@ -1838,6 +1844,9 @@ https://thefreewillshow.com/
 "A Project to find the Fundamental Theory of Physics" von Stephen Wolfram  
 "A New Kind of Science" von Stephen Wolfram  
 
+https://plato.stanford.edu/entries/philosophy-mathematics/   
+https://plato.stanford.edu/entries/proof-theory-development/   
+https://plato.stanford.edu/entries/proof-theory/   
 https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/  
 https://www.wolframphysics.org/technical-introduction/  
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-gravitational-properties-of-the-wolfram-model.pdf  
@@ -1849,15 +1858,24 @@ https://www.youtube.com/watch?v=5LWQPGjAs3M
 
 ### Mereologischer Nihilismus
 
+https://plato.stanford.edu/entries/mereology/  
+https://plato.stanford.edu/entries/problem-of-many   
+https://plato.stanford.edu/entries/material-constitution/   
+
+
 ### Epistemischer Strukturenrealismus
 
 https://link.springer.com/book/10.1007/978-94-007-2579-9  
 https://link.springer.com/book/10.1007/978-3-319-04199-5  
+https://plato.stanford.edu/entries/models-science/   
+https://plato.stanford.edu/entries/science-mechanisms/   
 
 ### Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
 
+https://iep.utm.edu/persp-sc/   
+https://plato.stanford.edu/entries/qm-modal/   
 https://link.springer.com/article/10.1007/s10701-024-00769-3  
 https://writings.stephenwolfram.com/2023/12/observer-theory/    
 https://bunchberry.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453  
@@ -1904,6 +1922,7 @@ https://plato.stanford.edu/entries/qualia/
 https://plato.stanford.edu/entries/qualia-inverted/  
 https://philarchive.org/rec/ZUBTAA  
 https://philarchive.org/rec/ZUBWIA  
+https://plato.stanford.edu/entries/chinese-room/    
 https://www.researchgate.net/publication/282120673_The_Philosophical_High_Ground_Our_World_through_the_Eyes_of_Descartes_Spinoza_Leibniz_Locke_Berkeley_Hume_and_Kant  
 https://www.youtube.com/watch?v=tBE06SdgzwM  
 https://www.youtube.com/watch?v=zO0slzSuxpI  
@@ -1921,17 +1940,23 @@ https://www.jstor.org/stable/2179892
 ### Computationalismus
 
 "Society of Mind" von Marvin Minsky   
+"Kinds of Minds: Toward an Understanding of Consciousness" von Daniel Dennett   
+"The Intentional Stance" von Daniel Dennett   
+"The Routledge Handbook of the Computational Mind" von Sprevak und Colombo  
+"The Mechanical Mind" von Tim Crane   
 "Das Geheimnis des menschlichen Denkens" von Ray Kurzweil   
 "On Intelligence" von Jeff Hawkins   
 "A thousand Brains" von Jeff Hawkins  
 "The Computing Dendrite - From Structure to Function" von Cuntz, Remme und Torben-Nielsen  
 "From Neuron to Cognition via Computational Neuroscience" von Arbib und Bonaiuto  
  
-
+https://plato.stanford.edu/entries/computational-mind/   
+https://web-archive.southampton.ac.uk/cogprints.org/7150/1/10.1.1.83.5248.pdf   
 https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
 
 ### Empirismus
 "Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
+"The Structure of Empirical Knowledge" von Laurence BonJour
 
 https://www.jstor.org/stable/27744680  
 https://www.jstor.org/stable/10.5406/pluralist.8.1.0031  
@@ -1957,29 +1982,36 @@ https://medium.com/@brett_91027/knowledge-need-not-be-justified-true-nor-believe
 
 "Probability Theory - The Logic of Science" von E.T. Jaynes  
 
+https://plato.stanford.edu/entries/epistemology-bayesian/   
+https://plato.stanford.edu/entries/probability-interpret/    
 https://www.youtube.com/watch?v=4hHA-oqpNig  
 https://www.youtube.com/watch?v=o1MdtyLL3Uw  
 https://www.youtube.com/watch?v=HZGCoVF3YvM  
 https://www.youtube.com/watch?v=U_85TaXbeIo  
 https://www.youtube.com/watch?v=lG4VkPoG3ko  
 https://www.youtube.com/watch?v=R13BD8qKeTg  
-
+https://plato.stanford.edu/entries/quantum-bayesian/   
 
 https://philarchive.org/rec/ZUBTPN  
 
 ### Methodologischer Naturalismus
 
+https://plato.stanford.edu/entries/naturalism/  
+
 ### Skeptizismus
 
 
-
+"Meditationen über die Erste Philosophie, in welcher die Existenz Gottes und die Unsterblichkeit der Seele bewiesen wird" von René Descartes
 "Schnelles Denken, langsames Denken" von Daniel Kahneman  
 "Demon-Haunted World" von Carl Sagan  
 "Manufacturing Consent" von Noam Chomsky   
 "What's Our Problem" von Tim Urban  
 "Merchants of Doubt" von Oreskes und Conway  
 "Truth Decay" von Kavanagh und Rich  
+"Lying" von Sam Harris   
 
+https://plato.stanford.edu/entries/skepticism/   
+https://plato.stanford.edu/entries/perception-problem/   
 https://www.youtube.com/@SimonClark  
 https://www.youtube.com/watch?v=J1KGnCj_cfM  
 
@@ -1990,6 +2022,7 @@ https://www.youtube.com/watch?v=J1KGnCj_cfM
 "Der Gotteswahn" von Richard Dawkins  
 "The End of Faith" von Sam Harris   
 "Islam and the Future of Tolerance" von Sam Harris  
+"Waking Up" von Sam Harris   
 "Das Wunder des Theismus" von J.L. Mackie   
 "Knowledge and Christian Belief" von Alvin Plantinga  
 "Five Proofs of the Existence of God" von Edward Feser  
@@ -2000,6 +2033,16 @@ https://www.youtube.com/watch?v=J1KGnCj_cfM
 
 
 https://religions.wiki/index.php/Arguments_against_the_existence_of_god  
+https://plato.stanford.edu/entries/atheism-agnosticism/   
+https://plato.stanford.edu/entries/divine-hiddenness/   
+https://plato.stanford.edu/entries/ontological-arguments/   
+https://plato.stanford.edu/entries/teleological-arguments/   
+https://plato.stanford.edu/entries/cosmological-argument/  
+https://plato.stanford.edu/entries/moral-arguments-god/   
+https://plato.stanford.edu/entries/god-necessary-being/   
+https://plato.stanford.edu/entries/pascal-wager/    
+https://plato.stanford.edu/entries/pragmatic-belief-god/   
+https://plato.stanford.edu/entries/evil/   
 
 ### Metaethischer Kognitivismus
 
@@ -2010,9 +2053,12 @@ https://religions.wiki/index.php/Arguments_against_the_existence_of_god
 "The Moral Landscape" von Sam Harris  
 "Against Empathy" von Paul Bloom   
 
-
+https://plato.stanford.edu/entries/moral-sentimentalism/   
+https://forum.effectivealtruism.org/posts/QXpxioWSQcNuNnNTy/the-copenhagen-interpretation-of-ethics   
+https://plato.stanford.edu/entries/moral-luck/   
 https://philarchive.org/rec/ARNMAW  
 https://philarchive.org/rec/ZUBWSI  
+https://plato.stanford.edu/entries/russell-moral    
 
 ### Welfarismus
 
@@ -2024,6 +2070,8 @@ https://plato.stanford.edu/entries/well-being/
 https://plato.stanford.edu/entries/utilitarianism-history/  
 https://plato.stanford.edu/entries/common-good/  
 https://ourworldindata.org/  
+https://plato.stanford.edu/entries/ramsey-economics/   
+https://plato.stanford.edu/entries/justice-distributive/  
 
 
 ### Präferenzutilitarismus
@@ -2035,7 +2083,8 @@ https://ourworldindata.org/
 
 https://plato.stanford.edu/entries/preferences/  
 https://plato.stanford.edu/entries/consequentialism/  
-https://en.wikipedia.org/wiki/Negative_utilitarianism  
+https://en.wikipedia.org/wiki/Negative_utilitarianism    
+https://plato.stanford.edu/entries/moral-decision-uncertainty/    
 https://www.youtube.com/watch?v=EOhA_TgV54g  
 https://www.youtube.com/watch?v=5rErE7J_CxQ  
 
@@ -2044,6 +2093,12 @@ https://www.youtube.com/watch?v=5rErE7J_CxQ
 "The Most Good You can do" von Peter Singer  
 "Doing Good Better" von William MacAskill  
 
+https://www.lesswrong.com/tag/effective-altruism  
+https://forum.effectivealtruism.org/handbook   
+https://forum.effectivealtruism.org/posts/T975ydo3mx8onH3iS/ea-is-about-maximization-and-maximization-is-perilous   
+https://forum.effectivealtruism.org/posts/FpjQMYQmS3rWewZ83/effective-altruism-is-a-question-not-an-ideology   
+https://plato.stanford.edu/entries/philanthropy/   
+https://plato.stanford.edu/entries/altruism/   
 
 ### Longtermismus
 "What We owe the Future" von William MacAskill  
@@ -2062,6 +2117,7 @@ https://www.youtube.com/watch?v=VvVVO3SZn4I
 
 "Better Never to Have Been" von David Benatar  
 
+https://plato.stanford.edu/entries/parenthood/   
 https://www.youtube.com/watch?v=aLHmBX3Q850  
 https://www.youtube.com/watch?v=XP_0Nn6ATEo   
 https://www.youtube.com/watch?v=Z7NFgWQ5FYg  
@@ -2074,13 +2130,18 @@ https://www.youtube.com/watch?v=Z7NFgWQ5FYg
 "Of the Original Contract" von David Hume  
 "Theorie der Gerechtigkeit" von John Rawls  
 
+https://plato.stanford.edu/entries/paternalism/   
 https://plato.stanford.edu/entries/contractarianism/  
 https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/13679/Sachs_2016_PAS_Contractarianism_AAM.pdf;jsessionid=928554C7BAFD0967343FF98476C9ADE0  
 https://philpapers.org/rec/SACCRO-3  
 
 ### Rechtspositivismus
+"The Concept of Law" von H.L.A. Hart  
 
-
+https://plato.stanford.edu/entries/law-limits/   
+https://plato.stanford.edu/entries/legal-positivism/  
+https://plato.stanford.edu/entries/law-interpretivist/  
+https://plato.stanford.edu/entries/legal-obligation/   
 https://www.youtube.com/watch?v=ATtqAjOkqwk  
 https://www.youtube.com/watch?v=0F62gA1LGfw&list=PL7YPshZMeLIbkhDcwdyhyCFlA6Na9nvn8  
 https://www.youtube.com/watch?v=914iRvd1_Ck  
@@ -2094,6 +2155,7 @@ https://plato.stanford.edu/entries/legal-obligation/
 https://plato.stanford.edu/entries/civil-disobedience/  
 https://plato.stanford.edu/entries/loyalty/  
 https://forum.effectivealtruism.org/posts/CfcvPBY9hdsenMHCr/integrity-for-consequentialists-1    
+https://plato.stanford.edu/entries/integrity/   
      
 ### Meritokratischer Pragmatismus
 "The Aristocracy of Talent" von Adrian Wooldridge  
@@ -2113,6 +2175,7 @@ https://www.youtube.com/watch?v=fM6Yte8-75s
 
 "Die Schatten der Globalisierung" von Joseph Stiglitz  
 
+https://plato.stanford.edu/entries/international-law/   
 
 ### Kontingenter Pazifismus
 "The Ethics of War" von Bertrand Russell  
@@ -2143,6 +2206,10 @@ https://www.jstor.org/stable/23557456
 "Men without Work" von Nicholas Eberstadt  
 "The Ethics and Economics of the Basic Income Guarantee" von Karl Widerquist  
 
+https://plato.stanford.edu/entries/social-choice/   
+https://plato.stanford.edu/entries/arrows-theorem/   
+https://plato.stanford.edu/entries/social-institutions/  
+https://plato.stanford.edu/entries/social-minimum/   
 https://philpapers.org/rec/SACCAI   
 https://www.nber.org/papers/w32255  
 
@@ -2233,7 +2300,7 @@ https://www.youtube.com/watch?v=c9wTNu5ToQU
 "Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
 "The Prosperous Society" von Yoram Kirsh  
 
-
+https://plato.stanford.edu/entries/anarchism/   
 https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
 https://www.youtube.com/watch?v=TqKQ94DtS54  
 https://www.youtube.com/watch?v=XAJeYe-abUA  
