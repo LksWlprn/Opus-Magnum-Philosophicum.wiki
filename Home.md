@@ -1760,6 +1760,7 @@ Literatur/Videoverweise:
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
 "Antifragilität" von Nassim Taleb  
 "The Rise of Victimhood Culture" von Campbell und Manning   
+"How to Change Your Mind: What the New Science of Psychedelics Teaches Us About Consciousness, Dying, Addiction, Depression, and Transcendence" von Michael Pollan   
 
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
