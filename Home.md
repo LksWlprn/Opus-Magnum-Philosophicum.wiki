@@ -293,7 +293,7 @@ Den Grund, aus welchem die meisten Menschen sich eher an externen Zielen orienti
 Oftmals werden Klienten eine große Diskrepanz zwischen ihren authentischen Werten und ihren Verhaltensweisen feststellen. Das führt ganz automatisch zum nächsten therapeutischen Schritt, seine Verhaltensweisen an seine wahren Werte anzupassen. Marcus Aurelius forderte sich auf:
 > „Lass davon ab, über die nötigen Eigenschaften eines guten Mannes nachzudenken – sei einer!“ (10,16)
 
-Es wichtig, in dieser Art der Therapie die eigenen Werte gut zu definieren und sich durch ihre Anwendung ihrer Bedeutung immer bewusster und klarer zu werden.
+Es ist wichtig in dieser Art der Therapie die eigenen Werte gut zu definieren und sich durch ihre Anwendung ihrer Bedeutung immer bewusster und klarer zu werden.
 
 Für die Stoiker ist Wertschätzung gleichzusetzen mit einem Kontrollversuch. Was wir wertschätzen ist, was wir zu kontrollieren versuchen. Wenn mir etwas egal ist, und somit keinen Wert für mich hat, überlasse ich es einfach sich selbst. Was jedoch von Wert für mich ist, damit beschäftige ich mich, um es lenken zu können, damit es mich glücklich macht. Gehen wir ein paar Beispiele durch. 
 
