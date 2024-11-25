@@ -167,6 +167,7 @@ Beispielsweise kommt es oft zu kognitiver Dissonanz, wenn man versucht, etwas gu
 
 
 ### Mentale Probe 
+Um die eigenen kognitiven Verzerrung zu erkennen, muss man zum Prüfer seiner Realität werden, seinen Alltag genau beobachten und Informationen sammeln, die so objektiv wie möglich gehalten werden, um zu sehen, ob sie den eigenen Überzeugungen widersprechen oder sie bekräftigen. Man wird zu einer Art Wissenschaftler, der seine eigenen Hypothesen überprüft, damit sie, wie jede gute wissenschaftliche Hypothese, an der Erfahrung scheitern können. Ziel muss es sein, ein möglichst objektives realitätsnahes Weltbild zu formen.
 
 > „Nimm die Dinge nicht so, wie sie dein Begleiter beurteilt oder von dir beurteilt haben will; sieh dieselben vielmehr so an, wie sie in Wahrheit sind!“ (Meditationen 4,11)
 
