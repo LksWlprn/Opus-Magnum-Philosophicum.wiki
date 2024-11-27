@@ -1927,6 +1927,7 @@ https://philarchive.org/rec/ZUBOST
 https://nickbostrom.com/papers/experience.pdf  
 https://philpapers.org/archive/ZUBIUA  
 https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-to-avoid-infinitarian  
+https://arxiv.org/pdf/2005.04101   
 https://www.researchgate.net/publication/282052756_Time_Self_and_Sleeping_Beauty  
 https://www.youtube.com/watch?v=bnHl9gdSJqk  
 https://www.youtube.com/watch?v=wjjh5tl3fcI   
@@ -2031,10 +2032,17 @@ https://plato.stanford.edu/entries/naturalism/
 
 ### Skeptizismus
 
-
-"Meditationen über die Erste Philosophie, in welcher die Existenz Gottes und die Unsterblichkeit der Seele bewiesen wird" von René Descartes
-"Schnelles Denken, langsames Denken" von Daniel Kahneman  
-"Demon-Haunted World" von Carl Sagan  
+"The Skeptics' Guide to the Universe" von Steven Novella   
+"Wir lieben Wissenschaft" von Lee McIntyre   
+"Meditationen über die Erste Philosophie, in welcher die Existenz Gottes und die Unsterblichkeit der Seele bewiesen wird" von René Descartes   
+"The Art of Thinking Clearly" von Rolf Dobelli  
+"Blind faith : the unholy alliance of religion and medicine" von Richard Sloan   
+"Schnelles Denken, langsames Denken" von Daniel Kahneman   
+"An Illustrated Book of Bad Arguments" von Ali Almossawi   
+"The Critical Thinker's Dictionary: Biases, Fallacies, and Illusions and What You Can Do About Them" von R.T. Carroll  
+"Cosmos" von Carl Sagan  
+"Demon-Haunted World" von Carl Sagan   
+"Fashionable Nonsense" von Sokal und Bricmont   
 "Manufacturing Consent" von Noam Chomsky   
 "What's Our Problem" von Tim Urban  
 "Merchants of Doubt" von Oreskes und Conway  
@@ -2043,6 +2051,7 @@ https://plato.stanford.edu/entries/naturalism/
 
 https://plato.stanford.edu/entries/skepticism/   
 https://plato.stanford.edu/entries/perception-problem/   
+https://skepdic.com/    
 https://www.youtube.com/@SimonClark  
 https://www.youtube.com/watch?v=J1KGnCj_cfM  
 
