@@ -838,15 +838,23 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 ### Elo
 
 
+### Aura und Signaling 
+
+
+
+### Mikroexpressionen
+
+
+
 ### Aura und Flow
 
 
 
-### Königliche Aura (Ideal Sage)
+### Aura und Ataraxie
 
 
 
-### Göttliche Aura (Agape)
+### Aura und Agape
 
 
 
@@ -874,6 +882,23 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 
 
 ## 3.10.	Evolutionäre Psychologie und Memetik
+
+### Das egoistische Gen
+
+
+### Adaptationismus und Evo Devo 
+
+### Multilevel-Selektionstheorie
+
+### Signaling und Appraisal Theory
+
+### Theorie der Lebensgeschichte
+
+### Sexual Economic Theory und Parental Investment Theory
+
+### Kulturelle Evolution
+
+
 ## 3.11.	Normen und Metanormen
 ## 3.12.	Sinn des Lebens und Ikigai
 
@@ -1856,6 +1881,7 @@ https://philpapers.org/rec/ZUBNAE
 "Motivation and Desire" von David Buss  
 "Zur Genealogie der Moral" von Friedrich Nietzsche  
 "The Nature of Rationality" von Robert Nozick  
+"The Happiness Hypothesis" von Jonathan Heidt  
 "Neuropsychodynamische Psychiatrie" von Böker, Hartwich und Northoff   
 "The Elephant in the Brain" von Robin Hanson  
 "Evolution and the Social Mind" von Forgas, Haselton und Hippel  
@@ -1868,6 +1894,14 @@ https://philpapers.org/rec/ZUBNAE
 "Wittgenstein and the Limits of Language" von Hanne Appelqvist  
 "Der Dunkle Wald" von Cixin Liu  
 
+https://plato.stanford.edu/entries/epistemic-game/  
+https://plato.stanford.edu/entries/game-theory/  
+https://plato.stanford.edu/entries/game-ethics/    
+https://plato.stanford.edu/entries/evolutionary-psychology/   
+https://plato.stanford.edu/entries/adaptationism   
+https://plato.stanford.edu/entries/evolution-development/   
+https://plato.stanford.edu/entries/game-evolutionary/   
+https://plato.stanford.edu/entries/social-norms/   
 https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiMHCD  
 https://grabbyaliens.com/  
 
@@ -1971,6 +2005,8 @@ https://philarchive.org/rec/ZUBTPN
 "The Unity of Consciousness" von Tim Bayne  
 "Disturbing the Universe" von Freeman Dyson  
 
+https://plato.stanford.edu/entries/identity-ethics/   
+https://plato.stanford.edu/entries/identity-time/   
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
 https://philarchive.org/rec/ZUBOST  
 https://nickbostrom.com/papers/experience.pdf  
