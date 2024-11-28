@@ -1862,6 +1862,7 @@ Literatur/Videoverweise:
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
+"The Courage to Be Disliked" von Ichiro Kishimi   
 "Antifragilität" von Nassim Taleb  
 "The Rise of Victimhood Culture" von Campbell und Manning   
 "How to Change Your Mind: What the New Science of Psychedelics Teaches Us About Consciousness, Dying, Addiction, Depression, and Transcendence" von Michael Pollan   
@@ -1906,6 +1907,8 @@ https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiM
 https://grabbyaliens.com/  
 
 ### Physikalismus
+"Consciousness and the Prospects of Physicalism" von Derk Pereboom  
+"Physicalism and the Mind" von Robert Francescotti  
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
 "Feynman Lectures" von Richard Feynman  
 "Information-Consciousness-Reality" von James Glattfelder  
@@ -1959,6 +1962,7 @@ https://thefreewillshow.com/
 "A New Kind of Science" von Stephen Wolfram  
 
 https://plato.stanford.edu/entries/philosophy-mathematics/   
+https://plato.stanford.edu/entries/logic-firstorder-emergence/   
 https://plato.stanford.edu/entries/proof-theory-development/   
 https://plato.stanford.edu/entries/proof-theory/   
 https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/  
@@ -2008,6 +2012,7 @@ https://philarchive.org/rec/ZUBTPN
 https://plato.stanford.edu/entries/identity-ethics/   
 https://plato.stanford.edu/entries/identity-time/   
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
+https://plato.stanford.edu/entries/qt-idind/   
 https://philarchive.org/rec/ZUBOST  
 https://nickbostrom.com/papers/experience.pdf  
 https://philpapers.org/archive/ZUBIUA  
@@ -2019,6 +2024,11 @@ https://www.youtube.com/watch?v=wjjh5tl3fcI
 https://www.youtube.com/watch?v=k9nCpRpUP0M   
 
 ### Emergentismus
+
+"Emergence in Mind" von Cynthia Macdonald
+
+https://iep.utm.edu/emergence/   
+https://plato.stanford.edu/entries/properties-emergent/    
 
 ### Funktionalismus
 
@@ -2032,9 +2042,11 @@ https://www.youtube.com/watch?v=k9nCpRpUP0M
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
 "Der Ursprung des Bewusstseins durch den Zusammenbruch der bikameralen Psyche" von Julian Jaynes  
 
+https://www.jstor.org/stable/pdf/4318939.pdf ("Functionalism and Qualia" von Sydney Shoemaker)   
 https://discovery.ucl.ac.uk/id/eprint/1420158/1/BielettoPhDThesis.pdf ("Consciousness, Functional Isomorphism and the Replacement Thought Experiment" von Mauricio Bueno)   
 https://link.springer.com/book/10.1007/978-1-4471-5125-8  
 https://plato.stanford.edu/entries/functionalism/   
+https://plato.stanford.edu/entries/supervenience/   
 https://plato.stanford.edu/entries/qualia/   
 https://plato.stanford.edu/entries/qualia-inverted/  
 https://philarchive.org/rec/ZUBTAA  
@@ -2312,6 +2324,10 @@ https://plato.stanford.edu/entries/pacifism/
 https://www.jstor.org/stable/23557456  
 
 ### Progressivismus
+"Progressivism - A Very Short Introduction" von Walter Nugent
+
+https://plato.stanford.edu/entries/progress/   
+
 
 ### Wohlfahrtsliberalismus
 "Free Speech  A History from Socrates to Social Media" von Jacob Mchangama   
@@ -2417,6 +2433,7 @@ https://www.youtube.com/watch?v=c9wTNu5ToQU
 ### Zivilisatorischer Multiversalismus
 "The New Digital Age" von Schmidt und Cohen   
 "Virtual Society" von Herman Narula  
+"The Network State" von Balaji Srinivasan  
 
 
 
