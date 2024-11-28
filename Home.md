@@ -776,6 +776,9 @@ Assoziationsspaltung in der kognitiven Verhaltenstherapie kann somit als moderne
 ## 1.22.	Psychopragmatische Rollenethik (Archetypen)
 
 
+## 1.23.  Rollenerfülltheit
+
+
 # Absurdismus
 ## 2.1.	Nihilismus, Bindungsangst und Flucht in Hinterwelten
 ## 2.2.	Amor fati
@@ -852,6 +855,24 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 
 ## 3.8.	Kommunikation
 ## 3.9.	Spielziele und Metaspielziele
+
+
+### Motivation
+
+
+### Fokus
+
+
+### Priorisierung und Hierarchie
+
+
+### Bedeutung
+
+
+### Lebenswertheit
+
+
+
 ## 3.10.	Evolutionäre Psychologie und Memetik
 ## 3.11.	Normen und Metanormen
 ## 3.12.	Sinn des Lebens und Ikigai
