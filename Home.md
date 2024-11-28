@@ -2011,7 +2011,10 @@ https://philarchive.org/rec/ZUBTPN
 
 https://plato.stanford.edu/entries/identity-ethics/   
 https://plato.stanford.edu/entries/identity-time/   
+https://plato.stanford.edu/entries/time/   
 https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
+https://plato.stanford.edu/entries/spacetime-bebecome/   
+https://plato.stanford.edu/entries/spacetime-theories/   
 https://plato.stanford.edu/entries/qt-idind/   
 https://philarchive.org/rec/ZUBOST  
 https://nickbostrom.com/papers/experience.pdf  
@@ -2022,6 +2025,8 @@ https://www.researchgate.net/publication/282052756_Time_Self_and_Sleeping_Beauty
 https://www.youtube.com/watch?v=bnHl9gdSJqk  
 https://www.youtube.com/watch?v=wjjh5tl3fcI   
 https://www.youtube.com/watch?v=k9nCpRpUP0M   
+https://plato.stanford.edu/entries/death   
+
 
 ### Emergentismus
 
@@ -2084,6 +2089,7 @@ https://web-archive.southampton.ac.uk/cogprints.org/7150/1/10.1.1.83.5248.pdf
 https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
 
 ### Empirismus
+"Knowledge: A Very Short Introduction" von Jennifer Nagel   
 "Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
 "The Structure of Empirical Knowledge" von Laurence BonJour
 
