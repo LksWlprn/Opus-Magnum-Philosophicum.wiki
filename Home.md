@@ -842,11 +842,11 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 
 
 
-### Königliche Aura
+### Königliche Aura (Ideal Sage)
 
 
 
-### Göttliche Aura
+### Göttliche Aura (Agape)
 
 
 
