@@ -2427,6 +2427,9 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 
 ### Dezentraler Kollektivismus
 
+https://www.youtube.com/watch?v=T3O_BNexdEg   
+https://www.youtube.com/watch?v=9wbFXuF3xQ4   
+https://github.com/daveshap/PostLaborEconomics/blob/main/PostLaborEconomics.md   
 https://husqy.medium.com/the-trust-machine-part1-sybil-protection-1799861fa56  
 https://www.youtube.com/watch?v=c9wTNu5ToQU  
 
