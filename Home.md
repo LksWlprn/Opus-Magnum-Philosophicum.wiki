@@ -826,6 +826,30 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 
 ## 3.6.	Spieltheorie
 ## 3.7.	Spieler und Aura
+
+
+
+### Agenten
+
+
+### Elo
+
+
+### Aura und Flow
+
+
+
+### Königliche Aura
+
+
+
+### Göttliche Aura
+
+
+
+
+
+
 ## 3.8.	Kommunikation
 ## 3.9.	Spielziele und Metaspielziele
 ## 3.10.	Evolutionäre Psychologie und Memetik
