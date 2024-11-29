@@ -2093,6 +2093,7 @@ https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf
 "Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
 "The Structure of Empirical Knowledge" von Laurence BonJour
 
+https://plato.stanford.edu/entries/learning-formal/   
 https://www.jstor.org/stable/27744680  
 https://www.jstor.org/stable/10.5406/pluralist.8.1.0031  
 https://www.youtube.com/watch?v=E7b_lEFCNe4  
@@ -2109,6 +2110,10 @@ https://plato.stanford.edu/entries/pragmatism/
 "Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn  
 "The Fabric of Reality" von David Deutsch  
 
+https://plato.stanford.edu/entries/popper/   
+https://plato.stanford.edu/entries/lakatos   
+https://plato.stanford.edu/entries/scientific-method/  
+https://plato.stanford.edu/entries/pseudo-science/   
 https://www.youtube.com/watch?v=3YcfnIhxUCQ  
 https://www.youtube.com/watch?v=W3Yymkzl7uo  
 https://medium.com/@brett_91027/knowledge-need-not-be-justified-true-nor-believed-dce6e5af09be  
@@ -2294,6 +2299,8 @@ https://www.youtube.com/watch?v=MfSRaXY4xh8
 
 "Überwachen und Strafen" von Michel Foucault
 
+https://plato.stanford.edu/entries/authority/   
+https://plato.stanford.edu/entries/personal-autonomy/   
 https://plato.stanford.edu/entries/legal-obligation/  
 https://plato.stanford.edu/entries/civil-disobedience/  
 https://plato.stanford.edu/entries/loyalty/  
