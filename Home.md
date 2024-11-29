@@ -1867,6 +1867,13 @@ Literatur/Videoverweise:
 "The Rise of Victimhood Culture" von Campbell und Manning   
 "How to Change Your Mind: What the New Science of Psychedelics Teaches Us About Consciousness, Dying, Addiction, Depression, and Transcendence" von Michael Pollan   
 
+https://plato.stanford.edu/entries/ethics-virtue/   
+https://plato.stanford.edu/entries/stoicism/   
+https://plato.stanford.edu/entries/epictetus/   
+https://plato.stanford.edu/entries/marcus-aurelius/  
+https://plato.stanford.edu/entries/seneca/   
+
+
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
 "Also sprach Zarathustra" von Friedrich Nietzsche  
@@ -1915,6 +1922,8 @@ https://grabbyaliens.com/
 
 https://plato.stanford.edu/entries/physicalism/   
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
+https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
+
 
 ### Superdeterminismus
 
@@ -1991,6 +2000,7 @@ https://plato.stanford.edu/entries/science-mechanisms/
 ### Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
+"Scientific Representation: Paradoxes of Perspective" von Bas van Fraassen 
 
 https://iep.utm.edu/persp-sc/   
 https://plato.stanford.edu/entries/qm-modal/   
@@ -2070,6 +2080,7 @@ https://www.youtube.com/watch?v=VLzmYjviDsk
 
 https://www.jstor.org/stable/2027085  
 https://www.jstor.org/stable/2179892   
+https://medium.com/the-quantastic-journal/the-fundamental-unit-of-the-world-is-not-interactions-270c03785b58   
 
 ### Computationalismus
 
@@ -2085,15 +2096,22 @@ https://www.jstor.org/stable/2179892
 "From Neuron to Cognition via Computational Neuroscience" von Arbib und Bonaiuto  
  
 https://plato.stanford.edu/entries/computational-mind/   
+https://plato.stanford.edu/entries/connectionism/   
 https://web-archive.southampton.ac.uk/cogprints.org/7150/1/10.1.1.83.5248.pdf   
 https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
 
 ### Empirismus
+"The Empirical Stance" von Bas van Fraassen  
 "Knowledge: A Very Short Introduction" von Jennifer Nagel   
 "Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
 "The Structure of Empirical Knowledge" von Laurence BonJour
 
+https://plato.stanford.edu/entries/perception-contents/   
+https://plato.stanford.edu/entries/perception-problem/   
+https://plato.stanford.edu/entries/perception-episprob/    
+https://amihart.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453   
 https://plato.stanford.edu/entries/learning-formal/   
+https://plato.stanford.edu/entries/constructive-empiricism/   
 https://www.jstor.org/stable/27744680  
 https://www.jstor.org/stable/10.5406/pluralist.8.1.0031  
 https://www.youtube.com/watch?v=E7b_lEFCNe4  
@@ -2109,10 +2127,12 @@ https://plato.stanford.edu/entries/pragmatism/
 "Realism and the Aim of Science" von Karl Popper  
 "Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn  
 "The Fabric of Reality" von David Deutsch  
+"The Beginning of Infinity" von David Deutsch  
 
 https://plato.stanford.edu/entries/popper/   
 https://plato.stanford.edu/entries/lakatos   
 https://plato.stanford.edu/entries/scientific-method/  
+https://plato.stanford.edu/entries/creativity/   
 https://plato.stanford.edu/entries/pseudo-science/   
 https://www.youtube.com/watch?v=3YcfnIhxUCQ  
 https://www.youtube.com/watch?v=W3Yymkzl7uo  
@@ -2122,6 +2142,7 @@ https://medium.com/@brett_91027/knowledge-need-not-be-justified-true-nor-believe
 
 "Probability Theory - The Logic of Science" von E.T. Jaynes  
 
+https://plato.stanford.edu/entries/scientific-objectivity/  
 https://plato.stanford.edu/entries/epistemology-bayesian/   
 https://plato.stanford.edu/entries/probability-interpret/    
 https://www.youtube.com/watch?v=4hHA-oqpNig  
@@ -2131,8 +2152,8 @@ https://www.youtube.com/watch?v=U_85TaXbeIo
 https://www.youtube.com/watch?v=lG4VkPoG3ko  
 https://www.youtube.com/watch?v=R13BD8qKeTg  
 https://plato.stanford.edu/entries/quantum-bayesian/   
-
 https://philarchive.org/rec/ZUBTPN  
+
 
 ### Methodologischer Naturalismus
 
@@ -2196,6 +2217,14 @@ https://plato.stanford.edu/entries/evil/
 
 "An Introduction to contemporary Metaethics" von Alexander Miller  
 
+https://plato.stanford.edu/entries/metaethics/   
+https://plato.stanford.edu/entries/moral-relativism/   
+https://plato.stanford.edu/entries/moral-anti-realism/   
+https://plato.stanford.edu/entries/moral-cognitivism/   
+https://plato.stanford.edu/entries/disagreement-moral/   
+https://plato.stanford.edu/entries/moral-motivation   
+
+
 ### Ethischer Subjektivismus
 
 "The Moral Landscape" von Sam Harris  
@@ -2207,15 +2236,21 @@ https://plato.stanford.edu/entries/moral-luck/
 https://philarchive.org/rec/ARNMAW  
 https://philarchive.org/rec/ZUBWSI  
 https://plato.stanford.edu/entries/russell-moral    
+https://plato.stanford.edu/entries/empathy/   
 
 ### Welfarismus
 
+"Welfarism – The Very Idea" von Nils Holtug   
 "The Methods of Ethics" von Henry Sidgwick  
 "Microeconomics - An Intuitive Approach with Calculus" von Thomas Nechyba  
 "Factfulness" von Hans Rosling   
 
+https://www.jstor.org/stable/pdf/2025934.pdf   
 https://plato.stanford.edu/entries/well-being/  
 https://plato.stanford.edu/entries/utilitarianism-history/  
+https://plato.stanford.edu/entries/ethics-deontological/   
+https://plato.stanford.edu/entries/kant-moral/   
+https://plato.stanford.edu/entries/kant-hume-morality/   
 https://plato.stanford.edu/entries/common-good/  
 https://ourworldindata.org/  
 https://plato.stanford.edu/entries/ramsey-economics/   
@@ -2235,6 +2270,10 @@ https://en.wikipedia.org/wiki/Negative_utilitarianism
 https://plato.stanford.edu/entries/moral-decision-uncertainty/    
 https://www.youtube.com/watch?v=EOhA_TgV54g  
 https://www.youtube.com/watch?v=5rErE7J_CxQ  
+https://plato.stanford.edu/entries/eugenics/   
+https://plato.stanford.edu/entries/ethics-environmental/  
+https://plato.stanford.edu/entries/ethics-social-networking/  
+
 
 ### Effektiver Altruismus
 
@@ -2256,6 +2295,7 @@ https://plato.stanford.edu/entries/altruism/
 "Human Compatible - Artifical Intelligence and The Problem of Control" von Stuart Russell  
 
 https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
+https://plato.stanford.edu/entries/ethics-ai/   
 https://www.youtube.com/watch?v=vvehj0KvzK8  
 https://www.youtube.com/watch?v=B_M64BSzcRY  
 https://www.youtube.com/@RobertMilesAI  
