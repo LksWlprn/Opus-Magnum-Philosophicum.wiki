@@ -2398,6 +2398,9 @@ https://www.youtube.com/watch?v=vLUpmvjNmcM
 "Macroeconomics" von William Mitchell und Randall Wray  
 "Trade, Development and Foreign Debt" von Michael Hudson  
 
+https://www.geldfuerdiewelt.de/  
+
+
 ### Postkeynesianismus
 "The Value of Everything" von Mariana Mazzucato   
 "Mission Economy" von Mariana Mazzucato  
@@ -2430,13 +2433,18 @@ https://doi.org/10.1080/01603477.1997.11490146
 https://doi.org/10.1111/pbaf.12249  
 https://www.relevante-oekonomik.com/  
 https://de.wikipedia.org/wiki/Sektorale_Salden  
+https://profstevekeen.substack.com/   
+https://www.debtdeflation.com/blogs/   
+https://www.youtube.com/@ProfSteveKeen    
 
 ### Dezentraler Kollektivismus
 
+https://writings.stephenwolfram.com/2021/05/the-problem-of-distributed-consensus/   
 https://www.youtube.com/watch?v=T3O_BNexdEg   
 https://www.youtube.com/watch?v=9wbFXuF3xQ4   
 https://github.com/daveshap/PostLaborEconomics/blob/main/PostLaborEconomics.md   
 https://husqy.medium.com/the-trust-machine-part1-sybil-protection-1799861fa56  
+https://iod4.medium.com/a-co-operative-trust-model-part-1-3-f54791d418df   
 https://www.youtube.com/watch?v=c9wTNu5ToQU  
 
 ### Zivilisatorischer Multiversalismus
@@ -2444,14 +2452,30 @@ https://www.youtube.com/watch?v=c9wTNu5ToQU
 "Virtual Society" von Herman Narula  
 "The Network State" von Balaji Srinivasan  
 
+https://steemit.com/basicincome/@dantheman/decentralized-proof-of-unique-individual   
+https://medium.com/@Consensys/tell-me-who-you-are-258268bf3180  
+https://medium.com/humanizing-the-singularity/a-blockchain-solution-for-identity-51fbcae94caa   
+https://arxiv.org/pdf/1806.07583.pdf   
+https://www.youtube.com/watch?v=9XyH3zAPm1I   
+https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2020.590171/full    
+
 
 
 ### Post-Scarcity-Anarchismus
-"Post-Scarcity Anarchism" von Murray Bookchin  
+"Post-Scarcity Anarchism" von Murray Bookchin   
+"Engines of Creation" von Eric Drexler   
+"Nanosystems: Molecular Machinery, Manufacturing, and Computation" von Eric Drexler   
+"Exploration of post-scarcity economies in science fiction and their implications on contemporary speculative economic theory" von Kristina Konjic  
 "Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
 "The Prosperous Society" von Yoram Kirsh  
 
+https://en.wikipedia.org/wiki/The_Culture   
 https://plato.stanford.edu/entries/anarchism/   
+https://medium.com/@dave-shap/what-is-post-labor-economics-a-gentle-introduction-81aa265abbe0   
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1198424/full   
+https://www.youtube.com/watch?v=_Kt7883oTd0   
+https://www.molecularassembler.com/KSRM/5.7.htm   
+https://www.molecularassembler.com/Nanofactory/TwoKeys.htm#VI   
 https://www.youtube.com/watch?v=gsl-GBEZ-_Y  
 https://www.youtube.com/watch?v=TqKQ94DtS54  
 https://www.youtube.com/watch?v=XAJeYe-abUA  
