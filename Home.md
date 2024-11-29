@@ -1880,7 +1880,9 @@ https://plato.stanford.edu/entries/seneca/
 "Jenseits von Gut und Böse" von Friedrich Nietzsche    
 "… trotzdem Ja zum Leben sagen" von Viktor Frankl  
 
+https://plato.stanford.edu/entries/existentialism/   
 https://philpapers.org/rec/ZUBNAE  
+https://plato.stanford.edu/entries/camus/   
 
 
 ### Ludoismus
