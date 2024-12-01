@@ -1862,6 +1862,7 @@ Literatur/Videoverweise:
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
+"Measuring eudaimonic and non-eudaimonic goods in the pursuit of the good life" von Margolis et al. ( https://internationaljournalofwellbeing.org/index.php/ijow/article/view/1575 )
 "The Courage to Be Disliked" von Ichiro Kishimi   
 "Antifragilität" von Nassim Taleb  
 "The Rise of Victimhood Culture" von Campbell und Manning   
@@ -1928,6 +1929,7 @@ https://plato.stanford.edu/entries/physicalism/
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
 https://www.jstor.org/stable/2678473   
+https://arxiv.org/pdf/1712.01826   
 
 
 ### Superdeterminismus
@@ -2022,12 +2024,17 @@ https://philarchive.org/rec/ZUBTPN
 
 ### Universalismus
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
+"Combining Minds: How to Think about Composite Subjectivity" von Luke Roelofs 
 "Time, Self and Sleeping Beauty" von Arnold Zuboff   
 "I Am You" von Daniel Kolak  
 "Reasons and Persons" von Derek Parfit  
 "On What Matters" von Derek Parfit  
 "The Unity of Consciousness" von Tim Bayne  
 "Disturbing the Universe" von Freeman Dyson  
+"The Oneness Hypothesis" von Ivanhoe et al.  
+"Subject of experience and personal identity" von Mineta Jurášková   
+
+
 
 https://plato.stanford.edu/entries/identity-ethics/   
 https://plato.stanford.edu/entries/identity-time/   
@@ -2040,6 +2047,7 @@ https://philarchive.org/rec/ZUBOST
 https://nsl.com/misc/zuboff/zuboff1.htm   
 https://nickbostrom.com/papers/experience.pdf  
 https://philpapers.org/archive/ZUBIUA  
+https://www.degruyter.com/document/doi/10.1515/opphil-2022-0225/html   
 https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-to-avoid-infinitarian  
 https://arxiv.org/pdf/2005.04101   
 https://www.researchgate.net/publication/282052756_Time_Self_and_Sleeping_Beauty  
@@ -2047,6 +2055,14 @@ https://www.youtube.com/watch?v=bnHl9gdSJqk
 https://www.youtube.com/watch?v=wjjh5tl3fcI   
 https://www.youtube.com/watch?v=k9nCpRpUP0M   
 https://plato.stanford.edu/entries/death   
+https://doi.org/10.1515/mp-2023-0053   
+https://doi.org/10.1093/acprof:oso/9780199593804.003.0008   
+https://doi.org/10.1007/s11098-024-02167-x  
+https://doi.org/10.3390/e25010129   
+https://doi.org/10.1007/s11229-022-03890-w   
+https://doi.org/10.1007/s11098-016-0658-7   
+
+
 http://www.iacopovettori.it/laterzaipotesi/eng/ArgumentsProOI.pdf   
 http://www.iacopovettori.it/laterzaipotesi/eng/Commentary_about_Derek_Parfit_s_book_Reasons_and_persons_Part_III_A5.pdf   
 
@@ -2313,6 +2329,7 @@ https://plato.stanford.edu/entries/altruism/
 "Superintelligence" von Nick Bostrom  
 "Life 3.0" von Max Tegmark  
 "Human Compatible - Artifical Intelligence and The Problem of Control" von Stuart Russell  
+"The Washout Argument Against Longtermism" von Eric Schwitzgebel  ( https://faculty.ucr.edu/~eschwitz/SchwitzPapers/WashoutLongtermism-240621.pdf )  
 
 https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
 https://plato.stanford.edu/entries/ethics-ai/   
