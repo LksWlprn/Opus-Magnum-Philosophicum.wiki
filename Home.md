@@ -1862,7 +1862,7 @@ Literatur/Videoverweise:
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
-"Measuring eudaimonic and non-eudaimonic goods in the pursuit of the good life" von Margolis et al. 
+"Measuring eudaimonic and non-eudaimonic goods in the pursuit of the good life" von Margolis et al.  
 ( https://internationaljournalofwellbeing.org/index.php/ijow/article/view/1575 )   
 "The Courage to Be Disliked" von Ichiro Kishimi   
 "Antifragilität" von Nassim Taleb  
@@ -2331,7 +2331,8 @@ https://plato.stanford.edu/entries/altruism/
 "Superintelligence" von Nick Bostrom  
 "Life 3.0" von Max Tegmark  
 "Human Compatible - Artifical Intelligence and The Problem of Control" von Stuart Russell  
-"The Washout Argument Against Longtermism" von Eric Schwitzgebel  ( https://faculty.ucr.edu/~eschwitz/SchwitzPapers/WashoutLongtermism-240621.pdf )  
+"The Washout Argument Against Longtermism" von Eric Schwitzgebel   
+( https://faculty.ucr.edu/~eschwitz/SchwitzPapers/WashoutLongtermism-240621.pdf )  
 
 https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
 https://plato.stanford.edu/entries/ethics-ai/   
