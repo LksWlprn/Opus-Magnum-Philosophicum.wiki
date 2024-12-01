@@ -1916,6 +1916,7 @@ https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiM
 https://grabbyaliens.com/  
 
 ### Physikalismus
+"Physicalism" von Thomas Nagel  
 "Consciousness and the Prospects of Physicalism" von Derk Pereboom  
 "Physicalism and the Mind" von Robert Francescotti  
 "Physicalism and Its Discontents" von Carl Gillett und Barry Loewer  
@@ -1925,6 +1926,7 @@ https://grabbyaliens.com/
 https://plato.stanford.edu/entries/physicalism/   
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
+https://www.jstor.org/stable/2678473   
 
 
 ### Superdeterminismus
@@ -1949,6 +1951,7 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 
 "Free Will" von Sam Harris  
 "Determined: A Science of Life without Free Will" von Robert Sapolsky  
+"Who's in Charge?: The Neuroscience of Decision-Making, the Notion of Free Will and the Idea of a Determined World" von Michael Gazzaniga  
 "Deep Control" von John Martin Fischer   
 "Freedom, Responsibility, and Value" von Cyr, Law und Tognazzini  
 "Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
@@ -1968,7 +1971,8 @@ https://thefreewillshow.com/
 
 ### Mathematizismus
 
-
+"Unser mathematisches Universum" von Max Tegmark  
+"The Road to Reality: A Complete Guide to the Laws of the Universe" von Roger Penrose   
 "A Project to find the Fundamental Theory of Physics" von Stephen Wolfram  
 "A New Kind of Science" von Stephen Wolfram  
 
@@ -2009,12 +2013,12 @@ https://plato.stanford.edu/entries/qm-modal/
 https://link.springer.com/article/10.1007/s10701-024-00769-3  
 https://writings.stephenwolfram.com/2023/12/observer-theory/    
 https://bunchberry.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453  
+https://philarchive.org/rec/ZUBTPN   
 
-
-https://philarchive.org/rec/ZUBTPN  
 
 ### Universalismus
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
+"Time, Self and Sleeping Beauty" von Arnold Zuboff   
 "I Am You" von Daniel Kolak  
 "Reasons and Persons" von Derek Parfit  
 "On What Matters" von Derek Parfit  
@@ -2029,6 +2033,7 @@ https://plato.stanford.edu/entries/spacetime-bebecome/
 https://plato.stanford.edu/entries/spacetime-theories/   
 https://plato.stanford.edu/entries/qt-idind/   
 https://philarchive.org/rec/ZUBOST  
+https://nsl.com/misc/zuboff/zuboff1.htm   
 https://nickbostrom.com/papers/experience.pdf  
 https://philpapers.org/archive/ZUBIUA  
 https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-to-avoid-infinitarian  
@@ -2042,7 +2047,8 @@ https://plato.stanford.edu/entries/death
 
 ### Emergentismus
 
-"Emergence in Mind" von Cynthia Macdonald
+"Emergence in Mind" von Cynthia Macdonald  
+"Incomplete Nature: How Mind Emerged from Matter" von Terrence Deacon  
 
 https://iep.utm.edu/emergence/   
 https://plato.stanford.edu/entries/properties-emergent/    
@@ -2050,7 +2056,9 @@ https://plato.stanford.edu/entries/properties-emergent/
 ### Funktionalismus
 
 "The Conscious Mind" von David Chalmers  
+"The Integrated Mind" von Michael Gazzaniga  
 "Cognitive Science" von Kolak, Hirstein, Mandik und Waskan  
+"Handbook of Cognitive Neuroscience" von Michael Gazzaniga  
 "Sweet Dreams" von Daniel Dennett  
 "Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
 "Die Physik des Bewusstseins" von Michio Kaku
