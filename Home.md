@@ -1891,6 +1891,7 @@ https://plato.stanford.edu/entries/camus/
 "Motivation and Desire" von David Buss  
 "Zur Genealogie der Moral" von Friedrich Nietzsche  
 "The Nature of Rationality" von Robert Nozick  
+"Das egoistische Gen" von Richard Dawkins  
 "The Happiness Hypothesis" von Jonathan Heidt  
 "Neuropsychodynamische Psychiatrie" von Böker, Hartwich und Northoff   
 "The Elephant in the Brain" von Robin Hanson  
@@ -1956,6 +1957,7 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 "Freedom, Responsibility, and Value" von Cyr, Law und Tognazzini  
 "Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
 "How Free are We?" von Cyr und Flummer  
+"Freedom Evolves" von Daniel Dennett  
 
 
 https://plato.stanford.edu/entries/incompatibilism-arguments/  
@@ -2225,10 +2227,12 @@ https://plato.stanford.edu/entries/evil/
 
 ### Metaethischer Kognitivismus
 
+"Einführung in die Ethik" von Micha Werner  
 "An Introduction to contemporary Metaethics" von Alexander Miller  
 
 https://plato.stanford.edu/entries/metaethics/   
 https://plato.stanford.edu/entries/moral-relativism/   
+https://plato.stanford.edu/entries/intuitionism-ethics/   
 https://plato.stanford.edu/entries/moral-anti-realism/   
 https://plato.stanford.edu/entries/moral-cognitivism/   
 https://plato.stanford.edu/entries/disagreement-moral/   
@@ -2241,8 +2245,11 @@ https://plato.stanford.edu/entries/moral-motivation
 "Against Empathy" von Paul Bloom   
 
 https://plato.stanford.edu/entries/moral-sentimentalism/   
+https://plato.stanford.edu/entries/impartiality/#IdeaObseTheo   
+https://www.jstor.org/stable/2103988   
 https://forum.effectivealtruism.org/posts/QXpxioWSQcNuNnNTy/the-copenhagen-interpretation-of-ethics   
 https://plato.stanford.edu/entries/moral-luck/   
+https://www.jstor.org/stable/45116527   
 https://philarchive.org/rec/ARNMAW  
 https://philarchive.org/rec/ZUBWSI  
 https://plato.stanford.edu/entries/russell-moral    
