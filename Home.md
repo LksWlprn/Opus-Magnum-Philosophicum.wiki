@@ -2061,7 +2061,7 @@ https://plato.stanford.edu/entries/properties-emergent/
 "Handbook of Cognitive Neuroscience" von Michael Gazzaniga  
 "Sweet Dreams" von Daniel Dennett  
 "Philosophie des menschlichen Bewusstseins" von Daniel Dennett  
-"Die Physik des Bewusstseins" von Michio Kaku
+"Die Physik des Bewusstseins" von Michio Kaku   
 "The Tell-Tale Brain" von V.S. Ramachandran  
 "We are Our Brains" von D.F. Swaab  
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
