@@ -1862,7 +1862,8 @@ Literatur/Videoverweise:
 "The Philosophy of Cognitive-Behavioral Therapy" von Donald Robertson  
 "The Role Ethics of Epictetus" von Brian Johnson  
 "The Stoic Guide to a Happy Life" von Massimo Pigliucci  
-"Measuring eudaimonic and non-eudaimonic goods in the pursuit of the good life" von Margolis et al. ( https://internationaljournalofwellbeing.org/index.php/ijow/article/view/1575 )
+"Measuring eudaimonic and non-eudaimonic goods in the pursuit of the good life" von Margolis et al. 
+( https://internationaljournalofwellbeing.org/index.php/ijow/article/view/1575 )   
 "The Courage to Be Disliked" von Ichiro Kishimi   
 "Antifragilität" von Nassim Taleb  
 "The Rise of Victimhood Culture" von Campbell und Manning   
@@ -1934,8 +1935,9 @@ https://arxiv.org/pdf/1712.01826
 
 ### Superdeterminismus
 
-"A rigorous proof of determinism derived from the special theory of relativity" von C.W. Rietdijk  ( https://www.jstor.org/stable/186637 ) 
-
+"A rigorous proof of determinism derived from the special theory of relativity" von C.W. Rietdijk  
+( https://www.jstor.org/stable/186637 )   
+ 
 https://plato.stanford.edu/entries/bell-theorem/   
 https://plato.stanford.edu/entries/determinism-causal/  
 https://www.youtube.com/watch?v=ytyjgIyegDI  
