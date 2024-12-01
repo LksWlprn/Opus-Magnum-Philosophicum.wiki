@@ -2026,12 +2026,12 @@ https://philarchive.org/rec/ZUBTPN
 
 ### Universalismus
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
-"Combining Minds: How to Think about Composite Subjectivity" von Luke Roelofs 
+"Combining Minds: How to Think about Composite Subjectivity" von Luke Roelofs   
 "Time, Self and Sleeping Beauty" von Arnold Zuboff   
 "I Am You" von Daniel Kolak  
 "Reasons and Persons" von Derek Parfit  
-"On What Matters" von Derek Parfit  
-"The Unity of Consciousness" von Tim Bayne  
+"On What Matters" von Derek Parfit   
+"The Unity of Consciousness" von Tim Bayne   
 "Disturbing the Universe" von Freeman Dyson  
 "The Oneness Hypothesis" von Ivanhoe et al.  
 "Subject of experience and personal identity" von Mineta Jurášková   
