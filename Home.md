@@ -1932,6 +1932,8 @@ https://www.jstor.org/stable/2678473
 
 ### Superdeterminismus
 
+"A rigorous proof of determinism derived from the special theory of relativity" von C.W. Rietdijk  ( https://www.jstor.org/stable/186637 ) 
+
 https://plato.stanford.edu/entries/bell-theorem/   
 https://plato.stanford.edu/entries/determinism-causal/  
 https://www.youtube.com/watch?v=ytyjgIyegDI  
@@ -2045,7 +2047,8 @@ https://www.youtube.com/watch?v=bnHl9gdSJqk
 https://www.youtube.com/watch?v=wjjh5tl3fcI   
 https://www.youtube.com/watch?v=k9nCpRpUP0M   
 https://plato.stanford.edu/entries/death   
-
+http://www.iacopovettori.it/laterzaipotesi/eng/ArgumentsProOI.pdf   
+http://www.iacopovettori.it/laterzaipotesi/eng/Commentary_about_Derek_Parfit_s_book_Reasons_and_persons_Part_III_A5.pdf   
 
 ### Emergentismus
 
@@ -2320,7 +2323,8 @@ https://www.youtube.com/watch?v=VvVVO3SZn4I
 
 ### Konditionaler Pronatalismus
 
-"Better Never to Have Been" von David Benatar  
+"Better Never to Have Been" von David Benatar   
+"Open Individualism and Antinatalism: If God could be killed, it'd be dead already" von Andrés Emilsson  
 
 https://plato.stanford.edu/entries/parenthood/   
 https://www.youtube.com/watch?v=aLHmBX3Q850  
