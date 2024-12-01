@@ -2408,6 +2408,8 @@ https://plato.stanford.edu/entries/social-institutions/
 https://plato.stanford.edu/entries/social-minimum/   
 https://philpapers.org/rec/SACCAI   
 https://www.nber.org/papers/w32255  
+https://www.youtube.com/watch?v=KFPgqKiErps   
+https://www.youtube.com/watch?v=7BCKXX3ZSXg   
 
 
 ### Futurismus
