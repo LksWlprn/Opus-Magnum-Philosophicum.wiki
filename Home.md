@@ -1964,7 +1964,7 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 "Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
 "How Free are We?" von Cyr und Flummer  
 "Freedom Evolves" von Daniel Dennett  
-
+"The Limits of Blame: Rethinking Punishment and Responsibility" von Erin Kelly   
 
 https://plato.stanford.edu/entries/incompatibilism-arguments/  
 https://www.youtube.com/watch?v=FgTiO5zoLUo  
@@ -2035,6 +2035,12 @@ https://philarchive.org/rec/ZUBTPN
 "Disturbing the Universe" von Freeman Dyson  
 "The Oneness Hypothesis" von Ivanhoe et al.  
 "Subject of experience and personal identity" von Mineta Jurášková   
+"Left Brain, Right Brain" von Sally Springer  
+"Psychological Continuity, Fission, and the Non-Branching Constraint" von Robert Francescotti  
+"Survival and Identity" von David Lewis   
+"Being No One - The Self-Model Theory of Subjectivity" von Thomas Metzinger  
+"The Rise and Fall of Soul and Self: An Intellectual History of Personal Identity" von Ray Martin    
+"Self-Concern: An Experiential Approach to What Matters in Survival" von Ray Martin   
 
 
 
@@ -2063,10 +2069,13 @@ https://doi.org/10.1007/s11098-024-02167-x
 https://doi.org/10.3390/e25010129   
 https://doi.org/10.1007/s11229-022-03890-w   
 https://doi.org/10.1007/s11098-016-0658-7   
-
-
+https://doi.org/10.1080/00048408712342781   
+https://doi.org/10.1007/s11229-007-9251-0   
+https://doi.org/10.1111/theo.12152   
 http://www.iacopovettori.it/laterzaipotesi/eng/ArgumentsProOI.pdf   
 http://www.iacopovettori.it/laterzaipotesi/eng/Commentary_about_Derek_Parfit_s_book_Reasons_and_persons_Part_III_A5.pdf   
+https://phantomself.org/open-individualism-%e2%80%93-being-everyone/   
+https://phantomself.org/kolak-i-am-you/   
 
 ### Emergentismus
 
@@ -2079,7 +2088,8 @@ https://plato.stanford.edu/entries/properties-emergent/
 ### Funktionalismus
 
 "The Conscious Mind" von David Chalmers  
-"The Integrated Mind" von Michael Gazzaniga  
+"The Integrated Mind" von Michael Gazzaniga   
+"Self comes to mind: Constructing the conscious brain" von Antonio Damasio   
 "Cognitive Science" von Kolak, Hirstein, Mandik und Waskan  
 "Handbook of Cognitive Neuroscience" von Michael Gazzaniga  
 "Sweet Dreams" von Daniel Dennett  
