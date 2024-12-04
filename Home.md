@@ -2018,17 +2018,17 @@ https://thefreewillshow.com/
 
 ### Mathematizismus
 
-"Unser mathematisches Universum" von Max Tegmark  
+"Unser mathematisches Universum" von Max Tegmark   
 "The Road to Reality: A Complete Guide to the Laws of the Universe" von Roger Penrose   
 "A Project to find the Fundamental Theory of Physics" von Stephen Wolfram  
 "A New Kind of Science" von Stephen Wolfram   
 "Irreducibility and Computational Equivalence" von Hector Zenil   
 "ZX-Calculus and Extended Hypergraph Rewriting Systems I" von Jonathan Gorard et al.   
-"ZX-Calculus and Extended Hypergraph Rewriting Systems II" von Jonathan Gorard et al. 
+"ZX-Calculus and Extended Hypergraph Rewriting Systems II" von Jonathan Gorard et al.   
 "A Functorial Perspective on (Multi)computational Irreducibility" von Jonathan Gorard   
 "Algorithmic Causal Sets and the Wolfram Model" von Jonathan Gorard   
-"Axiomatic Quantum Field Theory in Discrete Spacetime via Multiway Causal Structure: The Case of Entanglement Entropies" von Jonathan Gorard   
-"Hypergraph Discretization of the Cauchy Problem in General Relativity via Wolfram Model Evolution" von Jonathan Gorard  
+"Axiomatic Quantum Field Theory in Discrete Spacetime via Multiway Causal Structure: The Case of Entanglement Entropies" von Jonathan Gorard    
+"Hypergraph Discretization of the Cauchy Problem in General Relativity via Wolfram Model Evolution" von Jonathan Gorard   
 "General Relativistic Hydrodynamics in Discrete Spacetime: Perfect Fluid Accretion onto Static and Spinning Black Holes" von Jonathan Gorard   
 
 https://plato.stanford.edu/entries/philosophy-mathematics/   
@@ -2037,7 +2037,7 @@ https://plato.stanford.edu/entries/proof-theory-development/
 https://plato.stanford.edu/entries/proof-theory/   
 https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/  
 https://www.wolframphysics.org/technical-introduction/  
-https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-gravitational-properties-of-the-wolfram-model.pdf  
+https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-gravitational-properties-of-the-wolfram-model.pdf   
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-quantum-mechanical-properties-of-the-wolfram-model.pdf  
 https://arxiv.org/abs/2303.07282  
 https://writings.stephenwolfram.com/2021/04/why-does-the-universe-exist-some-perspectives-from-our-physics-project/   
