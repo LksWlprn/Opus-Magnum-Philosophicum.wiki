@@ -2031,6 +2031,7 @@ https://thefreewillshow.com/
 "Axiomatic Quantum Field Theory in Discrete Spacetime via Multiway Causal Structure: The Case of Entanglement Entropies" von Jonathan Gorard    
 "Hypergraph Discretization of the Cauchy Problem in General Relativity via Wolfram Model Evolution" von Jonathan Gorard   
 "General Relativistic Hydrodynamics in Discrete Spacetime: Perfect Fluid Accretion onto Static and Spinning Black Holes" von Jonathan Gorard   
+"Non-Vacuum Solutions, Gravitational Collapse and Discrete Singularity Theorems in Wolfram Model Systems" von Jonathan Gorard  
 
 https://plato.stanford.edu/entries/philosophy-mathematics/   
 https://plato.stanford.edu/entries/logic-firstorder-emergence/   
@@ -2040,8 +2041,13 @@ https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fu
 https://www.wolframphysics.org/technical-introduction/  
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-gravitational-properties-of-the-wolfram-model.pdf   
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-quantum-mechanical-properties-of-the-wolfram-model.pdf  
-https://arxiv.org/abs/2303.07282  
+https://arxiv.org/abs/2303.07282   
+https://arxiv.org/pdf/0704.0646   
 https://writings.stephenwolfram.com/2021/04/why-does-the-universe-exist-some-perspectives-from-our-physics-project/   
+https://writings.stephenwolfram.com/2024/10/on-the-nature-of-time/   
+https://writings.stephenwolfram.com/2022/03/on-the-concept-of-motion/   
+https://writings.stephenwolfram.com/2020/10/faster-than-light-in-our-model-of-physics-some-preliminary-thoughts/   
+https://writings.stephenwolfram.com/2021/11/the-concept-of-the-ruliad/   
 https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/   
 https://www.youtube.com/watch?v=ymGt7I4Yn3k  
 https://www.youtube.com/watch?v=5LWQPGjAs3M  
@@ -2055,11 +2061,13 @@ https://plato.stanford.edu/entries/material-constitution/
 
 ### Epistemischer Strukturenrealismus
 
+https://plato.stanford.edu/entries/epistemology/   
 https://link.springer.com/book/10.1007/978-94-007-2579-9  
 https://link.springer.com/book/10.1007/978-3-319-04199-5  
 https://plato.stanford.edu/entries/models-science/   
 https://plato.stanford.edu/entries/science-mechanisms/   
 https://arxiv.org/pdf/2201.09316   
+https://writings.stephenwolfram.com/2021/09/multicomputation-a-fourth-paradigm-for-theoretical-science/   
 
 ### Perspektivismus
 
@@ -2072,6 +2080,7 @@ https://iep.utm.edu/persp-sc/
 https://plato.stanford.edu/entries/qm-modal/   
 https://link.springer.com/article/10.1007/s10701-024-00769-3  
 https://writings.stephenwolfram.com/2023/12/observer-theory/    
+https://writings.stephenwolfram.com/2021/03/what-is-consciousness-some-new-perspectives-from-our-physics-project/   
 https://bunchberry.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453  
 https://philarchive.org/rec/ZUBTPN   
 https://arxiv.org/pdf/2203.13342   
@@ -2138,6 +2147,7 @@ http://www.iacopovettori.it/laterzaipotesi/eng/Commentary_about_Derek_Parfit_s_b
 https://phantomself.org/open-individualism-%e2%80%93-being-everyone/   
 https://phantomself.org/kolak-i-am-you/   
 https://manuherran.com/empty-open-and-closed-individualism/   
+https://www.lesswrong.com/posts/zPM5r3RjossttDrpw/when-is-a-mind-me   
 
 ### Emergentismus
 
@@ -2195,6 +2205,7 @@ https://medium.com/the-quantastic-journal/the-fundamental-unit-of-the-world-is-n
 "The Routledge Handbook of the Computational Mind" von Sprevak und Colombo  
 "The Mechanical Mind" von Tim Crane   
 "Das Geheimnis des menschlichen Denkens" von Ray Kurzweil   
+"Whole Brain Emulation: A Roadmap" von Sandberg und Bostrom ( https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf )    
 "On Intelligence" von Jeff Hawkins   
 "A thousand Brains" von Jeff Hawkins  
 "The Computing Dendrite - From Structure to Function" von Cuntz, Remme und Torben-Nielsen  
@@ -2204,6 +2215,55 @@ https://plato.stanford.edu/entries/computational-mind/
 https://plato.stanford.edu/entries/connectionism/   
 https://web-archive.southampton.ac.uk/cogprints.org/7150/1/10.1.1.83.5248.pdf   
 https://www.andrew.cmu.edu/user/kk3n/80-300/madlin1989.pdf  
+https://www.lesswrong.com/posts/mRAziLCioJgMDXqhK/two-flavors-of-computational-functionalism   
+https://www.lesswrong.com/s/gBSsjYmdB2E4B2ymj/p/4ciBDSsS9HaGyqDvD   
+https://www.lesswrong.com/s/gBSsjYmdB2E4B2ymj/p/dkCdMWLZb5GhkR7MG   
+https://arxiv.org/pdf/1712.01093   
+
+https://www.numenta.com/wp-content/uploads/2024/06/Short_TBP_Overview.pdf   
+https://thousandbrainsproject.readme.io/docs/welcome-to-the-thousand-brains-project-documentation   
+https://www.numenta.com/assets/pdf/whitepapers/hierarchical-temporal-memory-cortical-learning-algorithm-0.2.1-de.pdf   
+https://arxiv.org/pdf/1601.00720   
+https://arxiv.org/ftp/arxiv/papers/1601/1601.00720.pdf   
+https://arxiv.org/pdf/1602.05925   
+https://arxiv.org/ftp/arxiv/papers/1602/1602.05925.pdf    
+https://www.frontiersin.org/journals/neural-circuits/articles/10.3389/fncir.2016.00023/full   
+https://doi.org/10.1101/190678     
+https://doi.org/10.1101/2021.10.25.465651   
+https://www.frontiersin.org/journals/neural-circuits/articles/10.3389/fncir.2017.00081/full   
+https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2017.00111/full   
+https://www.frontiersin.org/journals/neural-circuits/articles/10.3389/fncir.2018.00121/full   
+https://www.numenta.com/assets/pdf/research-publications/papers/Companion-paper-to-Thousand-Brains-Theory-of-Intelligence.pdf   
+https://arxiv.org/pdf/1903.11257   
+https://www.frontiersin.org/journals/neural-circuits/articles/10.3389/fncir.2019.00022/full   
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007796   
+https://arxiv.org/pdf/2102.09076   
+https://arxiv.org/pdf/2107.00567   
+https://doi.org/10.1007/s42452-021-04715-0   
+https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.846219/full   
+https://iopscience.iop.org/article/10.1088/2634-4386/ac7c8a   
+https://doi.org/10.1162/neco_a_01181   
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010233   
+https://arxiv.org/pdf/2108.11762  
+https://onlinelibrary.wiley.com/doi/10.1155/2021/6680833   
+https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2016.00081/full   
+https://doi.org/10.1038/s41583-018-0031-2   
+https://doi.org/10.1038/s41467-022-29384-4   
+https://doi.org/10.1101/690792   
+https://doi.org/10.1002/jnr.24240   
+https://www.branco-lab.org/uploads/dendritic_spikes_enhance_stimulus_selectivity_in_cortical_neurons_in_vivo.pdf   
+https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2023.1140782/full  
+https://doi.org/10.1007/s11063-024-11546-8   
+https://doi.org/10.1167/8.8.11   
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011005   
+https://arxiv.org/pdf/2112.04035   
+https://ml-jku.github.io/hopfield-layers/   
+https://doi.org/10.1038/s41586-021-04268-7   
+https://doi.org/10.1016/j.cell.2020.10.024   
+https://arxiv.org/pdf/2112.04035   
+https://www.science.org/doi/10.1126/science.aaf0941  
+https://doi.org/10.1038/s41593-022-01153-y   
+
 
 ### Empirismus
 "The Empirical Stance" von Bas van Fraassen  
@@ -2238,6 +2298,7 @@ https://plato.stanford.edu/entries/popper/
 https://plato.stanford.edu/entries/lakatos   
 https://plato.stanford.edu/entries/scientific-method/  
 https://plato.stanford.edu/entries/creativity/   
+https://plato.stanford.edu/entries/knowledge-analysis/   
 https://plato.stanford.edu/entries/pseudo-science/   
 https://www.youtube.com/watch?v=3YcfnIhxUCQ  
 https://www.youtube.com/watch?v=W3Yymkzl7uo  
