@@ -1931,34 +1931,62 @@ https://www.youtube.com/watch?v=QhTRbXpfKw8
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
 https://www.jstor.org/stable/2678473   
 https://arxiv.org/pdf/1712.01826   
+  
+ #### Born's Regel   
+https://arxiv.org/pdf/2006.14175  
+https://arxiv.org/pdf/0906.2718   
+https://arxiv.org/pdf/quant-ph/9906015   
+https://doi.org/10.1007/BF00763473   
 
+#### Messungsproblem
+https://arxiv.org/pdf/2206.10445   
+https://arxiv.org/pdf/2110.07168   
+https://arxiv.org/pdf/2109.02676   
+https://arxiv.org/pdf/2301.06192   
 
 ### Superdeterminismus
 
 "A rigorous proof of determinism derived from the special theory of relativity" von C.W. Rietdijk  
 ( https://www.jstor.org/stable/186637 )   
- 
+"Incompleteness, Nonlocality and Realism" von Michael Redhead   
+"Time and Chance" von David Albert   
+
+
+
+https://doi.org/10.1007/s13194-022-00497-3  
 https://plato.stanford.edu/entries/bell-theorem/   
 https://plato.stanford.edu/entries/determinism-causal/  
 https://www.youtube.com/watch?v=ytyjgIyegDI  
 https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00139/full  
-https://arxiv.org/pdf/2010.01324  
+https://arxiv.org/html/2308.11262v3   
+https://pmc.ncbi.nlm.nih.gov/articles/PMC2993398/   
+https://arxiv.org/pdf/2010.01324   
+https://arxiv.org/pdf/2309.12293   
+https://arxiv.org/pdf/1912.06462    
 https://arxiv.org/pdf/2108.07292  
 https://arxiv.org/pdf/2309.12299   
 https://arxiv.org/pdf/2010.01327   
 https://arxiv.org/pdf/1105.4326   
+https://arxiv.org/pdf/1401.0286   
+https://doi.org/10.1098/rspa.2009.0080   
+https://doi.org/10.1098/rspa.1995.0145   
+https://doi.org/10.1098/rspa.2020.0214   
 https://arxiv.org/pdf/2211.01331  
+https://arxiv.org/pdf/2204.05763   
+https://arxiv.org/pdf/1903.10537   
+https://arxiv.org/pdf/2206.10619   
 https://link.springer.com/article/10.1007/s11229-022-03832-6   
 https://philpapers.org/archive/BAAWDT.pdf   
 
 https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7  
-
+https://www.youtube.com/watch?v=kJmBmopxc1k   
 
 ### Inkompatibilismus
 
 "Free Will" von Sam Harris  
 "Determined: A Science of Life without Free Will" von Robert Sapolsky  
 "Who's in Charge?: The Neuroscience of Decision-Making, the Notion of Free Will and the Idea of a Determined World" von Michael Gazzaniga  
+"Free Will, Agency, and Meaning in Life" von Derek Pereboom   
 "Deep Control" von John Martin Fischer   
 "Freedom, Responsibility, and Value" von Cyr, Law und Tognazzini  
 "Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
@@ -1967,6 +1995,7 @@ https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7
 "The Limits of Blame: Rethinking Punishment and Responsibility" von Erin Kelly   
 
 https://plato.stanford.edu/entries/incompatibilism-arguments/  
+https://doi.org/10.1038/nn.2112   
 https://www.youtube.com/watch?v=FgTiO5zoLUo  
 https://www.youtube.com/watch?v=zBSs-5OxUs8  
 https://plato.stanford.edu/entries/compatibilism/  
@@ -2010,19 +2039,24 @@ https://link.springer.com/book/10.1007/978-94-007-2579-9
 https://link.springer.com/book/10.1007/978-3-319-04199-5  
 https://plato.stanford.edu/entries/models-science/   
 https://plato.stanford.edu/entries/science-mechanisms/   
+https://arxiv.org/pdf/2201.09316   
 
 ### Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
 "Scientific Representation: Paradoxes of Perspective" von Bas van Fraassen 
 
+https://arxiv.org/pdf/2410.13819   
 https://iep.utm.edu/persp-sc/   
 https://plato.stanford.edu/entries/qm-modal/   
 https://link.springer.com/article/10.1007/s10701-024-00769-3  
 https://writings.stephenwolfram.com/2023/12/observer-theory/    
 https://bunchberry.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453  
 https://philarchive.org/rec/ZUBTPN   
-
+https://arxiv.org/pdf/2203.13342   
+https://arxiv.org/pdf/2401.15790   
+https://link.springer.com/article/10.1007/s10701-023-00747-1   
+https://arxiv.org/pdf/2410.05508   
 
 ### Universalismus
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
@@ -2196,6 +2230,7 @@ https://www.youtube.com/watch?v=lG4VkPoG3ko
 https://www.youtube.com/watch?v=R13BD8qKeTg  
 https://plato.stanford.edu/entries/quantum-bayesian/   
 https://philarchive.org/rec/ZUBTPN  
+https://arxiv.org/pdf/2409.05259   
 
 
 ### Methodologischer Naturalismus
