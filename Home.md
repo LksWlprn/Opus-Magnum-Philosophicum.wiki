@@ -1882,7 +1882,7 @@ https://plato.stanford.edu/entries/stoicism/
 https://plato.stanford.edu/entries/epictetus/   
 https://plato.stanford.edu/entries/marcus-aurelius/  
 https://plato.stanford.edu/entries/seneca/   
-
+https://philpapers.org/archive/TIMTLO-5.pdf ("The Limits of Virtue Ethics")   
 
 ### Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
@@ -2345,7 +2345,10 @@ https://forum.effectivealtruism.org/posts/QXpxioWSQcNuNnNTy/the-copenhagen-inter
 https://plato.stanford.edu/entries/moral-luck/   
 https://www.jstor.org/stable/45116527   
 https://philarchive.org/rec/ARNMAW  
-https://philarchive.org/rec/ZUBWSI  
+https://philarchive.org/rec/ZUBWSI   
+https://philpapers.org/archive/COHAPA-9.pdf (Actualism, Possibilism, and the Nature of Consequentialism)     
+https://philpapers.org/archive/TIMMOA.pdf (Moral Obligations: Actualist, Possibilist, or Hybridist?)    
+
 https://plato.stanford.edu/entries/russell-moral    
 https://plato.stanford.edu/entries/empathy/   
 
@@ -2386,7 +2389,9 @@ https://www.youtube.com/watch?v=5rErE7J_CxQ
 https://plato.stanford.edu/entries/eugenics/   
 https://plato.stanford.edu/entries/ethics-environmental/  
 https://plato.stanford.edu/entries/ethics-social-networking/  
-
+https://philpapers.org/archive/TIMTPW.pdf ("The Problem with Person-Rearing Accounts of Moral Status")       
+https://philpapers.org/archive/TIMSTI.pdf ("Sometimes there is nothing wrong with letting a child drown")   
+https://philpapers.org/archive/FISCFW.pdf ("Capacity for Welfare across Species")    
 
 ### Effektiver Altruismus
 
@@ -2404,6 +2409,7 @@ https://forum.effectivealtruism.org/posts/FpjQMYQmS3rWewZ83/effective-altruism-i
 https://plato.stanford.edu/entries/philanthropy/   
 https://plato.stanford.edu/entries/altruism/   
 https://sentience-research.org/category/sentience-in-animals/sentience-in-insects/   
+https://philpapers.org/archive/TIMEAU.pdf (Effective Altruism’s Underspecification Problem)    
 
 ### Longtermismus
 "What We owe the Future" von William MacAskill  
