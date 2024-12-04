@@ -1072,8 +1072,16 @@ Es sollte ein langfristiges Ziel unserer Spezies werden, den Dunklen Wald zu ver
 # Perspektivismus
 ## 10.1.	Klassisches Relativitätsprinzip
 ## 10.2.	Quantenmechanischer Perspektivismus
+
+
 ## 10.3.	Sleeping Beauty Paradoxon
+
+
 ## 10.4.	Realität ist abhängig von den Eigenschaften der Beobachter (Knuth-Bendix Komplettierung als Kollaps der Wellenfunktion)
+Eine Konsequenz der Universalität subjektiver Qualia, wie sie in Zuboffs Universalismus eingeführt wurden, ist in Zusammenhang mit der Viele-Welten-Interpretation eine Verstreuung der Beobachter über mehrere Welten. Die Welten können sich im Detail unterscheiden, doch solange unsere Sinneswahrnehmung es nicht ermöglicht, diese Detailunterschiede wahrzunehmen, ist die Erfahrung, die damit verbunden ist, eine Universalie, die sich entsprechend über mehrere Paralleluniversen erstreckt. Dieser Ansatz wurde bereits von Jonathan Gorard untersucht. 
+
+In der Physik des 20. Jahrhunderts wurden die wichtigsten Erkenntnisse dadurch gewonnen, den Beobachter im Experiment näher zu betrachten. In Einsteins Theorien wurde definiert, dass Beobachter die kausale Struktur der Raumzeit eindeutig kennen, aber nicht die Anordnung raumartig getrennter Ereignisse eindeutig kennen können. Gleichermaßen musste in der Quantenmechanik akzeptiert werden, dass Beobachter beim Beobachten quantenmechanischen Größenordnungen mit dem Experiment verschränkt werden und somit Einfluss darauf nehmen, als auch die Wellenfunktion zum Kollaps bringen. Diese Tradition wird durch Wolframs Physik Projekt fortgesetzt, indem wieder neue Randbedingungen für den Beobachter angesetzt werden. Der Beobachter verzweigt sich und fusioniert innerhalb des Multiway Graphen, ist also kein lokales System in einem Hypergraphen, sondern über das Multiway System verteilt. Wenn das der Fall ist, nehmen Beobachter auch alle verschiedenen Mutliway Entwicklungen wahr. In einem lokalen Bündel von Multiway Entwicklungen kann man annehmen, dass die Unterschiede der Hypergraphen von Vertex zu Vertex sehr gering sind. Ein makroskopischer Beobachter ist daher nicht in der Lage zwischen den verschiedenen Hypergraphen, die er wahrnimmt, zu unterscheiden. Auch wenn wir mehrere Hypergraphen gleichzeitig beobachten, sehen sie für uns identisch aus, weil es auf makroskopischer Ebene keine lokalen Unterschiede gibt. Erst wenn wir uns weit in der Multiway Entwicklung zurückbewegen, würde es zu größeren Abweichungen kommen. Ein Beobachter erhebt also persönliche Äquivalenzen zwischen verschiedenen Hypergraphen, was als Grobkörnung bezeichnet wird. Jonathan Gorard konnte nun zeigen, dass bei einer großen Anzahl dieser Äquivalenzen, also hinreichender Grobkörnung, jedes Multiway System kausal invariant gemacht werden kann. Man benötigt also keine a priori kausal invarianten Hypergraphen, um das Universum zu beschreiben. Stattdessen sorgen Beobachter durch ihre intrinsischen Eigenschaften selbst dafür, dass das Universum kausal invariant wird. Sogar Quantenphänomene sind noch groß genug, um Grobkörnung zu ermöglichen, sodass der Beobachter wegen seiner Grobkörnung als Ursache für den Kollaps der Wellenfunktion identifiziert werden kann. Das ist vermutlich noch etwas abstrakt. Man kann sich den Prozess etwa wie ein thermodynamisches System vorstellen. Es gibt einen gewissen Druckgradienten, der dazu führt, dass ein Beobachter ein bestimmtes Endergebnis wahrnimmt, obwohl in Wirklichkeit viele verschiedene Multiway Systeme, wie kleine Moleküle, die hin- und herspringen, daran beteiligt waren. Der Beobachter sieht aber nicht die verschiedene Mutliway Systeme, sondern nur den makroskopischen Druckgradienten.
+
 # Universalismus
 ## 11.1.	Eternalismus
 ## 11.2.	Universalien und Partikularitäten
@@ -2013,7 +2021,15 @@ https://thefreewillshow.com/
 "Unser mathematisches Universum" von Max Tegmark  
 "The Road to Reality: A Complete Guide to the Laws of the Universe" von Roger Penrose   
 "A Project to find the Fundamental Theory of Physics" von Stephen Wolfram  
-"A New Kind of Science" von Stephen Wolfram  
+"A New Kind of Science" von Stephen Wolfram   
+"Irreducibility and Computational Equivalence" von Hector Zenil   
+"ZX-Calculus and Extended Hypergraph Rewriting Systems I" von Jonathan Gorard et al.   
+"ZX-Calculus and Extended Hypergraph Rewriting Systems II" von Jonathan Gorard et al. 
+"A Functorial Perspective on (Multi)computational Irreducibility" von Jonathan Gorard   
+"Algorithmic Causal Sets and the Wolfram Model" von Jonathan Gorard   
+"Axiomatic Quantum Field Theory in Discrete Spacetime via Multiway Causal Structure: The Case of Entanglement Entropies" von Jonathan Gorard   
+"Hypergraph Discretization of the Cauchy Problem in General Relativity via Wolfram Model Evolution" von Jonathan Gorard  
+"General Relativistic Hydrodynamics in Discrete Spacetime: Perfect Fluid Accretion onto Static and Spinning Black Holes" von Jonathan Gorard   
 
 https://plato.stanford.edu/entries/philosophy-mathematics/   
 https://plato.stanford.edu/entries/logic-firstorder-emergence/   
@@ -2024,7 +2040,8 @@ https://www.wolframphysics.org/technical-introduction/
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-gravitational-properties-of-the-wolfram-model.pdf  
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-quantum-mechanical-properties-of-the-wolfram-model.pdf  
 https://arxiv.org/abs/2303.07282  
-https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/  
+https://writings.stephenwolfram.com/2021/04/why-does-the-universe-exist-some-perspectives-from-our-physics-project/   
+https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/   
 https://www.youtube.com/watch?v=ymGt7I4Yn3k  
 https://www.youtube.com/watch?v=5LWQPGjAs3M  
 
@@ -2046,7 +2063,8 @@ https://arxiv.org/pdf/2201.09316
 ### Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
-"Scientific Representation: Paradoxes of Perspective" von Bas van Fraassen 
+"Scientific Representation: Paradoxes of Perspective" von Bas van Fraassen   
+"Ruliology: Linking Computation, Observers and Physical Law" von Rickles et al.   
 
 https://arxiv.org/pdf/2410.13819   
 https://iep.utm.edu/persp-sc/   
