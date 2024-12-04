@@ -2082,7 +2082,8 @@ https://arxiv.org/pdf/2410.05508
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
 "Combining Minds: How to Think about Composite Subjectivity" von Luke Roelofs   
 "Time, Self and Sleeping Beauty" von Arnold Zuboff   
-"I Am You" von Daniel Kolak  
+"I Am You" von Daniel Kolak   
+"You are Them" von Magnus Vinding   
 "Reasons and Persons" von Derek Parfit  
 "On What Matters" von Derek Parfit   
 "The Unity of Consciousness" von Tim Bayne   
@@ -2095,7 +2096,9 @@ https://arxiv.org/pdf/2410.05508
 "Being No One - The Self-Model Theory of Subjectivity" von Thomas Metzinger  
 "The Rise and Fall of Soul and Self: An Intellectual History of Personal Identity" von Ray Martin    
 "Self-Concern: An Experiential Approach to What Matters in Survival" von Ray Martin   
-
+"The Odds of Existing (Or, Why Death is not the End)" von Joe Kern   
+"Individual Consciousness: An Argument for the Numerical Identity of All Conscious Existence" von Roderick MacLeod   
+( https://philarchive.org/archive/MACIC-2 )
 
 
 https://plato.stanford.edu/entries/identity-ethics/   
@@ -2110,6 +2113,7 @@ https://nsl.com/misc/zuboff/zuboff1.htm
 https://nickbostrom.com/papers/experience.pdf  
 https://philpapers.org/archive/ZUBIUA  
 https://www.degruyter.com/document/doi/10.1515/opphil-2022-0225/html   
+https://qualiacomputing.com/2015/12/17/ontological-qualia-the-future-of-personal-identity/   
 https://www.lesswrong.com/posts/NPHjJr4JLq7LJAANs/unification-seems-to-be-a-way-to-avoid-infinitarian  
 https://arxiv.org/pdf/2005.04101   
 https://www.researchgate.net/publication/282052756_Time_Self_and_Sleeping_Beauty  
@@ -2126,6 +2130,7 @@ https://doi.org/10.1007/s11098-016-0658-7
 https://doi.org/10.1080/00048408712342781   
 https://doi.org/10.1007/s11229-007-9251-0   
 https://doi.org/10.1111/theo.12152   
+https://link.springer.com/article/10.1007/s11007-009-9107-z   
 http://www.iacopovettori.it/laterzaipotesi/eng/ArgumentsProOI.pdf   
 http://www.iacopovettori.it/laterzaipotesi/eng/Commentary_about_Derek_Parfit_s_book_Reasons_and_persons_Part_III_A5.pdf   
 https://phantomself.org/open-individualism-%e2%80%93-being-everyone/   
@@ -2366,7 +2371,8 @@ https://hrcak.srce.hr/file/156393
 
 "Practical Ethics" von Peter Singer  
 "Animal Liberation" von Peter Singer   
-"This is Vegan Propaganda" von Ed Winters  
+"This is Vegan Propaganda" von Ed Winters   
+"Why we should go Vegan" von Magnus Vinding   
 
 https://plato.stanford.edu/entries/preferences/  
 https://plato.stanford.edu/entries/consequentialism/  
@@ -2381,8 +2387,10 @@ https://plato.stanford.edu/entries/ethics-social-networking/
 
 ### Effektiver Altruismus
 
+"Effective Altruism: How Can We Best Help Others?" von Magnus Vinding   
+"Suffering Focused Ethics" von Magnus Vinding   
 "The Most Good You can do" von Peter Singer  
-"Doing Good Better" von William MacAskill  
+"Doing Good Better" von William MacAskill   
 
 https://www.lesswrong.com/tag/effective-altruism  
 https://forum.effectivealtruism.org/handbook   
@@ -2444,7 +2452,7 @@ https://www.youtube.com/watch?v=MfSRaXY4xh8
 
 ### Anti-Autoritarismus
 
-"Überwachen und Strafen" von Michel Foucault
+"Überwachen und Strafen" von Michel Foucault   
 
 https://plato.stanford.edu/entries/authority/   
 https://plato.stanford.edu/entries/personal-autonomy/   
@@ -2490,6 +2498,7 @@ https://plato.stanford.edu/entries/progress/
 
 
 ### Wohlfahrtsliberalismus
+"Reasoned Politics" von Magnus Vinding   
 "Free Speech  A History from Socrates to Social Media" von Jacob Mchangama   
 "Basic Economics - A Common Sense Guide" von Thomas Sowell  
 "Wealth, Poverty and Politics" von Thomas Sowell  
@@ -2536,6 +2545,7 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 "The Forth Turning" von Strauss und Howe   
 "Generations - The History of Americas Future" von Strauss und Howe  
 "Age of Em" von Robin Hanson  
+"Can Biotechnology Abolish Suffering?" von Pearce und Vinding   
 "Asteroid Mining 101" von John Lewis  
 "Asteroids - Prospective Energy and Material Resources" von Viorel Badescu  
 "Mars - Prospective Energy and Material Resources" von Viorel Badescu  
