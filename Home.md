@@ -1937,6 +1937,7 @@ https://arxiv.org/pdf/2006.14175
 https://arxiv.org/pdf/0906.2718   
 https://arxiv.org/pdf/quant-ph/9906015   
 https://doi.org/10.1007/BF00763473   
+https://doi.org/10.1016/j.aop.2020.168394   
 
 #### Messungsproblem
 https://arxiv.org/pdf/2206.10445   
@@ -1950,7 +1951,7 @@ https://arxiv.org/pdf/2301.06192
 ( https://www.jstor.org/stable/186637 )   
 "Incompleteness, Nonlocality and Realism" von Michael Redhead   
 "Time and Chance" von David Albert   
-
+"The Cellular Automaton Interpretation of Quantum Mechanics" von Gerard t' Hooft   
 
 
 https://doi.org/10.1007/s13194-022-00497-3  
@@ -1996,6 +1997,7 @@ https://www.youtube.com/watch?v=kJmBmopxc1k
 
 https://plato.stanford.edu/entries/incompatibilism-arguments/  
 https://doi.org/10.1038/nn.2112   
+https://arxiv.org/pdf/1202.0720   
 https://www.youtube.com/watch?v=FgTiO5zoLUo  
 https://www.youtube.com/watch?v=zBSs-5OxUs8  
 https://plato.stanford.edu/entries/compatibilism/  
@@ -2338,6 +2340,7 @@ https://plato.stanford.edu/entries/common-good/
 https://ourworldindata.org/  
 https://plato.stanford.edu/entries/ramsey-economics/   
 https://plato.stanford.edu/entries/justice-distributive/  
+https://hrcak.srce.hr/file/156393   
 
 
 ### Präferenzutilitarismus
