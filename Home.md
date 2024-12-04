@@ -1934,6 +1934,7 @@ https://grabbyaliens.com/
 "Feynman Lectures" von Richard Feynman  
 "Information-Consciousness-Reality" von James Glattfelder  
 
+https://www.physicalism.com/   
 https://plato.stanford.edu/entries/physicalism/   
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
@@ -2094,13 +2095,14 @@ https://arxiv.org/pdf/2410.05508
 "Psychological Continuity, Fission, and the Non-Branching Constraint" von Robert Francescotti  
 "Survival and Identity" von David Lewis   
 "Being No One - The Self-Model Theory of Subjectivity" von Thomas Metzinger  
+"The Self Illusion: Why There is No 'You' Inside Your Head" von Bruce Hood   
 "The Rise and Fall of Soul and Self: An Intellectual History of Personal Identity" von Ray Martin    
 "Self-Concern: An Experiential Approach to What Matters in Survival" von Ray Martin   
 "The Odds of Existing (Or, Why Death is not the End)" von Joe Kern   
 "Individual Consciousness: An Argument for the Numerical Identity of All Conscious Existence" von Roderick MacLeod   
-( https://philarchive.org/archive/MACIC-2 )
+( https://philarchive.org/archive/MACIC-2 )   
 
-
+https://waitbutwhy.com/2014/12/what-makes-you-you.html   
 https://plato.stanford.edu/entries/identity-ethics/   
 https://plato.stanford.edu/entries/identity-time/   
 https://plato.stanford.edu/entries/time/   
@@ -2135,6 +2137,7 @@ http://www.iacopovettori.it/laterzaipotesi/eng/ArgumentsProOI.pdf
 http://www.iacopovettori.it/laterzaipotesi/eng/Commentary_about_Derek_Parfit_s_book_Reasons_and_persons_Part_III_A5.pdf   
 https://phantomself.org/open-individualism-%e2%80%93-being-everyone/   
 https://phantomself.org/kolak-i-am-you/   
+https://manuherran.com/empty-open-and-closed-individualism/   
 
 ### Emergentismus
 
@@ -2392,12 +2395,15 @@ https://plato.stanford.edu/entries/ethics-social-networking/
 "The Most Good You can do" von Peter Singer  
 "Doing Good Better" von William MacAskill   
 
-https://www.lesswrong.com/tag/effective-altruism  
+https://www.lesswrong.com/tag/effective-altruism   
+https://forum.effectivealtruism.org/posts/5gPubzt79QsmRJZnL/minimalist-axiologies-and-positive-lives   
+https://forum.effectivealtruism.org/posts/t3St6Fz4DmHtKfgqm/positive-roles-of-life-and-experience-in-suffering-focused   
 https://forum.effectivealtruism.org/handbook   
 https://forum.effectivealtruism.org/posts/T975ydo3mx8onH3iS/ea-is-about-maximization-and-maximization-is-perilous   
 https://forum.effectivealtruism.org/posts/FpjQMYQmS3rWewZ83/effective-altruism-is-a-question-not-an-ideology   
 https://plato.stanford.edu/entries/philanthropy/   
 https://plato.stanford.edu/entries/altruism/   
+https://sentience-research.org/category/sentience-in-animals/sentience-in-insects/   
 
 ### Longtermismus
 "What We owe the Future" von William MacAskill  
@@ -2409,6 +2415,10 @@ https://plato.stanford.edu/entries/altruism/
 ( https://faculty.ucr.edu/~eschwitz/SchwitzPapers/WashoutLongtermism-240621.pdf )  
 
 https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
+https://longtermrisk.org/risks-of-astronomical-future-suffering/   
+https://longtermrisk.org/beginners-guide-to-reducing-s-risks/   
+https://reducing-suffering.org/how-many-wild-animals-are-there/   
+https://forum.effectivealtruism.org/posts/CmNBmSf6xtMyYhvcs/descriptive-population-ethics-and-its-relevance-for-cause  
 https://plato.stanford.edu/entries/ethics-ai/   
 https://www.youtube.com/watch?v=vvehj0KvzK8  
 https://www.youtube.com/watch?v=B_M64BSzcRY  
