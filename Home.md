@@ -2765,6 +2765,7 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 
 ### Futurismus
 
+"Diffusion of Innovations" von Everett Rogers   
 "Superforecasting" von Tetlock und Gardner  
 "Die Singularität ist nah" von Ray Kurzweil  
 "Die Singularität ist näher" von Ray Kurzweil    
@@ -2818,6 +2819,7 @@ https://sens.org/
 https://doi.org/10.3390/ijerph18073845   
 https://pubmed.ncbi.nlm.nih.gov/38010201/   
 https://pubmed.ncbi.nlm.nih.gov/16985258/   
+https://drstanfield.com/pages/my-supplements?utm_source=youtube&utm_medium=product_shelf   
 
 
 ### Neo-Chartalismus
@@ -2827,6 +2829,7 @@ https://pubmed.ncbi.nlm.nih.gov/16985258/
 "Modern Money Theory" von Randell Wray  
 "Mythos Geldknappheit" von Maurice Höfgen  
 "Geld und Kredit" von Dirk Ehnts  
+"The Mathematical Model of Modern Monetary Theory" von Steve Keen    
 "Macroeconomics" von William Mitchell und Randall Wray  
 "Trade, Development and Foreign Debt" von Michael Hudson  
 
@@ -2852,7 +2855,10 @@ https://www.geldfuerdiewelt.de/
 "Debunking economics: The naked emperor dethroned?" von Steve Keen  
 "The New Economics: A Manifesto" von Steve Keen  
 "Chaotic Economic Dynamics" von Richard Goodwin  
+"The Dynamics of the Monetary Circuit" von Steve Keen   
+"Putting energy back into economics" von Steve Keen   
 "A Brief History of Doom" von Richard Vague  
+"A Stock-Flow-Consistent Model of Macroeconomic and Financial Instability" von Tajkira Khandoker  
 "Reintroducing Macroeconomics" von Steven Cohn   
 "Die Ökonomie der Zerstörung: Die Geschichte der Wirtschaft im Nationalsozialismus" von Adam Tooze   
 "Crashed: Wie zehn Jahre Finanzkrise die Welt verändert haben" von Adam Tooze   
@@ -2868,6 +2874,8 @@ https://de.wikipedia.org/wiki/Sektorale_Salden
 https://profstevekeen.substack.com/   
 https://www.debtdeflation.com/blogs/   
 https://www.youtube.com/@ProfSteveKeen    
+https://doi.org/10.1080/14747731.2020.1807856    
+
 
 ### Dezentraler Kollektivismus
 
@@ -2890,7 +2898,7 @@ https://medium.com/humanizing-the-singularity/a-blockchain-solution-for-identity
 https://arxiv.org/pdf/1806.07583.pdf   
 https://www.youtube.com/watch?v=9XyH3zAPm1I   
 https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2020.590171/full    
-
+https://en.wikipedia.org/wiki/Self-sovereign_identity    
 
 
 ### Post-Scarcity-Anarchismus
