@@ -2820,6 +2820,9 @@ https://doi.org/10.3390/ijerph18073845
 https://pubmed.ncbi.nlm.nih.gov/38010201/   
 https://pubmed.ncbi.nlm.nih.gov/16985258/   
 https://drstanfield.com/pages/my-supplements?utm_source=youtube&utm_medium=product_shelf   
+https://protocol.bryanjohnson.com/    
+
+
 
 
 ### Neo-Chartalismus
