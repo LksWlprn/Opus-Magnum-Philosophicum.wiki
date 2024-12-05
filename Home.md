@@ -1851,6 +1851,26 @@ Um diese Entwicklung zu verhindern, muss die Sinngesellschaft verwirklicht und d
 ## 37.7.	Brain Computer Interfaces
 ## 37.8.	Schlaf
 ## 37.9.	Immortalismus und Rejuvenation
+
+### Fitness
+### Kalorienrestriktion
+### Gesundheitsfördernde Umgebung (Sonnencreme, Rauchen, Nanopartikel, Luft- und Wasserqualität, Meditation, Zufriedenheit etc.)
+### Gesunde Ernährung
+### Gesunder Schlaf
+### Mitochondriale Dysfunktion und allotopische Expression
+### Interzellulärer Müll und Enzyme
+### Telomere, Telomerase und Stammzelltherapie
+### Extrazellulärer Müll, Amyloide, künstliche Organe und Modifizierungen des Immunsystems
+### Extrazelluläre Versteifung und Quervernetzungsbrecher
+### Todesresistente Zellen (seneszente Zellen), Suizid Gene und Senolytika  
+### Stammzellen und regenerative Medizin
+### Epigenetische Alterung, epigenetische Uhr und Yamanaka Faktoren 
+### Epigenetische Programmierung
+### Bioelektrizität und Alterung durch morphostatischen Informationsverlust
+### Deep Medicine 
+### Nanomedizin
+
+
 ## 37.10.	Singularitarianismus
 ## 37.11.	Mind-Uploading und Em-World
 ## 37.12.	Kliodynamik (säkuläre Zyklen, Eliten/Gegeneliten nach Turchin)
@@ -2661,6 +2681,7 @@ https://www.youtube.com/watch?v=MfSRaXY4xh8
 ### Anti-Autoritarismus
 
 "Überwachen und Strafen" von Michel Foucault   
+"Gewalt" von Steven Pinker   
 
 https://plato.stanford.edu/entries/authority/   
 https://plato.stanford.edu/entries/personal-autonomy/   
@@ -2676,7 +2697,7 @@ https://plato.stanford.edu/entries/integrity/
 "Meritocracy and Economic Inequality" von Arrow, Bowels und Durlauf   
 "Intellectuals and Society" von Thomas Sowell  
 "Zero to One" von Peter Thiel  
-"Bullshit-Jobs" von David Graeber  
+"Bullshit-Jobs" von David Graeber   
 "The Capitalist Manifesto" von Johan Norberg  
 
 https://plato.stanford.edu/entries/meritocracy/  
@@ -2686,7 +2707,11 @@ https://www.youtube.com/watch?v=fM6Yte8-75s
 
 ### Politischer Konstruktivismus
 
+"The Moral Purpose of the State: Culture, Social Identity, and Institutional Rationality in International Relations" von Christian Reus-Smit  
+"Social Theory of International Politics" von Alexander Wendt   
 "Die Schatten der Globalisierung" von Joseph Stiglitz  
+"Failed Globalisation" von Flassbeck und Steinhardt   
+"Die Macht der Geografie" von Tim Marshall   
 
 https://plato.stanford.edu/entries/international-law/   
 
@@ -2700,7 +2725,8 @@ https://plato.stanford.edu/entries/pacifism/
 https://www.jstor.org/stable/23557456  
 
 ### Progressivismus
-"Progressivism - A Very Short Introduction" von Walter Nugent
+"Progressivism - A Very Short Introduction" von Walter Nugent   
+"Aufklärung jetzt. Für Vernunft, Wissenschaft, Humanismus und Fortschritt. Eine Verteidigung" von Steven Pinker   
 
 https://plato.stanford.edu/entries/progress/   
 
@@ -2757,10 +2783,33 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 "Asteroid Mining 101" von John Lewis  
 "Asteroids - Prospective Energy and Material Resources" von Viorel Badescu  
 "Mars - Prospective Energy and Material Resources" von Viorel Badescu  
-"How to Live on Mars" von Robert Zubrin  
+"How to Live on Mars" von Robert Zubrin   
+"Why We Sleep" von Matthew Walker   
+"Das Ende des Alterns" von David Sinclair   
+"Niemals alt!" von Aubrey de Grey   
+"Good Calories, Bad Calories" von Gary Taubes   
+"Ageless" von Andrew Steele   
+"Mitochondria and the Future of Medicine" von Lee Know   
+"We are Electric" von Sally Adee   
+
+
+
 
 https://slatestarcodex.com/2014/07/30/meditations-on-moloch/  
-https://www.youtube.com/watch?v=vLUpmvjNmcM  
+https://www.youtube.com/watch?v=vLUpmvjNmcM   
+https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2019.00112/full   
+https://www.cell.com/cell/fulltext/S0092-8674(22)01570-7   
+https://www.cambridge.org/core/journals/public-health-nutrition/article/mediterranean-diet-pyramid-today-science-and-cultural-updates/70359644D12A038AC003B935AA04E120   
+https://medium.com/future-literacy/os-fund-building-a-global-biological-immune-system-98da6aad389b   
+https://medium.com/future-literacy/a-plan-for-humanity-2bc04088e3d4   
+https://www.morphoceuticals.com/   
+https://doi.org/10.1016/j.arr.2024.102310   
+https://www.tandfonline.com/doi/pdf/10.4161/cc.8.21.9888   
+https://www.cell.com/trends/pharmacological-sciences/fulltext/S0165-6147(24)00049-X   
+https://www.nature.com/articles/s42003-024-06037-4.pdf   
+https://www.youtube.com/@TheSheekeyScienceShow   
+https://www.youtube.com/@DrBradStanfield   
+
 
 ### Neo-Chartalismus
 "Schulden: Die ersten 5000 Jahre" von David Graeber  
@@ -2839,6 +2888,8 @@ https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2020.5901
 "Post-Scarcity Anarchism" von Murray Bookchin   
 "Engines of Creation" von Eric Drexler   
 "Nanosystems: Molecular Machinery, Manufacturing, and Computation" von Eric Drexler   
+"Design, Modeling and Control of Nanopositioning Systems" von Fleming und Leang   
+"Nanomedicine" von Robert Freitas   
 "Exploration of post-scarcity economies in science fiction and their implications on contemporary speculative economic theory" von Kristina Konjic  
 "Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
 "The Prosperous Society" von Yoram Kirsh  
