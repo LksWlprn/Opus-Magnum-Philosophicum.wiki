@@ -1852,18 +1852,21 @@ Um diese Entwicklung zu verhindern, muss die Sinngesellschaft verwirklicht und d
 ## 37.8.	Schlaf
 ## 37.9.	Immortalismus und Rejuvenation
 
-### Fitness
+### Fitness (Kreatin, Calisthenics, statische Kontraktion (High Intensity Interval Training), Cardio Training, Progressive Overload, Recovery)
 ### Kalorienrestriktion
-### Gesundheitsfördernde Umgebung (Sonnencreme, Rauchen, Nanopartikel, Luft- und Wasserqualität, Meditation, Zufriedenheit etc.)
-### Gesunde Ernährung
-### Gesunder Schlaf
+### Gesundheitsfördernde Umgebung (Sonnencreme, Vitamin D, Wärme, Rauchen, Nanopartikel, Luft- und Wasserqualität, Meditation, Zufriedenheit etc.)
+### Gesunde Ernährung (Optimale Diät, Appetitkontrolle, Zucker, Fett, Cholesterin, Stoffwechsel, Hormonhaushalt, Koffein, Alkohol, Vitamine)
+### Gesunder Schlaf (Melatonin)
+### RNA Medizin
 ### Mitochondriale Dysfunktion und allotopische Expression
-### Interzellulärer Müll und Enzyme
+### Interzellulärer Müll, Verlst der Proteostase, Lipofuszin und Enzymatische Therapien
 ### Telomere, Telomerase und Stammzelltherapie
 ### Extrazellulärer Müll, Amyloide, künstliche Organe und Modifizierungen des Immunsystems
 ### Extrazelluläre Versteifung und Quervernetzungsbrecher
 ### Todesresistente Zellen (seneszente Zellen), Suizid Gene und Senolytika  
-### Stammzellen und regenerative Medizin
+### Genetische Instabilität und Gentherapie (CRISPR, CAR-T-Zell-Therapie)
+### Stammzell-Verbrauch und regenerative Medizin
+### WNT Signalweg Modulierung
 ### Epigenetische Alterung, epigenetische Uhr und Yamanaka Faktoren 
 ### Epigenetische Programmierung
 ### Bioelektrizität und Alterung durch morphostatischen Informationsverlust
@@ -2791,10 +2794,10 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 "Ageless" von Andrew Steele   
 "Mitochondria and the Future of Medicine" von Lee Know   
 "We are Electric" von Sally Adee   
+"Life Force" von Robbins, Diamandis und Hariri
 
 
-
-
+https://www.rethinkx.com/  
 https://slatestarcodex.com/2014/07/30/meditations-on-moloch/  
 https://www.youtube.com/watch?v=vLUpmvjNmcM   
 https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2019.00112/full   
@@ -2809,6 +2812,12 @@ https://www.cell.com/trends/pharmacological-sciences/fulltext/S0165-6147(24)0004
 https://www.nature.com/articles/s42003-024-06037-4.pdf   
 https://www.youtube.com/@TheSheekeyScienceShow   
 https://www.youtube.com/@DrBradStanfield   
+https://www.lifespan.io/road-maps/the-rejuvenation-roadmap/   
+https://www.calicolabs.com/publications/  
+https://sens.org/   
+https://doi.org/10.3390/ijerph18073845   
+https://pubmed.ncbi.nlm.nih.gov/38010201/   
+https://pubmed.ncbi.nlm.nih.gov/16985258/   
 
 
 ### Neo-Chartalismus
