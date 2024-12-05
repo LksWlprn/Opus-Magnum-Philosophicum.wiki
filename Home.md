@@ -2794,8 +2794,10 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 "Good Calories, Bad Calories" von Gary Taubes   
 "Ageless" von Andrew Steele   
 "Mitochondria and the Future of Medicine" von Lee Know   
+"Outlive: The Science and Art of Longevity" von Peter Attia   
+"The Science and Technology of Growing Young" von Sergey Young   
 "We are Electric" von Sally Adee   
-"Life Force" von Robbins, Diamandis und Hariri
+"Life Force" von Robbins, Diamandis und Hariri   
 
 
 https://www.rethinkx.com/  
@@ -2808,6 +2810,7 @@ https://medium.com/future-literacy/os-fund-building-a-global-biological-immune-s
 https://medium.com/future-literacy/a-plan-for-humanity-2bc04088e3d4   
 https://www.morphoceuticals.com/   
 https://doi.org/10.1016/j.arr.2024.102310   
+https://doi.org/10.1089/bioe.2023.0013   
 https://www.tandfonline.com/doi/pdf/10.4161/cc.8.21.9888   
 https://www.cell.com/trends/pharmacological-sciences/fulltext/S0165-6147(24)00049-X   
 https://www.nature.com/articles/s42003-024-06037-4.pdf   
@@ -2821,7 +2824,7 @@ https://pubmed.ncbi.nlm.nih.gov/38010201/
 https://pubmed.ncbi.nlm.nih.gov/16985258/   
 https://drstanfield.com/pages/my-supplements?utm_source=youtube&utm_medium=product_shelf   
 https://protocol.bryanjohnson.com/    
-
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9669175/   
 
 
 
