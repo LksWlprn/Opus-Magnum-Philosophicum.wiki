@@ -1035,17 +1035,143 @@ Es sollte ein langfristiges Ziel unserer Spezies werden, den Dunklen Wald zu ver
 ## 4.10.	Elektronik
 ## 4.11.	Systemtheorie und Regelungstechnik
 ## 4.12.	Spezielle Relativitätstheorie
+
+### Einweg-Lichtgeschwindigkeit  
+
 ## 4.13.	Astronomie
 ## 4.14.	Quantenmechanik
+
+### Kirchhoffs Strahlungsgesetz
+### Rayleigh-Jeans Gesetz
+### Plancks Quantenhypothese und Ununterscheidbarkeit der Teilchenidentität
+### Compton Strahlung
+### Franck-Hertz Versuch und der photoelektrische Effekt
+### Bohrsches Atommodell
+### Welle-Teilchen Dualismus und de-Broglie
+### Wahrscheinlichkeiten von Quantenzuständen (Superposition)
+### Hilbertraum und Bra-Ket Notation
+### Observablen
+### Ein paar Herleitungen der Bornschen Regel
+### Erwartungswerte
+### Hermitesche Operatoren und das Gram-Schmidt Verfahren
+### Unitäre Operatoren
+### Kommutatoren
+### Unschärferelationen
+### Erzeuger
+### Noether-Theorem
+### Schrödingergleichung und Potenzialtöpfe
+### Wahrscheinlichkeitsstromdichte
+### Doppelspaltexperiment
+### Feynman Integral
+### Schrödinger-Bild und Heisenberg-Bild
+### Harmonischer Oszillator und Leiteroperatoren
+### Tunneleffekt
+### Drehimpuls
+### Bosonen und Fermionen
+### Spin
+### Dichteoperator und Dekohärenz
+### Das Messungsproblem
+### Kugelflächenfunktionen
+### Das Wasserstoffatom
+### Störungstheorie, Variationsrechnung und das Heliumatom
+
+
+
+
+
+
+
+
+
+
 ## 4.15.	Quantenstatistik (und Implikationen für Identitäten)
 ## 4.16.	Allgemeine Relativitätstheorie
 ## 4.17.	Quantenfeldtheorie
-## 4.18.	Festkörperphysik
-## 4.19.	Quantenchemie und Nanophysik
+
+### Klein-Gordon Gleichung
+### Dirac Gleichung
+### Casimir Effekt
+### Euler-Maclaurin Approximation
+### Vakuumfluktuationen
+### Fluktuations-Dissipations-Theorem
+### Quanten-Energie Teleportation
+
+## 4.18. Quantenchemie
+### Bindungsenergie
+### Van der Waals Bindung und fluktuierende Dipole
+### ionische Bindung (Madelungenergie)
+### Kovalente Bindung
+### Wasserstoffbrücken
+### Rotations- und Schwingungsspektren
+### Spektroskopie
+### Hartree Fock-Methode
+### Dichtefunktionaltheorie
+
+
+## 4.19.	Festkörperphysik
+
+### Kristallsymmetrien
+### Reziproker Raum
+### Miller Indices
+### Brillouin Zone
+### Form- und Strukturfaktor
+### Ewald Konstruktion und Umklappprozesse
+### Debye-Waller Faktor
+### Mößbauer Effekt
+### Elastische Wellen
+### Gitterschwingungen (ein- und zweiatomiger Basis)
+### Zustandsdichte (Impuls- und Frequenzraum)
+### Phononen (Quasiteilchen)
+### Spezifische Wärme (Debye- und Einstein Näherung)
+### Thermische Ausdehnung
+### Wärmeleitfähigkeit (Boltzmann-Transportgleichung)
+### Drude Modell
+### Skin Effekt im Drude Modell
+### Fermi-Dirac Statistik
+### Bose-Einstein Statistik
+### Freies Elektronengas
+### Sommerfeld Entwicklung
+### Energie, Druck und Kompressibilität des Fermi Gases
+### Elektrische Leitfähigkeit
+### Thermische Leitfähigkeit
+### Bändermodell
+### Bloch-Wellen, Bloch Theorem und Kristallimpuls+
+### Fast freies Elektronengas
+### Näherung stark gebundener Elektronen
+### Kronig-Penney Modell
+### Bandstrukturanalyse
+### Fermi Fläche
+### Dynamische Kristallelektronen in gefüllten Bändern
+### Dynamische Kristallelektronen in ungefüllten Bändern
+### Bewegung von Löchern
+### Streuprozesse
+### Spin Transport
+### Halbleiter
+### Seebeck- und Peltier-Effekt
+### p-n Übergang im thermischen Gleichgewicht und bei angelegter Spannung
+### Dioden und Shockley Gleichung
+### Quanten-Hall-Effekt
+### Dielektrika 
+### Elektronische Polarisation
+### Ionische Polarisation
+### Orientierungspolarisation
+### Plasmonen
+### Exzitonen
+### Ferroelektrizität
+### Piezoelektrizität
+### Magnetisierung
+### Diamagnetismus
+### Paramagnetismus
+### Ferromagnetismus
+
+
+## 4.19.	Nanophysik/-technologie
+
+
 ## 4.20.	Quanten Computing
 # Superdeterminismus
-## 5.1.	Quantenradierer
-## 5.2.	Quantenverschränkung
+## 5.1.	Quantenradierer und Bombenexperiment
+## 5.2.	Quantenverschränkung (Wigners Freund)
 ## 5.3.	ER=EPR
 ## 5.4.	Bells Theorem und Statistische Unabhängigkeit
 ## 5.5.	Lokale verborgene Variablen
@@ -1940,10 +2066,13 @@ https://www.youtube.com/watch?v=QhTRbXpfKw8
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
 https://www.jstor.org/stable/2678473   
 https://arxiv.org/pdf/1712.01826   
+https://arxiv.org/ftp/quant-ph/papers/0104/0104033.pdf   
   
  #### Born's Regel   
 https://arxiv.org/pdf/2006.14175  
 https://arxiv.org/pdf/0906.2718   
+https://www.iffs.se/media/22458/understanding_hgreaves.pdf   
+https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
 https://arxiv.org/pdf/quant-ph/9906015   
 https://doi.org/10.1007/BF00763473   
 https://doi.org/10.1016/j.aop.2020.168394   
@@ -2148,6 +2277,7 @@ https://phantomself.org/open-individualism-%e2%80%93-being-everyone/
 https://phantomself.org/kolak-i-am-you/   
 https://manuherran.com/empty-open-and-closed-individualism/   
 https://www.lesswrong.com/posts/zPM5r3RjossttDrpw/when-is-a-mind-me   
+https://doi.org/10.1515/mp-2019-2006     
 
 ### Emergentismus
 
@@ -2156,6 +2286,7 @@ https://www.lesswrong.com/posts/zPM5r3RjossttDrpw/when-is-a-mind-me
 
 https://iep.utm.edu/emergence/   
 https://plato.stanford.edu/entries/properties-emergent/    
+https://www.wolframphysics.org/technical-introduction/limiting-behavior-and-emergent-geometry/   
 
 ### Funktionalismus
 
