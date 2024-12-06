@@ -2831,7 +2831,17 @@ https://pubmed.ncbi.nlm.nih.gov/16985258/
 https://drstanfield.com/pages/my-supplements?utm_source=youtube&utm_medium=product_shelf   
 https://protocol.bryanjohnson.com/    
 https://pmc.ncbi.nlm.nih.gov/articles/PMC9669175/   
-
+https://doi.org/10.1007/s10071-023-01780-3   
+https://doi.org/10.1038/srep21044   
+https://pubmed.ncbi.nlm.nih.gov/28538159/   
+https://doi.org/10.1152/physiol.00027.2019    
+https://pubmed.ncbi.nlm.nih.gov/31471107/   
+https://doi.org/10.1016/j.drudis.2023.103585    
+https://doi.org/10.1091/mbc.e13-12-0708    
+https://doi.org/10.1146/annurev-bioeng-071811-150114   
+http://dx.doi.org/10.1080/19420889.2016.1197446    
+https://doi.org/10.1089/bioe.2022.0033   
+https://doi.org/10.1016/j.pbiomolbio.2022.12.002    
 
 
 ### Neo-Chartalismus
