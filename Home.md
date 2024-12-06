@@ -2184,9 +2184,14 @@ https://thefreewillshow.com/
 "Hypergraph Discretization of the Cauchy Problem in General Relativity via Wolfram Model Evolution" von Jonathan Gorard   
 "General Relativistic Hydrodynamics in Discrete Spacetime: Perfect Fluid Accretion onto Static and Spinning Black Holes" von Jonathan Gorard   
 "Non-Vacuum Solutions, Gravitational Collapse and Discrete Singularity Theorems in Wolfram Model Systems" von Jonathan Gorard  
+"A Defense of Platonic Realism In Mathematics: Problems About The Axiom Of Choice" von Wataru Asanuma  
 
 https://plato.stanford.edu/entries/philosophy-mathematics/   
+https://plato.stanford.edu/entries/axiom-choice/   
+https://plato.stanford.edu/entries/paradox-skolem/   
 https://plato.stanford.edu/entries/logic-firstorder-emergence/   
+https://plato.stanford.edu/entries/russell-paradox/   
+https://plato.stanford.edu/entries/self-reference/   
 https://plato.stanford.edu/entries/proof-theory-development/   
 https://plato.stanford.edu/entries/proof-theory/   
 https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/  
@@ -2195,6 +2200,7 @@ https://www.wolframcloud.com/obj/wolframphysics/Documents/some-relativistic-and-
 https://www.wolframcloud.com/obj/wolframphysics/Documents/some-quantum-mechanical-properties-of-the-wolfram-model.pdf  
 https://arxiv.org/abs/2303.07282   
 https://arxiv.org/pdf/0704.0646   
+https://doi.org/10.1007/s10773-024-05576-0   
 https://writings.stephenwolfram.com/2021/04/why-does-the-universe-exist-some-perspectives-from-our-physics-project/   
 https://writings.stephenwolfram.com/2024/10/on-the-nature-of-time/   
 https://writings.stephenwolfram.com/2022/03/on-the-concept-of-motion/   
