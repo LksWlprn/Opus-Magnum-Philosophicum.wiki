@@ -2059,6 +2059,7 @@ https://plato.stanford.edu/entries/camus/
 "The Scout Mindset" von Julia Galef   
 "Beziehungen zwischen dem Ich und dem Unbewussten" von Carl Jung  
 "Aion" von Carl Jung  
+"Lehrbuch der Verhaltenstherapie, Band 1,2,3" von Margraf und Schneider   
 "Attached: The New Science of Adult Attachment" von Levine und Heller   
 "The Couples Therapy Companion" von Russell Grieger   
 "Wittgenstein and the Limits of Language" von Hanne Appelqvist  
@@ -2072,6 +2073,10 @@ https://plato.stanford.edu/entries/adaptationism
 https://plato.stanford.edu/entries/evolution-development/   
 https://plato.stanford.edu/entries/game-evolutionary/   
 https://plato.stanford.edu/entries/social-norms/   
+https://en.wikipedia.org/wiki/Manipulation_(psychology)   
+https://en.wikipedia.org/wiki/Negging    
+https://en.wikipedia.org/wiki/Neuro-linguistic_programming   
+https://en.wikipedia.org/wiki/Social_engineering_(security)   
 https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiMHCD  
 https://grabbyaliens.com/  
 
