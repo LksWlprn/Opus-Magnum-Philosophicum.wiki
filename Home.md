@@ -2090,6 +2090,10 @@ https://grabbyaliens.com/
 
 https://www.physicalism.com/   
 https://plato.stanford.edu/entries/physicalism/   
+https://plato.stanford.edu/entries/physics-interrelate/    
+https://plato.stanford.edu/entries/time-thermo/   
+https://plato.stanford.edu/entries/computation-physicalsystems/     
+https://plato.stanford.edu/entries/einstein-philscience/   
 https://www.youtube.com/watch?v=QhTRbXpfKw8  
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
 https://www.jstor.org/stable/2678473   
@@ -2110,6 +2114,8 @@ https://arxiv.org/pdf/2206.10445
 https://arxiv.org/pdf/2110.07168   
 https://arxiv.org/pdf/2109.02676   
 https://arxiv.org/pdf/2301.06192   
+https://plato.stanford.edu/entries/measurement-science/   
+https://plato.stanford.edu/entries/qm-decoherence/   
 
 ### Superdeterminismus
 
@@ -2192,6 +2198,7 @@ https://thefreewillshow.com/
 "A Defense of Platonic Realism In Mathematics: Problems About The Axiom Of Choice" von Wataru Asanuma  
 
 https://plato.stanford.edu/entries/philosophy-mathematics/   
+https://plato.stanford.edu/entries/platonism/    
 https://plato.stanford.edu/entries/axiom-choice/   
 https://plato.stanford.edu/entries/paradox-skolem/   
 https://plato.stanford.edu/entries/logic-firstorder-emergence/   
@@ -2218,6 +2225,7 @@ https://www.youtube.com/watch?v=5LWQPGjAs3M
 ### Mereologischer Nihilismus
 
 https://plato.stanford.edu/entries/mereology/  
+https://plato.stanford.edu/entries/location-mereology/   
 https://plato.stanford.edu/entries/problem-of-many   
 https://plato.stanford.edu/entries/material-constitution/   
 
@@ -2225,6 +2233,7 @@ https://plato.stanford.edu/entries/material-constitution/
 ### Epistemischer Strukturenrealismus
 
 https://plato.stanford.edu/entries/epistemology/   
+https://plato.stanford.edu/entries/physics-structuralism/      
 https://link.springer.com/book/10.1007/978-94-007-2579-9  
 https://link.springer.com/book/10.1007/978-3-319-04199-5  
 https://plato.stanford.edu/entries/models-science/   
@@ -2275,13 +2284,21 @@ https://arxiv.org/pdf/2410.05508
 ( https://philarchive.org/archive/MACIC-2 )   
 
 https://waitbutwhy.com/2014/12/what-makes-you-you.html   
+https://plato.stanford.edu/entries/universals-medieval/   
+https://plato.stanford.edu/entries/object/     
+https://plato.stanford.edu/entries/properties/   
+https://plato.stanford.edu/entries/nominalism-metaphysics/   
+https://plato.stanford.edu/entries/types-tokens/   
+https://plato.stanford.edu/entries/identity/   
 https://plato.stanford.edu/entries/identity-ethics/   
 https://plato.stanford.edu/entries/identity-time/   
 https://plato.stanford.edu/entries/time/   
-https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)  
+https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)   
 https://plato.stanford.edu/entries/spacetime-bebecome/   
 https://plato.stanford.edu/entries/spacetime-theories/   
+https://plato.stanford.edu/entries/spacetime-convensimul/   
 https://plato.stanford.edu/entries/qt-idind/   
+https://plato.stanford.edu/entries/consciousness-temporal/   
 https://philarchive.org/rec/ZUBOST  
 https://nsl.com/misc/zuboff/zuboff1.htm   
 https://nickbostrom.com/papers/experience.pdf  
@@ -2312,6 +2329,11 @@ https://phantomself.org/kolak-i-am-you/
 https://manuherran.com/empty-open-and-closed-individualism/   
 https://www.lesswrong.com/posts/zPM5r3RjossttDrpw/when-is-a-mind-me   
 https://doi.org/10.1515/mp-2019-2006     
+https://plato.stanford.edu/entries/time-machine   
+https://plato.stanford.edu/entries/time-travel/    
+https://plato.stanford.edu/entries/time-travel-phys/   
+
+
 
 ### Emergentismus
 
@@ -2337,13 +2359,16 @@ https://www.wolframphysics.org/technical-introduction/limiting-behavior-and-emer
 "The Routledge Handbook of Consciousness" von Rocco Gennaro  
 "Der Ursprung des Bewusstseins durch den Zusammenbruch der bikameralen Psyche" von Julian Jaynes  
 
+https://plato.stanford.edu/entries/mind-identity/   
+https://plato.stanford.edu/entries/dualism/    
 https://www.jstor.org/stable/pdf/4318939.pdf ("Functionalism and Qualia" von Sydney Shoemaker)   
 https://discovery.ucl.ac.uk/id/eprint/1420158/1/BielettoPhDThesis.pdf ("Consciousness, Functional Isomorphism and the Replacement Thought Experiment" von Mauricio Bueno)   
 https://link.springer.com/book/10.1007/978-1-4471-5125-8  
 https://plato.stanford.edu/entries/functionalism/   
 https://plato.stanford.edu/entries/supervenience/   
 https://plato.stanford.edu/entries/qualia/   
-https://plato.stanford.edu/entries/qualia-inverted/  
+https://plato.stanford.edu/entries/qualia-inverted/   
+https://plato.stanford.edu/entries/content-causal/    
 https://philarchive.org/rec/ZUBTAA  
 https://philarchive.org/rec/ZUBWIA  
 https://plato.stanford.edu/entries/chinese-room/    
@@ -2436,9 +2461,12 @@ https://doi.org/10.1038/s41593-022-01153-y
 "Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
 "The Structure of Empirical Knowledge" von Laurence BonJour
 
+https://plato.stanford.edu/entries/phenomenology/    
 https://plato.stanford.edu/entries/perception-contents/   
+https://plato.stanford.edu/entries/self-consciousness-phenomenological    
 https://plato.stanford.edu/entries/perception-problem/   
 https://plato.stanford.edu/entries/perception-episprob/    
+https://plato.stanford.edu/entries/science-theory-observation/   
 https://amihart.medium.com/metaphysical-realism-an-overwhelmingly-dominant-philosophy-that-makes-no-sense-at-all-44343a1d8453   
 https://plato.stanford.edu/entries/learning-formal/   
 https://plato.stanford.edu/entries/constructive-empiricism/   
@@ -2459,12 +2487,14 @@ https://plato.stanford.edu/entries/pragmatism/
 "The Fabric of Reality" von David Deutsch  
 "The Beginning of Infinity" von David Deutsch  
 
+https://plato.stanford.edu/entries/induction-problem/   
 https://plato.stanford.edu/entries/popper/   
 https://plato.stanford.edu/entries/lakatos   
 https://plato.stanford.edu/entries/scientific-method/  
 https://plato.stanford.edu/entries/creativity/   
 https://plato.stanford.edu/entries/knowledge-analysis/   
 https://plato.stanford.edu/entries/pseudo-science/   
+https://plato.stanford.edu/entries/realism-theory-change/    
 https://www.youtube.com/watch?v=3YcfnIhxUCQ  
 https://www.youtube.com/watch?v=W3Yymkzl7uo  
 https://medium.com/@brett_91027/knowledge-need-not-be-justified-true-nor-believed-dce6e5af09be  
@@ -2586,8 +2616,11 @@ https://plato.stanford.edu/entries/empathy/
 "Factfulness" von Hans Rosling   
 
 https://www.jstor.org/stable/pdf/2025934.pdf   
+https://plato.stanford.edu/entries/happiness/   
 https://plato.stanford.edu/entries/well-being/  
-https://plato.stanford.edu/entries/utilitarianism-history/  
+https://plato.stanford.edu/entries/utilitarianism-history/   
+https://plato.stanford.edu/entries/dirty-hands/   
+https://plato.stanford.edu/entries/double-effect/   
 https://plato.stanford.edu/entries/ethics-deontological/   
 https://plato.stanford.edu/entries/kant-moral/   
 https://plato.stanford.edu/entries/kant-hume-morality/   
@@ -2610,9 +2643,11 @@ https://plato.stanford.edu/entries/preferences/
 https://plato.stanford.edu/entries/consequentialism/  
 https://en.wikipedia.org/wiki/Negative_utilitarianism    
 https://plato.stanford.edu/entries/moral-decision-uncertainty/    
+https://plato.stanford.edu/entries/promises/   
 https://www.youtube.com/watch?v=EOhA_TgV54g  
 https://www.youtube.com/watch?v=5rErE7J_CxQ  
 https://plato.stanford.edu/entries/eugenics/   
+https://plato.stanford.edu/entries/moral-animal/    
 https://plato.stanford.edu/entries/ethics-environmental/  
 https://plato.stanford.edu/entries/ethics-social-networking/  
 https://philpapers.org/archive/TIMTPW.pdf ("The Problem with Person-Rearing Accounts of Moral Status")       
@@ -2646,6 +2681,7 @@ https://philpapers.org/archive/TIMEAU.pdf (Effective Altruism’s Underspecifica
 "The Washout Argument Against Longtermism" von Eric Schwitzgebel   
 ( https://faculty.ucr.edu/~eschwitz/SchwitzPapers/WashoutLongtermism-240621.pdf )  
 
+https://plato.stanford.edu/entries/repugnant-conclusion/    
 https://globalprioritiesinstitute.org/hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/  
 https://longtermrisk.org/risks-of-astronomical-future-suffering/   
 https://longtermrisk.org/beginners-guide-to-reducing-s-risks/   
@@ -2663,6 +2699,7 @@ https://www.youtube.com/watch?v=VvVVO3SZn4I
 "Open Individualism and Antinatalism: If God could be killed, it'd be dead already" von Andrés Emilsson  
 
 https://plato.stanford.edu/entries/parenthood/   
+https://plato.stanford.edu/entries/nonidentity-problem/   
 https://www.youtube.com/watch?v=aLHmBX3Q850  
 https://www.youtube.com/watch?v=XP_0Nn6ATEo   
 https://www.youtube.com/watch?v=Z7NFgWQ5FYg  
@@ -2764,6 +2801,7 @@ https://plato.stanford.edu/entries/progress/
 "Men without Work" von Nicholas Eberstadt  
 "The Ethics and Economics of the Basic Income Guarantee" von Karl Widerquist  
 
+https://plato.stanford.edu/entries/economic-justice/   
 https://plato.stanford.edu/entries/social-choice/   
 https://plato.stanford.edu/entries/arrows-theorem/   
 https://plato.stanford.edu/entries/social-institutions/  
