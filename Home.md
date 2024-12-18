@@ -2085,6 +2085,24 @@ https://arxiv.org/pdf/2301.06192
 https://plato.stanford.edu/entries/measurement-science/   
 https://plato.stanford.edu/entries/qm-decoherence/   
 
+#### Deutschs Viele-Welten Interpretation
+
+https://boulderschool.yale.edu/sites/default/files/files/Deutsch.pdf   
+https://arxiv.org/pdf/quant-ph/0104033   
+https://arxiv.org/pdf/quant-ph/9906007   
+https://doi.org/10.1086/525640   
+https://doi.org/10.1098/rspa.2020.0783    
+https://arxiv.org/pdf/1801.08587   
+https://plato.stanford.edu/entries/qm-manyworlds/  
+https://plato.stanford.edu/entries/qm-everett/    
+https://plato.stanford.edu/archIves/fall2021/entries/qm-everett/   
+https://doi.org/10.1098/rspa.2011.0420   
+https://people.maths.ox.ac.uk/lmason/Tn/31/TN31-04.pdf    
+https://arxiv.org/pdf/quant-ph/0303050  
+https://doi.org/10.1007/s10701-011-9543-6    
+https://doi.org/10.1007/s10701-007-9135-7   
+https://doi.org/10.1007/s10701-004-1946-1   
+
 ### Superdeterminismus
 
 "A rigorous proof of determinism derived from the special theory of relativity" von C.W. Rietdijk  
@@ -2460,6 +2478,7 @@ https://plato.stanford.edu/entries/popper/
 https://plato.stanford.edu/entries/lakatos   
 https://plato.stanford.edu/entries/scientific-method/  
 https://plato.stanford.edu/entries/creativity/   
+https://nautil.us/why-its-good-to-be-wrong-234374/   
 https://plato.stanford.edu/entries/knowledge-analysis/   
 https://plato.stanford.edu/entries/pseudo-science/   
 https://plato.stanford.edu/entries/realism-theory-change/    
