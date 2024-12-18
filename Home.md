@@ -2086,6 +2086,7 @@ https://plato.stanford.edu/entries/measurement-science/
 https://plato.stanford.edu/entries/qm-decoherence/   
 
 #### Deutschs Viele-Welten Interpretation
+"The Fabric of Reality" von David Deutsch  
 
 https://boulderschool.yale.edu/sites/default/files/files/Deutsch.pdf   
 https://arxiv.org/pdf/quant-ph/0104033   
@@ -2469,8 +2470,7 @@ https://plato.stanford.edu/entries/pragmatism/
 
 "Logik der Forschung" von Karl Popper  
 "Realism and the Aim of Science" von Karl Popper  
-"Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn  
-"The Fabric of Reality" von David Deutsch  
+"Die Struktur wissenschaftlicher Revolutionen" von Thomas Kuhn   
 "The Beginning of Infinity" von David Deutsch  
 
 https://plato.stanford.edu/entries/induction-problem/   
