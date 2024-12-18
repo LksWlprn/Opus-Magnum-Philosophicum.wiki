@@ -2014,7 +2014,8 @@ https://plato.stanford.edu/entries/camus/
 
 ### Ludoismus
 
-
+"Learning the Human Game" von Alan Watts   
+"The Wisdom of Insecurity: A Message for an Age of Anxiety" von Alan Watts   
 "Motivation and Desire" von David Buss  
 "Zur Genealogie der Moral" von Friedrich Nietzsche  
 "The Nature of Rationality" von Robert Nozick  
@@ -2033,6 +2034,7 @@ https://plato.stanford.edu/entries/camus/
 "Wittgenstein and the Limits of Language" von Hanne Appelqvist  
 "Der Dunkle Wald" von Cixin Liu  
 
+https://www.organism.earth/library/document/game-theory-of-ethics   
 https://plato.stanford.edu/entries/epistemic-game/  
 https://plato.stanford.edu/entries/game-theory/  
 https://plato.stanford.edu/entries/game-ethics/    
