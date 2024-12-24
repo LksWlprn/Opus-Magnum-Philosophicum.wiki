@@ -2150,6 +2150,7 @@ https://www.youtube.com/watch?v=kJmBmopxc1k
 "Who's in Charge?: The Neuroscience of Decision-Making, the Notion of Free Will and the Idea of a Determined World" von Michael Gazzaniga  
 "Free Will, Agency, and Meaning in Life" von Derek Pereboom   
 "Deep Control" von John Martin Fischer   
+"Persons & Causes: The Metaphysics of Free Will" von Timothy O'Connor   
 "Freedom, Responsibility, and Value" von Cyr, Law und Tognazzini  
 "Free Will Skepticism in Law and Society" von Shaw, Pereboom and Caruso  
 "How Free are We?" von Cyr und Flummer  
