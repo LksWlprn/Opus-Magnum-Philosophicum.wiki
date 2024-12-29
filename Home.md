@@ -2989,6 +2989,7 @@ https://en.wikipedia.org/wiki/Self-sovereign_identity
 "Nanomedicine" von Robert Freitas   
 "Nanomedicine and the Nervous System" von Martin, Freedy und Hunter   
 "Nanorobotics" von Mavroidis und Ferreira  
+"Handbook of Nanophysics - Nanomedicine and Nanorobotics" von  Klaus Sattler   
 "Exploration of post-scarcity economies in science fiction and their implications on contemporary speculative economic theory" von Kristina Konjic   
 "Die Null-Grenzkosten-Gesellschaft" von Jeremy Rifkin  
 "The Prosperous Society" von Yoram Kirsh  
