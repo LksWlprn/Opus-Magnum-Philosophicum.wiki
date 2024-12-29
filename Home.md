@@ -2756,6 +2756,7 @@ https://www.youtube.com/watch?v=fM6Yte8-75s
 
 "The Moral Purpose of the State: Culture, Social Identity, and Institutional Rationality in International Relations" von Christian Reus-Smit  
 "Social Theory of International Politics" von Alexander Wendt   
+"Race and Culture" von Thomas Sowell   
 "Die Schatten der Globalisierung" von Joseph Stiglitz  
 "Failed Globalisation" von Flassbeck und Steinhardt   
 "Die Macht der Geografie" von Tim Marshall   
@@ -2796,12 +2797,16 @@ https://plato.stanford.edu/entries/progress/
 "The Race between Education and Technology" von Goldin und Katz   
 "Men without Work" von Nicholas Eberstadt  
 "The Ethics and Economics of the Basic Income Guarantee" von Karl Widerquist  
+"Migration in Political Theory" von Fine und Ypi
+"Post-Keynesian Essays from Down Under Volume II: Essays on Policy and Applied Economics" von Halevi et al.
+
 
 https://plato.stanford.edu/entries/economic-justice/   
 https://plato.stanford.edu/entries/social-choice/   
 https://plato.stanford.edu/entries/arrows-theorem/   
 https://plato.stanford.edu/entries/social-institutions/  
 https://plato.stanford.edu/entries/social-minimum/   
+https://plato.stanford.edu/entries/immigration/    
 https://philpapers.org/rec/SACCAI   
 https://www.nber.org/papers/w32255  
 https://www.youtube.com/watch?v=KFPgqKiErps   
