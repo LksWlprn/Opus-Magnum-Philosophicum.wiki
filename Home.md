@@ -2806,7 +2806,13 @@ https://plato.stanford.edu/entries/social-choice/
 https://plato.stanford.edu/entries/arrows-theorem/   
 https://plato.stanford.edu/entries/social-institutions/  
 https://plato.stanford.edu/entries/social-minimum/   
+https://sanktionsfrei.de/   
 https://plato.stanford.edu/entries/immigration/    
+https://mediendienst-integration.de/integration/arbeitsmarkt.html  
+https://mediendienst-integration.de/migration/arbeitskraefte.html   
+https://mediendienst-integration.de/migration/klimawandel-migration.html  
+https://mediendienst-integration.de/migration/flucht-asyl/asylrecht.html   
+https://mediendienst-integration.de/migration/flucht-asyl/abschiebungen.html   
 https://philpapers.org/rec/SACCAI   
 https://www.nber.org/papers/w32255  
 https://www.youtube.com/watch?v=KFPgqKiErps   
@@ -2851,6 +2857,8 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 
 
 https://www.rethinkx.com/  
+https://examine.com/   
+https://www.cochranelibrary.com/   
 https://slatestarcodex.com/2014/07/30/meditations-on-moloch/  
 https://www.youtube.com/watch?v=vLUpmvjNmcM   
 https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2019.00112/full   
@@ -2900,13 +2908,15 @@ https://doi.org/10.1016/j.pbiomolbio.2022.12.002
 "Trade, Development and Foreign Debt" von Michael Hudson  
 
 https://www.geldfuerdiewelt.de/  
-
+https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2015/banks-are-not-intermediaries-of-loanable-funds-and-why-this-matters.pdf   
+https://www.bundesbank.de/resource/blob/614448/c0acb63e33120467bbb3615c63dc7e1a/mL/2017-04-geldschoepfungsprozess-data.pdf   
 
 ### Postkeynesianismus
 "The Value of Everything" von Mariana Mazzucato   
 "Mission Economy" von Mariana Mazzucato  
 "Mismeasuring our Lives" von Stiglitz, Sen und Fitoussi  
 "Theory of Monetary Production" von Augusto Graziani  
+"Post Keynesian Econometrics, Microeconomics and the Theory of the Firm" von Dow und Hillard   
 "Grundlagen einer relevanten Ökonomik" von Heiner Flassbeck  
 "Nur Deutschland kann den Euro retten" von Heiner Flassbeck  
 "Teuer" von Maurice Höfgen  
@@ -2931,6 +2941,7 @@ https://www.geldfuerdiewelt.de/
 "Shutdown: How Covid Shook the World's Economy" von Adam Tooze  
 "Narrative Economics" von Robert Shiller   
 
+https://www.uvm.edu/~jfarley/61/TellingOtherStories.pdf    
 https://www.levyinstitute.org/pubs/wp_837.pdf   
 https://www.cigionline.org/sites/default/files/inet2012lavoie_post-keynesianeconomics.pdf  
 https://doi.org/10.1080/01603477.1997.11490146  
@@ -2941,6 +2952,9 @@ https://profstevekeen.substack.com/
 https://www.debtdeflation.com/blogs/   
 https://www.youtube.com/@ProfSteveKeen    
 https://doi.org/10.1080/14747731.2020.1807856    
+https://fred.stlouisfed.org/   
+https://fredblog.stlouisfed.org/   
+https://adpemploymentreport.com/   
 
 
 ### Dezentraler Kollektivismus
