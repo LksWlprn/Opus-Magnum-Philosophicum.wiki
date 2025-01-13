@@ -2062,6 +2062,7 @@ https://grabbyaliens.com/
 "Information-Consciousness-Reality" von James Glattfelder  
 
 https://www.physicalism.com/   
+https://arxiv.org/pdf/0909.1469v3   
 https://plato.stanford.edu/entries/physicalism/   
 https://plato.stanford.edu/entries/physics-interrelate/    
 https://plato.stanford.edu/entries/time-thermo/   
@@ -2071,6 +2072,7 @@ https://www.youtube.com/watch?v=QhTRbXpfKw8
 https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decision-theory/   
 https://www.jstor.org/stable/2678473   
 https://arxiv.org/pdf/1712.01826   
+https://www.utsc.utoronto.ca/~seager/whyphys.pdf   
 https://arxiv.org/ftp/quant-ph/papers/0104/0104033.pdf   
   
  #### Born's Regel   
@@ -2092,6 +2094,9 @@ https://plato.stanford.edu/entries/qm-decoherence/
 
 #### Deutschs Viele-Welten Interpretation
 "The Fabric of Reality" von David Deutsch  
+"Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime" von Sean Carroll   
+"The Quantum Mechanics of Minds and Worlds" von Jeffrey Barrett   
+"The Emergent Multiverse - Quantum Theory according to the Everett Interpretation" von David Wallace   
 
 https://boulderschool.yale.edu/sites/default/files/files/Deutsch.pdf   
 https://arxiv.org/pdf/quant-ph/0104033   
@@ -2277,6 +2282,7 @@ https://arxiv.org/pdf/2410.05508
 ( https://philarchive.org/archive/MACIC-2 )   
 
 https://waitbutwhy.com/2014/12/what-makes-you-you.html   
+https://plato.stanford.edu/entries/mind-identity/    
 https://plato.stanford.edu/entries/universals-medieval/   
 https://plato.stanford.edu/entries/object/     
 https://plato.stanford.edu/entries/properties/   
@@ -2325,6 +2331,7 @@ https://doi.org/10.1515/mp-2019-2006
 https://plato.stanford.edu/entries/time-machine   
 https://plato.stanford.edu/entries/time-travel/    
 https://plato.stanford.edu/entries/time-travel-phys/   
+https://web-archive.southampton.ac.uk/cogprints.org/2923/1/entangl.pdf   
 
 
 
@@ -2402,6 +2409,7 @@ https://www.lesswrong.com/posts/mRAziLCioJgMDXqhK/two-flavors-of-computational-f
 https://www.lesswrong.com/s/gBSsjYmdB2E4B2ymj/p/4ciBDSsS9HaGyqDvD   
 https://www.lesswrong.com/s/gBSsjYmdB2E4B2ymj/p/dkCdMWLZb5GhkR7MG   
 https://arxiv.org/pdf/1712.01093   
+https://doi.org/10.1016/j.jtbi.2005.06.018   
 
 https://www.numenta.com/wp-content/uploads/2024/06/Short_TBP_Overview.pdf   
 https://thousandbrainsproject.readme.io/docs/welcome-to-the-thousand-brains-project-documentation   
