@@ -2798,7 +2798,7 @@ https://plato.stanford.edu/entries/progress/
 "The Race between Education and Technology" von Goldin und Katz   
 "Men without Work" von Nicholas Eberstadt  
 "The Ethics and Economics of the Basic Income Guarantee" von Karl Widerquist  
-"Migration in Political Theory" von Fine und Ypi
+"Migration in Political Theory" von Fine und Ypi   
 "Post-Keynesian Essays from Down Under Volume II: Essays on Policy and Applied Economics" von Halevi et al.
 
 
