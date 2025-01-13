@@ -2628,6 +2628,7 @@ https://hrcak.srce.hr/file/156393
 
 "Famine, affluence, and morality" von Peter Singer   
 "Practical Ethics" von Peter Singer  
+"Ethics for the real world : creating a personal code to guide decisions in work and life" von Ronald A. Howard   
 "Animal Liberation" von Peter Singer   
 "This is Vegan Propaganda" von Ed Winters   
 "Why we should go Vegan" von Magnus Vinding   
