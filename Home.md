@@ -2350,6 +2350,10 @@ https://web-archive.southampton.ac.uk/cogprints.org/2923/1/entangl.pdf
 https://iep.utm.edu/emergence/   
 https://plato.stanford.edu/entries/properties-emergent/    
 https://www.wolframphysics.org/technical-introduction/limiting-behavior-and-emergent-geometry/   
+https://www.youtube.com/watch?v=pKrKEkvS-M0   
+https://www.youtube.com/watch?v=UbnhguTb4YM   
+https://www.youtube.com/watch?v=P1GbYVHpvQY   
+https://www.youtube.com/watch?v=H3MAMn6DyZI   
 
 ### Funktionalismus
 
@@ -2871,6 +2875,9 @@ https://www.youtube.com/watch?v=7BCKXX3ZSXg
 "We are Electric" von Sally Adee   
 "Life Force" von Robbins, Diamandis und Hariri   
 
+https://www.youtube.com/watch?v=eeHDfW_VuuE   
+https://www.youtube.com/watch?v=KpWlHgRJBUg   
+https://www.youtube.com/watch?v=SHoqcGqnAUY   
 
 https://www.rethinkx.com/  
 https://examine.com/   
@@ -2982,12 +2989,15 @@ https://github.com/daveshap/PostLaborEconomics/blob/main/PostLaborEconomics.md
 https://husqy.medium.com/the-trust-machine-part1-sybil-protection-1799861fa56  
 https://iod4.medium.com/a-co-operative-trust-model-part-1-3-f54791d418df   
 https://www.youtube.com/watch?v=c9wTNu5ToQU  
+https://www.youtube.com/watch?v=gJqN07wp4nU   
+https://www.youtube.com/watch?v=j0-sRbl7s1Y    
 
 ### Zivilisatorischer Multiversalismus
 "The New Digital Age" von Schmidt und Cohen   
 "Virtual Society" von Herman Narula  
 "The Network State" von Balaji Srinivasan  
 
+https://www.youtube.com/watch?v=du0w3HAJgmo   
 https://steemit.com/basicincome/@dantheman/decentralized-proof-of-unique-individual   
 https://medium.com/@Consensys/tell-me-who-you-are-258268bf3180  
 https://medium.com/humanizing-the-singularity/a-blockchain-solution-for-identity-51fbcae94caa   
