@@ -2770,6 +2770,7 @@ https://plato.stanford.edu/entries/integrity/
 https://plato.stanford.edu/entries/meritocracy/  
 https://www.youtube.com/watch?v=FssU4lxmJgA   
 https://www.youtube.com/watch?v=fM6Yte8-75s  
+https://www.youtube.com/watch?v=LKc_8fT6pGc   
 
 
 ### Politischer Konstruktivismus
