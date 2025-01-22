@@ -2837,6 +2837,8 @@ https://philpapers.org/rec/SACCAI
 https://www.nber.org/papers/w32255  
 https://www.youtube.com/watch?v=KFPgqKiErps   
 https://www.youtube.com/watch?v=7BCKXX3ZSXg   
+https://www.youtube.com/watch?v=vZjSXS2NdS0   
+https://www.youtube.com/watch?v=_yC0dsTtRVo   
 
 
 ### Futurismus
@@ -2978,6 +2980,7 @@ https://doi.org/10.1080/14747731.2020.1807856
 https://fred.stlouisfed.org/   
 https://fredblog.stlouisfed.org/   
 https://adpemploymentreport.com/   
+https://www.youtube.com/watch?v=8Z2LCNAVfMw   
 
 
 ### Dezentraler Kollektivismus
