@@ -357,6 +357,8 @@ Für die Stoiker stand die sogenannte Eudaimonie als Ziel des Lebens im Vordergr
 3.	Mut
 4.	Moderation/Mäßigung
 
+Tugenden können in diesem Sinne als solche Werte bezeichnet werden, die uns vor irrationalen emotionalen Fehlentscheidungen bewahren sollen. Wie Ellis sagte, beruhen Fehlentscheidungen fast immer auf Unwissen, Dummheit oder emotionalen Störungen. Der Wert der Weisheit soll uns vor Unwissen und Dummheit bewahren, Gerechtigkeit soll uns vor dem selektiven Denken bewahren, das unserem intrinsischen Egoismus geschuldet ist und das Schicksal anderer ausblendet (hier ist womöglich auch Empathie ein passender Schutzmechanismus, der durchaus zu den Tugenden zählen kann). Mut schützt uns vor Fehlentscheidungen aus Angst. Und Mäßigung schützt uns vor Fehlentscheidungen aus Leidenschaft. Tugenden sind auf diese Weise die Wächter der Vernunft und Integrität. 
+
 Zum Mut sagte Bertrand Russell:
 > Mut im Kampf ist keineswegs die einzige Form, und vielleicht auch nicht einmal die wichtigste. Es gibt den Mut, Armut zu ertragen, den Mut, Spott zu ertragen, den Mut, der Feindseligkeit der eigenen Gemeinschaft zu begegnen. In diesen Bereichen mangelt es den mutigsten Soldaten oft kläglich. Und vor allem gibt es den Mut, in Gefahr ruhig und rational zu denken und den Impuls von panischer Angst oder panischem Zorn zu kontrollieren.
 
