@@ -898,7 +898,7 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 ### Das egoistische Gen
 
 
-### Adaptationismus und Evo Devo 
+### Adaptationismus und Evo Devo (Hox-Gene)   
 
 ### Multilevel-Selektionstheorie
 
@@ -962,7 +962,15 @@ Bereits durch den im Absurdismus behandelten Nihilismus sollte jedem Philosophen
 
 ### Fermi-Paradoxon, Drake-Gleichung und große Filter
 
-### Hypothesen zur Entstehung des Lebens
+### Hypothesen zur Entstehung des Lebens (Abiogenese)
+
+#### RNA-Welt-Hypothese (Miller-Urey-Experiment)
+
+#### Eisen-Schwefel-Welt
+
+#### Autokatalytische Sets (Stuart Kauffman)   
+
+#### Duale Ursprungshypothese (Freeman Dyson)   
 
 ### Rarität habitabler Planeten
 
@@ -970,7 +978,7 @@ Bereits durch den im Absurdismus behandelten Nihilismus sollte jedem Philosophen
 
 ### Panspermia
 
-### Rarität der Mehrzeller
+### Rarität der Mehrzeller (Endosymbiontentheorie)
 
 ### Rarität der Intelligenz und Sprache
 
@@ -980,7 +988,7 @@ Bereits durch den im Absurdismus behandelten Nihilismus sollte jedem Philosophen
 
 ### Asteroiden (wie Jupiter die Erde beschützt)
 
-### Plattentektonik Probleme
+### Plattentektonische Probleme
 
 ### Nicht-kooperative Zivilisationen
 
@@ -994,7 +1002,7 @@ Bereits durch den im Absurdismus behandelten Nihilismus sollte jedem Philosophen
 
 ### Wealtall-Zoo Hypothese und versteckte Zivilisationen
 
-### Schlafende Zivilisationen
+### Schlafende und (an Schwarzen Löchern) wartende Zivilisationen
 
 ### Die Nicht-Einmischungs-Hypothese
 
@@ -1646,15 +1654,15 @@ Ich glaube, dass auf der tiefsten Ebene des Verständnisses meine These über di
 ## 36.3.	Sozialwahltheorie
 ## 36.4.	Auswahlparadoxon
 ## 36.5.	Paradoxon des Liberalismus
-## 36.6.	Befähigungsansatz
+## 36.6.	Befähigungsansatz (aktive Freiheit)
 ## 36.7.	Wettbewerb und Konsumismus
 ## 36.8.	Marktversagen (Theorie des Zweitbesten)
 ## 36.9.	Steuern und soziale Ungleichheit
 ## 36.10.	Soziale Sicherung (Bürgergeld) und Sozialversicherungen
-## 36.11.	Bildungssystem (2-Sigma-Problem, Feynman-Technik)
+## 36.11.	Bildungssystem (2-Sigma-Problem, Mastery Learning und Leveln statt Klausurenschreiben, Feynman-Technik, Kreativität und Problemlösung statt dogmatische Bildungspläne)
 ## 36.12.	Rente und Produktivität (Produktionsfunktion und Energieeffizienz)
 ## 36.13.	Subventionen und Preiskontrollen
-## 36.14.	Arbeitslosigkeit
+## 36.14.	Arbeitslosigkeit (Phillips-Kurve, NAIRU, Privatverschuldung)
 ## 36.15.	4-Tage Woche und Lohnstückkosten
 ## 36.16.	Bedingungsloses Grundeinkommen
 
@@ -1710,7 +1718,6 @@ Man stelle sich in Analogie dazu vor, dass ein Gutsherr anstelle des Bodens, die
 
 **Marquis Nicolas de Condorcet:**
 
-
 **Charles Fourier:**
 
 Fouriers Argumente orientierten sich sehr nahe an Spence. 
@@ -1718,23 +1725,13 @@ Fouriers Argumente orientierten sich sehr nahe an Spence.
 
 Ich stimme mit Fourier hier überein, möchte allerdings davor warnen, diese Argumentation auf das Geld zu übertragen. Geld ist nicht wie Land, da es im Kern unbegrenzt ist. Wenn jemand Land beansprucht, haben alle anderen weniger Land zur Verfügung. Wenn jemand Geld beansprucht, sorgt das aber nicht für einen direkten Wertverlust bei allen anderen. Trotzdem ist es ethisch gerechtfertigt, dass Eigentumsbesitzer für ihr Privileg zahlen sollten, weil sie dieses Eigentum automatisch anderen Spielern vorenthalten, die dadurch benachteiligt sind, sofern es sich um knappe Waren handelt. Das einfache ethische Gedankenexperiment, das man hier durchspielen sollte, ist das Spiel des Zeitreisenden Hausbesitzers. Ein Hausbesitzer besitzt sein Haus und hat damit ein gewisses Privileg. Er trifft vor seinem Haus auf sein älteres Ich, das aus der Zukunft hergereist ist. Dieses ältere Ich besitzt das Haus nicht, aber hat einen ebenso guten Anspruch auf das Haus, weil es dieselbe Person ist, wie der jetzige Hausbesitzer, lediglich ein paar Jahre älter. Der jetzige Hausbesitzer denkt kurz darüber nach, was er nun mit seinem älteren Ich anstellt. Er erkennt, dass er in Zukunft dieses Ich sein wird und wahrscheinlich gerne in seinem Haus leben würde. Allerdings hat das Haus keinen Platz für zwei Personen. Der jetzige Hausbesitzer wird sein zukünftiges Ich nicht einfach auf die Straße setzen, denn es ist ja in seinem eigenen Interesse, dass es seinem zukünftigen Ich gut gehen wird, denn er selbst wird dieses Leben ja bald erleben. Daher wird er sich entscheiden, sein zukünftiges Ich finanziell zu unterstützen oder es sogar in seinem Haus leben lassen, wenn es sich bereit erklärt, das jüngere Ich finanziell zu unterstützen, um ein anderes Haus finden zu können. Wie wir wissen, ist die Zeitreisenden-Analogie die beste Analogie, um Situationen ethisch zu beurteilen und wir sehen, dass wir uns ethisch tatsächlich dafür entscheiden sollten, diejenigen, die wir durch unser Privileg benachteiligen, finanziell zu unterstützen.
 
-
-
-
-
 **Joseph Charlier:**
 
 “Joseph Charlier erkannte im ersten Drittel des 19. Jahrhunderts: Ob Menschen faul oder fleißig sind, hängt nicht von der Menschennatur ab, sondern von der Frage, was und warum sie arbeiten. Wer eine Tätigkeit findet, die ihn erfüllt, wird gerne arbeite. Wer nu um des Überlebens willen arbeitet, plagt sich. Ist das materielle Bedürfnis durch ein Grundeinkommen gesichert, so bleibt vor allem Ersteres über. Ein »Mensch, dessen Grundbedürfnisse zunächst gesichert sind, dessen materielles Dasein unterstützt wird«, ist »grundsätzlich beständiger, lebendiger und fleißiger«.“
 
-
-
-
 **Juliet-Rhys Williams:**
 
 Williams Idee war das Konzept der Sozialdividende. 
-
-
-
 
 **Milton Friedman, Robert Theobald und Richard Nixon:**
 
@@ -1747,11 +1744,7 @@ In diesem Modell sind die Armen Empfänger des Grundeinkommens, während die Rei
 
 In der Tat wäre es eine schlechte Idee, alle Steuern abzuschaffen. Steuern besprechen wir weiter unten, aber es kann hier bereits gesagt werden, dass sie nicht nur eine Umverteilungsaufgabe erfüllen. Sie sind auch lenkend für die Nachfrage und das Verhalten der Marktakteure. Dies würde durch einen so einfachen Mechanismus verloren gehen und wäre unzumutbar. Hier muss man eindeutig Keynes zustimmen. Aber die Frage ist, ob man nicht eine negative Einkommenssteuer einführen kann, ohne gleichzeitig alle anderen Steuern abzuschaffen. Das ist allerdings eine modernere Debatte, auf die Precht auch später eingeht.
 
-
 **Ralf Dahrendorf:**
-
-
-
 
 **BGE heute:**
 
@@ -1961,9 +1954,17 @@ Aber ähnliche Vorgehensweisen ereigneten sich überall in der Kolonialisierungs
 ## 38.2.	Kredit und Schulden
 ## 38.3.	Monetärer Zirkulationismus und das Bankensystem
 ## 38.4.	Modern Monetary Theory und Geld- und Finanzpolitik
+### Staatsausgaben und -haushalt (Staatsanleihen)
+### Staatsdefizit (Mythos der Verschuldung künftiger Generationen, Inflationsmythos, Konjunkturkomponente, Produktionslücke, Schuldenbremse etc.)
+### Eigen- und Fremdwährung (Verschuldung im Ausland, Holländische Krankheit)
+### Inflationsmessung (Warenkorb, Konjunktur, Steueränderungen, Preissprünge)
+### Inflationsursachen (Lohn-Preis-Spirale, Kostengetriebene Inflation, nachfragegetriebene Inflation, Kaleckis Modell)
+### Inflationsfolgen (Verteilungskonflikte, kalte Progression)
+### Inflationsbekämpfung (Staatausgaben, Investitionen, Steueranpassung, Zinsanpassung, Quantitative Easing, Wechselkurs, Lohn- und Preiskontrollen, Subventionen, Gesetze, Regulierung der Arbeitslosigkeit)
+### Historische Beispiele (Hyperinflation in Weimarer Republik und Zimbabwe, Japans Bilanzrezession, Argentinien, etc.)
 ## 38.5.	Jobgarantie
 # Postkeynesianismus
-## 39.1.	Sektorale Finanzierungssalden
+## 39.1.	Sektorale Finanzierungssalden (Zahlungsbilanz und internationale Buchhaltung)
 ## 39.2.	Stock-Flow konsistente Modellierung
 ## 39.3.	Schumpeters Theorie wirtschaftlicher Entwicklung
 ## 39.4.	Instabilität nach Minsky (Öffentliche vs. Private Verschuldung)
