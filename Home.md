@@ -1662,7 +1662,7 @@ Ich glaube, dass auf der tiefsten Ebene des Verständnisses meine These über di
 ## 36.11.	Bildungssystem (2-Sigma-Problem, Mastery Learning und Leveln statt Klausurenschreiben, Feynman-Technik, Kreativität und Problemlösung statt dogmatische Bildungspläne)
 ## 36.12.	Rente und Produktivität (Produktionsfunktion und Energieeffizienz)
 ## 36.13.	Subventionen und Preiskontrollen
-## 36.14.	Arbeitslosigkeit (Phillips-Kurve, NAIRU, Privatverschuldung)
+## 36.14.	Arbeitslosigkeit (Phillips-Kurve, NAIRU, Privatverschuldung, Arbeitsnachfrage)
 ## 36.15.	4-Tage Woche und Lohnstückkosten
 ## 36.16.	Bedingungsloses Grundeinkommen
 
@@ -1952,6 +1952,10 @@ Aber ähnliche Vorgehensweisen ereigneten sich überall in der Kolonialisierungs
 
 
 ## 38.2.	Kredit und Schulden
+### Geschichte der Schulden und Kredite
+### Doppelte Buchhaltung
+### Mythos der selbststabilisierenden Wirtschaft (durch die unsichtbare Hand)
+### Die Nicht-Neutralität des Geldes
 ## 38.3.	Monetärer Zirkulationismus und das Bankensystem
 ### Zweistufiges Geldsystem
 ### Kredit, Einlagen, Reserven und Bargeld
@@ -1975,7 +1979,7 @@ Aber ähnliche Vorgehensweisen ereigneten sich überall in der Kolonialisierungs
 ## 38.5.	Jobgarantie
 # Postkeynesianismus
 ## 39.1.	Sektorale Finanzierungssalden (Zahlungsbilanz und internationale Buchhaltung)
-## 39.2.	Stock-Flow konsistente Modellierung
+## 39.2.	Stock-Flow konsistente Modellierung (Bestands- und Stromgrößen)
 ## 39.3.	Schumpeters Theorie wirtschaftlicher Entwicklung
 ## 39.4.	Instabilität nach Minsky (Öffentliche vs. Private Verschuldung)
 ## 39.5.	Chaotische Makrodynamik nach Keen und Goodwin
