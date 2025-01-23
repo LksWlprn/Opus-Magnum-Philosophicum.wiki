@@ -873,7 +873,7 @@ Auf diese Weise sind uns zur Betrachtung der Entwicklung von Moral bereits einig
 
 
 
-## 3.8.	Kommunikation
+## 3.8.	Kommunikation (Missverständnisse, Fehlinformation, Desinformation, Manipulation, Social Engineering etc.)
 ## 3.9.	Spielziele und Metaspielziele
 
 
@@ -1285,7 +1285,8 @@ Wenn das Gerät, das den visuellen Kortex ersetzt hat, die gleichen kausalen Bez
 
 ## 13.6.	Funktionelle Qualia
 ## 13.7.	P-Zombie Unmöglichkeit
-## 13.8.	Bewusstsein, Sprache und bikamerale Psyche
+## 13.8.	Sapir-Whorf Hypothese
+## 13.9.	Bewusstsein, Sprache und bikamerale Psyche
 # Funktioneller-Realismus
 ## 14.1.	Direkter Realismus
 ## 14.2.	Kritischer Realismus
