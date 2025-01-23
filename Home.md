@@ -1839,7 +1839,7 @@ Um diese Entwicklung zu verhindern, muss die Sinngesellschaft verwirklicht und d
 ### Gesunder Schlaf (Glymphatisches System, Adenosin, Melatonin, Noradrenalin, polyphasischer Schlaf, luzides Träumen, Auswirkungen von Schlafentzug)
 ### RNA Medizin (Immunsystem, mRNA und Ribosomen, Lipid-Nanopartikel, Mikrofluidik)
 ### Mitochondriale Dysfunktion und allotopische Expression
-### Interzellulärer Müll, Verlst der Proteostase, Lipofuszin und Enzymatische Therapien
+### Interzellulärer Müll, Verlust der Proteostase, Lipofuszin und Enzymatische Therapien
 ### Telomere, Telomerase und Stammzelltherapie
 ### Extrazellulärer Müll, Amyloide, künstliche Organe und Modifizierungen des Immunsystems
 ### Extrazelluläre Versteifung und Quervernetzungsbrecher
