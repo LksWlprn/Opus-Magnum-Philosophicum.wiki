@@ -1836,8 +1836,8 @@ Um diese Entwicklung zu verhindern, muss die Sinngesellschaft verwirklicht und d
 ### Kalorienrestriktion
 ### Gesundheitsfördernde Umgebung (Sonnencreme, Vitamin D, Wärme, Rauchen, Nanopartikel, Luft- und Wasserqualität, Meditation, Zufriedenheit etc.)
 ### Gesunde Ernährung (Optimale Diät, Appetitkontrolle, Zucker, Fett, Cholesterin, Stoffwechsel, Hormonhaushalt, Koffein, Alkohol, Vitamine)
-### Gesunder Schlaf (Melatonin)
-### RNA Medizin
+### Gesunder Schlaf (Glymphatisches System, Adenosin, Melatonin, Noradrenalin, polyphasischer Schlaf, luzides Träumen, Auswirkungen von Schlafentzug)
+### RNA Medizin (Immunsystem, mRNA und Ribosomen, Lipid-Nanopartikel, Mikrofluidik)
 ### Mitochondriale Dysfunktion und allotopische Expression
 ### Interzellulärer Müll, Verlst der Proteostase, Lipofuszin und Enzymatische Therapien
 ### Telomere, Telomerase und Stammzelltherapie
