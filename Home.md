@@ -1953,6 +1953,16 @@ Aber ähnliche Vorgehensweisen ereigneten sich überall in der Kolonialisierungs
 
 ## 38.2.	Kredit und Schulden
 ## 38.3.	Monetärer Zirkulationismus und das Bankensystem
+### Zweistufiges Geldsystem
+### Kredit, Einlagen, Reserven und Bargeld
+### Mythos Geldschöpfungsmultiplikator
+### Mythos Loanable Funds Theorie 
+### Interbankenmarkt
+### Zentralbank und Leitzins (Kreditgeber letzter Instanz)
+### Geldpolitische Instrumente
+### TARGET2
+### Ein hypothetisches Internationales Wechselkurse-Regime
+
 ## 38.4.	Modern Monetary Theory und Geld- und Finanzpolitik
 ### Staatsausgaben und -haushalt (Staatsanleihen)
 ### Staatsdefizit (Mythos der Verschuldung künftiger Generationen, Inflationsmythos, Konjunkturkomponente, Produktionslücke, Schuldenbremse etc.)
