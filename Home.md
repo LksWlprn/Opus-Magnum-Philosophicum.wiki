@@ -1297,8 +1297,26 @@ Wenn das Gerät, das den visuellen Kortex ersetzt hat, die gleichen kausalen Bez
 ## 15.3.	Netzwerke
 ## 15.4.	Konsenssysteme
 ## 15.5.	Künstliche Intelligenz
+### Perceptron
+### Gradient Descent
+### Backpropagation
+### Klassifikation
+### Hyperparameter Tuning
+### Convolutional und Recurrent Neural Networks
+### Transformer
+### Attention
+### Gedächtnis
+### Reinforcement Learning 
+### Mechanistische Interpretierbarkeit
 ## 15.6.	Chinesisches Zimmer
 ## 15.7.	HTM Theorie
+### Signalprozessierung
+### Engramme
+### Aktive Dendriten
+### Spatial Pooling (Hebbsches Lernen, Displacement Cells, Grid Cells)
+### Temporal Pooling (Sparse Distributed Representation, Hopfield Netzwerke, sequenzielles Gedächtnis)
+### Inferenz durch Freie Energie
+### 1000 Brains Theorie (Voting, Objektverhalten, Raumkartierung, Plastizität)
 # Empirismus
 ## 16.1.	Probabilistische Rechtfertigung empirischer Urteile
 ## 16.2.	Induktionsproblem
