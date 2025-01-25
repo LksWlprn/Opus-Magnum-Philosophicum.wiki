@@ -1189,7 +1189,6 @@ Es sollte ein langfristiges Ziel unserer Spezies werden, den Dunklen Wald zu ver
 
 ## 4.19.	Nanophysik/-technologie
 
-
 ## 4.20.	Quanten Computing
 # Superdeterminismus
 ## 5.1.	Quantenradierer und Bombenexperiment
@@ -1307,7 +1306,12 @@ Wenn das Gerät, das den visuellen Kortex ersetzt hat, die gleichen kausalen Bez
 ### Attention
 ### Gedächtnis
 ### Reinforcement Learning 
-### Mechanistische Interpretierbarkeit
+### Grokking und Mechanistische Interpretierbarkeit
+### Prompt Engineering
+### Maximizer, Satisficer, Quantilizer etc.
+### AI Alignment (Reward Hacking, AI Decoupling, Orthogonalitätshypothese)
+### Verständnismaximierende KI
+### Scaling Laws
 ## 15.6.	Chinesisches Zimmer
 ## 15.7.	HTM Theorie
 ### Signalprozessierung
