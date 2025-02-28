@@ -1157,7 +1157,7 @@ Es sollte ein langfristiges Ziel unserer Spezies werden, den Dunklen Wald zu ver
 ### Elektrische Leitfähigkeit
 ### Thermische Leitfähigkeit
 ### Bändermodell
-### Bloch-Wellen, Bloch Theorem und Kristallimpuls+
+### Bloch-Wellen, Bloch Theorem und Kristallimpuls
 ### Fast freies Elektronengas
 ### Näherung stark gebundener Elektronen
 ### Kronig-Penney Modell
@@ -1839,6 +1839,16 @@ Um diese Entwicklung zu verhindern, muss die Sinngesellschaft verwirklicht und d
 ## 36.17.	Georgismus
 # Futurismus
 ## 37.1.	Innovationstheorie (Disruptionen) und Innovationsdiffusion
+
+### Energie (Wind, Solar, Batterien, Casimir Engines)
+### Landwirtschaft (Zelluläre Landwirtschaft, Vertikale Landwirtschaft, Precision Farming)
+### Medizin
+### Transport (Elektroautos, Autonomie)
+### Raumfahrt
+### Künstliche Intelligenz (Virtual Assistance, Robotik)
+### Internet (Blockchain, Virtual Reality, Internet of Things)
+### Nanotechnologie
+
 ## 37.2.	Megatrends
 ## 37.3.	Weltordnungszyklen nach Dalio
 ## 37.4.	Automatisierung und Baumol-Effekt
@@ -1866,7 +1876,8 @@ Um diese Entwicklung zu verhindern, muss die Sinngesellschaft verwirklicht und d
 ### Epigenetische Alterung, epigenetische Uhr und Yamanaka Faktoren 
 ### Epigenetische Programmierung
 ### Bioelektrizität und Alterung durch morphostatischen Informationsverlust
-### Deep Medicine 
+### Deep Medicine, Multiomics und Präzisionsmedizin
+### Synthetische Biologie 
 ### Nanomedizin
 
 
