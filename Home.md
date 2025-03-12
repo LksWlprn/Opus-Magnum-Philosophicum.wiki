@@ -113,12 +113,7 @@ Inhaltsübersicht:
 # Effektiver-Altruismus
 
 # Longtermismus
-## 27.1.	Nachhaltigkeit und Klimawandel
-## 27.2.	Existenzielle Risiken
-## 27.3.	Durchschnittsutilitarismus (Absurd Conclusion)
-## 27.4.	Totaler Utilitarismus (Repugnant Conclusion)
-## 27.5.	Innovation und Systemdiversifikation
-## 27.6.	AI Alignment und ethischer Fortschritt
+
 # Konditionaler-Pronatalismus
 ## 28.1.	Demografischer Wandel und Bevölkerungspolitik
 ## 28.2.	Anti-Natalismus
