@@ -111,14 +111,7 @@ Inhaltsübersicht:
 # Pragmatischer-Kontraktarianismus
 
 # Rechtspositivismus
-## 30.1.	Steuer- und Regelsysteme
-## 30.2.	Primäre und sekundäre Regeln
-## 30.3.	Machtsysteme und Überwachung
-## 30.4.	Kriminalität
-## 30.5.	Menschenrechte
-## 30.6.	Strafrecht
-## 30.7.	Patentrecht
-## 30.8.	Arbeitsrecht, Wettbewerbsverbot und Gewerkschaften
+
 # Anti-Autoritarismus
 ## 31.1.	Gehorsam und Loyalität
 ## 31.2.	Integrität
