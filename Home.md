@@ -49,16 +49,7 @@ Inhaltsübersicht:
 # Meritokratischer-Pragmatismus
 
 # Politischer-Konstruktivismus
-## 33.1.	Geopolitik
-## 33.2.	Soziale Strukturen definieren internationale Beziehungen
-## 33.3.	Bancor-System und Bretton-Woods-System
-## 33.4.	Freihandel (TTIP)
-## 33.5.	Protektionismus (absolute Vor- und Nachteile im internationalen Handel)
-## 33.6.	WTO und IWF
-## 33.7.	Wechselkurse
-## 33.8.	Währungsunionen und die goldene Regel
-## 33.9.	Migration
-## 33.10.	Kapitalmärkte und Trading
+
 # Kontingenter-Pazifismus
 ## 34.1.	Kosmopolitismus
 ## 34.2.	Gerechte Kriege
