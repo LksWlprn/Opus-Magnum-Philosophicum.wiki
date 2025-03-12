@@ -111,7 +111,7 @@ Und er rät uns, stets das Positive in den Dingen zu sehen:
 
 # 1.4.	Mentale Probe, Elenchus, Phantasia Kataleptike und Doppelstandard-Methodik
 
-### Elenchus 
+## Elenchus 
 Das sokratische Gespräch ist Teil vieler psychotherapeutischen Richtungen. In der Philosophie bezeichnet man das sokratische Gespräch als Elenchus, was so viel wie „Testen“ oder „Entkräften“ bedeutet. In Platons Laches wird beispielsweise ein Elenchus zwischen Sokrates und Laches dargelegt, in welchem Sokrates Unwissen in sokratischer Ironie vorgibt, um Laches zu testen, wie dieser Tapferkeit definieren würde. Laches beginnt dabei mit einer sehr engen auf das Schlachtfeld bezogenen Definition der Tapferkeit:
 > „Wenn jemand pflegt in Reihe und Glied Stand haltend die Feinde abzuwehren und nicht zu fliehen, so wisse, dass ein solcher tapfer ist.“
 
