@@ -91,10 +91,7 @@ Inhaltsübersicht:
 ## 41.4.	Liquid Democracy
 ## 41.5.	Multiversalökonomie
 # Post-Scarcity-Anarchismus
-## 42.1.	Überflussgesellschaft
-## 42.2.	Autopoiesis
-## 42.3.	Anarchie und Föderalismus
-## 42.4.	Ökologie und Arkologien
+
 
 # Verweise
 Literatur/Videoverweise:
