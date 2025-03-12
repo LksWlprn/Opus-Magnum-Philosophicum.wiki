@@ -59,13 +59,7 @@ Inhaltsübersicht:
 # Superdeterminismus
 
 # Inkompatibilismus
-## 6.1.	Freier Wille und Rechnerische Irreduzierbarkeit
-## 6.2.	Kompatibilismus und Kontrolle
-## 6.3.	Neurobiologie des freien Willens
-## 6.4.	Schuld
-## 6.5.	Hass
-## 6.6.	Verantwortung und Frankfurt Gegenbeispiele zum Inkompatibilismus
-## 6.7.	Konditionierung statt Bestrafung
+
 # Mathematizismus
 ## 7.1.	Formale Logik und Metamathematik
 ## 7.2.	Quantorenlogiken
