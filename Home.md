@@ -171,11 +171,7 @@ Inhaltsübersicht:
 # Agnostizismus
 
 # Metaethischer-Kognitivismus
-## 22.1.	Humes Gesetz
-## 22.2.	Metatethischer Relativismus
-## 22.3.	Moralischer Realismus
-## 22.4.	Moralischer Anti-Realismus
-## 22.5.	Emotivismus
+
 
 
 
