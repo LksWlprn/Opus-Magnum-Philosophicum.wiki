@@ -86,13 +86,7 @@ Inhaltsübersicht:
 # Computationalismus
 
 # Empirismus
-## 16.1.	Probabilistische Rechtfertigung empirischer Urteile
-## 16.2.	Induktionsproblem
-## 16.3.	Nativismus
-## 16.4.	Logische Fehlschlüsse
-## 16.5.	Münchhausen-Trilemma
-## 16.6.	Grue
-## 16.7.	Pragmatismus (Nützlichkeit)
+
 # Kritischer-Rationalismus
 
 # Perspektivischer-Bayesianismus
