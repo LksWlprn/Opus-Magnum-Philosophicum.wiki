@@ -108,17 +108,7 @@ Inhaltsübersicht:
 # Welfarismus
 
 # Präferenzutilitarismus
-## 25.1.	Konsequentialismus vs. Deontologie
-## 25.2.	Argumente für und gegen den Utilitarismus
-## 25.3.	Unnötiges Leid (negativer Utilitarismus und Prioritarismus)
-## 25.4.	Abtreibung und Infantizid
-## 25.5.	Sterbehilfe
-## 25.6.	Armut und Hungersnöte  
-## 25.7.	Rassismus
-## 25.8.	Flüchtlingspolitik
-## 25.9.	Entwicklungspolitik
-## 25.10.	Transparente Tragödien
-## 25.11.	Veganismus
+
 
 # Effektiver-Altruismus
 ## 26.1.	Wohltätigkeitsorganisationen und Philanthropie
