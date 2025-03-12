@@ -41,53 +41,12 @@ Inhaltsübersicht:
 - [40. Dezentraler Kollektivismus](#Dezentraler-Kollektivismus)
 - [41. Zivilisatorischer Multiversalismus](#Zivilisatorischer-Multiversalismus)
 - [42. Post-Scarcity-Anarchismus](#Post-Scarcity-Anarchismus)
-- [Verweise](#Verweise)
-
-
-# Anti-Autoritarismus
-
-# Meritokratischer-Pragmatismus
-
-# Politischer-Konstruktivismus
-
-# Kontingenter-Pazifismus
-## 34.1.	Kosmopolitismus
-## 34.2.	Gerechte Kriege
-## 34.3.	Erbfeindschaften, Gruppenschulden und Schuldenjubeljahre
-## 34.4.	Globalisierung
-## 34.5.	Bündnisse und Blockbildung
-## 34.6.	Global Governance
-# Progressivismus
-## 35.1.	Aufklärung und Wohlstand
-## 35.2.	Wissenschaftliche Entwicklung
-## 35.3.	Technologische Entwicklung
-## 35.4.	Wirtschaftliche Entwicklung
-## 35.5.	Ethische Entwicklung
-# Wohlfahrtsliberalismus
-
-# Futurismus
-
-# Neo-Chartalismus
 
 
 
 
-
-
-
-
-# Postkeynesianismus
-
-# Dezentraler-Kollektivismus
-
-# Zivilisatorischer-Multiversalismus
-
-# Post-Scarcity-Anarchismus
-
-
-# Verweise
 Literatur/Videoverweise:
-### Stoizismus
+# Stoizismus
 "Meditationen" von Marcus Aurelius  
 "Encheiridion" von Epiktet  
 "Lehrgespräche" von Epiktet  
@@ -110,7 +69,7 @@ https://plato.stanford.edu/entries/marcus-aurelius/
 https://plato.stanford.edu/entries/seneca/   
 https://philpapers.org/archive/TIMTLO-5.pdf ("The Limits of Virtue Ethics")   
 
-### Absurdismus
+# Absurdismus
 "Der Mythos des Sisyphos" von Albert Camus  
 "Also sprach Zarathustra" von Friedrich Nietzsche  
 "Jenseits von Gut und Böse" von Friedrich Nietzsche    
@@ -121,7 +80,7 @@ https://philpapers.org/rec/ZUBNAE
 https://plato.stanford.edu/entries/camus/   
 
 
-### Ludoismus
+# Ludoismus
 
 "Learning the Human Game" von Alan Watts   
 "The Wisdom of Insecurity: A Message for an Age of Anxiety" von Alan Watts   
@@ -159,7 +118,7 @@ https://en.wikipedia.org/wiki/Social_engineering_(security)
 https://www.youtube.com/watch?v=ZlgyxQJHHcY&list=PLIIOUpOge0LuzO1f6z-sCZFawM_xiMHCD  
 https://grabbyaliens.com/  
 
-### Physikalismus
+# Physikalismus
 "Physicalism" von Thomas Nagel  
 "Consciousness and the Prospects of Physicalism" von Derk Pereboom  
 "Physicalism and the Mind" von Robert Francescotti  
@@ -181,7 +140,7 @@ https://arxiv.org/pdf/1712.01826
 https://www.utsc.utoronto.ca/~seager/whyphys.pdf   
 https://arxiv.org/ftp/quant-ph/papers/0104/0104033.pdf   
   
- #### Born's Regel   
+ ## Born's Regel   
 https://arxiv.org/pdf/2006.14175  
 https://arxiv.org/pdf/0906.2718   
 https://www.iffs.se/media/22458/understanding_hgreaves.pdf   
@@ -190,7 +149,7 @@ https://arxiv.org/pdf/quant-ph/9906015
 https://doi.org/10.1007/BF00763473   
 https://doi.org/10.1016/j.aop.2020.168394   
 
-#### Messungsproblem
+## Messungsproblem
 https://arxiv.org/pdf/2206.10445   
 https://arxiv.org/pdf/2110.07168   
 https://arxiv.org/pdf/2109.02676   
@@ -198,7 +157,7 @@ https://arxiv.org/pdf/2301.06192
 https://plato.stanford.edu/entries/measurement-science/   
 https://plato.stanford.edu/entries/qm-decoherence/   
 
-#### Deutschs Viele-Welten Interpretation
+## Deutschs Viele-Welten Interpretation
 "The Fabric of Reality" von David Deutsch  
 "Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime" von Sean Carroll   
 "The Quantum Mechanics of Minds and Worlds" von Jeffrey Barrett   
@@ -220,7 +179,7 @@ https://doi.org/10.1007/s10701-011-9543-6
 https://doi.org/10.1007/s10701-007-9135-7   
 https://doi.org/10.1007/s10701-004-1946-1   
 
-### Superdeterminismus
+# Superdeterminismus
 
 "A rigorous proof of determinism derived from the special theory of relativity" von C.W. Rietdijk  
 ( https://www.jstor.org/stable/186637 )   
@@ -257,7 +216,7 @@ https://philpapers.org/archive/BAAWDT.pdf
 https://bunchberry.medium.com/quantum-mechanics-is-a-local-theory-0523697bcba7  
 https://www.youtube.com/watch?v=kJmBmopxc1k   
 
-### Inkompatibilismus
+# Inkompatibilismus
 
 "Free Will" von Sam Harris  
 "Determined: A Science of Life without Free Will" von Robert Sapolsky  
@@ -284,7 +243,7 @@ https://www.youtube.com/watch?v=xOvu5mmTrmg
 https://thefreewillshow.com/  
 
 
-### Mathematizismus
+# Mathematizismus
 
 "Unser mathematisches Universum" von Max Tegmark   
 "The Road to Reality: A Complete Guide to the Laws of the Universe" von Roger Penrose   
@@ -326,7 +285,7 @@ https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathemati
 https://www.youtube.com/watch?v=ymGt7I4Yn3k  
 https://www.youtube.com/watch?v=5LWQPGjAs3M  
 
-### Mereologischer Nihilismus
+# Mereologischer-Nihilismus
 
 https://plato.stanford.edu/entries/mereology/  
 https://plato.stanford.edu/entries/location-mereology/   
@@ -334,7 +293,7 @@ https://plato.stanford.edu/entries/problem-of-many
 https://plato.stanford.edu/entries/material-constitution/   
 
 
-### Epistemischer Strukturenrealismus
+# Epistemischer-Strukturenrealismus
 
 https://plato.stanford.edu/entries/epistemology/   
 https://plato.stanford.edu/entries/physics-structuralism/      
@@ -345,7 +304,7 @@ https://plato.stanford.edu/entries/science-mechanisms/
 https://arxiv.org/pdf/2201.09316   
 https://writings.stephenwolfram.com/2021/09/multicomputation-a-fourth-paradigm-for-theoretical-science/   
 
-### Perspektivismus
+# Perspektivismus
 
 "Perspectival Realism" von Michela Massimi  
 "Scientific Representation: Paradoxes of Perspective" von Bas van Fraassen   
@@ -364,7 +323,7 @@ https://arxiv.org/pdf/2401.15790
 https://link.springer.com/article/10.1007/s10701-023-00747-1   
 https://arxiv.org/pdf/2410.05508   
 
-### Universalismus
+# Universalismus
 "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy" von William Hirstein  
 "Combining Minds: How to Think about Composite Subjectivity" von Luke Roelofs   
 "Time, Self and Sleeping Beauty" von Arnold Zuboff   
@@ -441,7 +400,7 @@ https://web-archive.southampton.ac.uk/cogprints.org/2923/1/entangl.pdf
 
 
 
-### Emergentismus
+# Emergentismus
 
 "Emergence in Mind" von Cynthia Macdonald  
 "Incomplete Nature: How Mind Emerged from Matter" von Terrence Deacon  
@@ -454,7 +413,7 @@ https://www.youtube.com/watch?v=UbnhguTb4YM
 https://www.youtube.com/watch?v=P1GbYVHpvQY   
 https://www.youtube.com/watch?v=H3MAMn6DyZI   
 
-### Funktionalismus
+# Funktionalismus
 
 "The Conscious Mind" von David Chalmers  
 "The Integrated Mind" von Michael Gazzaniga   
@@ -491,13 +450,13 @@ https://www.youtube.com/watch?v=QhTRbXpfKw8
 https://www.youtube.com/watch?v=7KWFhW0klf4  
 https://www.youtube.com/watch?v=VLzmYjviDsk  
  
-### Funktioneller Realismus
+# Funktioneller-Realismus
 
 https://www.jstor.org/stable/2027085  
 https://www.jstor.org/stable/2179892   
 https://medium.com/the-quantastic-journal/the-fundamental-unit-of-the-world-is-not-interactions-270c03785b58   
 
-### Computationalismus
+# Computationalismus
 
 "Society of Mind" von Marvin Minsky   
 "Kinds of Minds: Toward an Understanding of Consciousness" von Daniel Dennett   
@@ -566,7 +525,7 @@ https://www.science.org/doi/10.1126/science.aaf0941
 https://doi.org/10.1038/s41593-022-01153-y   
 
 
-### Empirismus
+# Empirismus
 "The Empirical Stance" von Bas van Fraassen  
 "Knowledge: A Very Short Introduction" von Jennifer Nagel   
 "Zwei Dogmen des Empirismus" von Willard Van Orman Quine  
@@ -590,7 +549,7 @@ https://plato.stanford.edu/entries/rationalism-empiricism/
 https://www.jstor.org/stable/4544270  
 https://plato.stanford.edu/entries/pragmatism/  
 
-### Kritischer Rationalismus
+# Kritischer-Rationalismus
 
 "Logik der Forschung" von Karl Popper  
 "Realism and the Aim of Science" von Karl Popper  
@@ -610,7 +569,7 @@ https://www.youtube.com/watch?v=3YcfnIhxUCQ
 https://www.youtube.com/watch?v=W3Yymkzl7uo  
 https://medium.com/@brett_91027/knowledge-need-not-be-justified-true-nor-believed-dce6e5af09be  
 
-### Perspektivischer Bayesianismus
+# Perspektivischer-Bayesianismus
 
 "Probability Theory - The Logic of Science" von E.T. Jaynes  
 
@@ -628,11 +587,11 @@ https://philarchive.org/rec/ZUBTPN
 https://arxiv.org/pdf/2409.05259   
 
 
-### Methodologischer Naturalismus
+# Methodologischer-Naturalismus
 
 https://plato.stanford.edu/entries/naturalism/  
 
-### Skeptizismus
+# Skeptizismus
 
 "The Skeptics' Guide to the Universe" von Steven Novella   
 "Wir lieben Wissenschaft" von Lee McIntyre   
@@ -658,7 +617,7 @@ https://www.youtube.com/@SimonClark
 https://www.youtube.com/watch?v=J1KGnCj_cfM  
 
 
-### Agnostizismus
+# Agnostizismus
 
 
 "Der Gotteswahn" von Richard Dawkins  
@@ -686,7 +645,7 @@ https://plato.stanford.edu/entries/pascal-wager/
 https://plato.stanford.edu/entries/pragmatic-belief-god/   
 https://plato.stanford.edu/entries/evil/   
 
-### Metaethischer Kognitivismus
+# Metaethischer-Kognitivismus
 
 "Einführung in die Ethik" von Micha Werner  
 "An Introduction to contemporary Metaethics" von Alexander Miller  
@@ -700,7 +659,7 @@ https://plato.stanford.edu/entries/disagreement-moral/
 https://plato.stanford.edu/entries/moral-motivation   
 
 
-### Ethischer Subjektivismus
+# Ethischer-Subjektivismus
 
 "The Moral Landscape" von Sam Harris  
 "Against Empathy" von Paul Bloom   
@@ -719,7 +678,7 @@ https://philpapers.org/archive/TIMMOA.pdf (Moral Obligations: Actualist, Possibi
 https://plato.stanford.edu/entries/russell-moral    
 https://plato.stanford.edu/entries/empathy/   
 
-### Welfarismus
+# Welfarismus
 
 "Welfarism – The Very Idea" von Nils Holtug   
 "The Methods of Ethics" von Henry Sidgwick  
@@ -742,7 +701,7 @@ https://plato.stanford.edu/entries/justice-distributive/
 https://hrcak.srce.hr/file/156393   
 
 
-### Präferenzutilitarismus
+# Präferenzutilitarismus
 
 "Famine, affluence, and morality" von Peter Singer   
 "Practical Ethics" von Peter Singer  
@@ -769,7 +728,7 @@ https://philpapers.org/archive/TIMTPW.pdf ("The Problem with Person-Rearing Acco
 https://philpapers.org/archive/TIMSTI.pdf ("Sometimes there is nothing wrong with letting a child drown")   
 https://philpapers.org/archive/FISCFW.pdf ("Capacity for Welfare across Species")    
 
-### Effektiver Altruismus
+# Effektiver-Altruismus
 
 "Effective Altruism: How Can We Best Help Others?" von Magnus Vinding   
 "Suffering Focused Ethics" von Magnus Vinding   
@@ -787,7 +746,7 @@ https://plato.stanford.edu/entries/altruism/
 https://sentience-research.org/category/sentience-in-animals/sentience-in-insects/   
 https://philpapers.org/archive/TIMEAU.pdf (Effective Altruism’s Underspecification Problem)    
 
-### Longtermismus
+# Longtermismus
 "What We owe the Future" von William MacAskill  
 "The Precipice" von Toby Ord   
 "Superintelligence" von Nick Bostrom  
@@ -808,7 +767,7 @@ https://www.youtube.com/watch?v=B_M64BSzcRY
 https://www.youtube.com/@RobertMilesAI  
 https://www.youtube.com/watch?v=VvVVO3SZn4I  
 
-### Konditionaler Pronatalismus
+# Konditionaler-Pronatalismus
 
 "Better Never to Have Been" von David Benatar   
 "Open Individualism and Antinatalism: If God could be killed, it'd be dead already" von Andrés Emilsson  
@@ -821,7 +780,7 @@ https://www.youtube.com/watch?v=Z7NFgWQ5FYg
 
 
 
-### Pragmatischer Kontraktarianismus
+# Pragmatischer-Kontraktarianismus
 
 "Leviathan" von Thomas Hobbes  
 "Of the Original Contract" von David Hume  
@@ -832,7 +791,7 @@ https://plato.stanford.edu/entries/contractarianism/
 https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/13679/Sachs_2016_PAS_Contractarianism_AAM.pdf;jsessionid=928554C7BAFD0967343FF98476C9ADE0  
 https://philpapers.org/rec/SACCRO-3  
 
-### Rechtspositivismus
+# Rechtspositivismus
 "The Concept of Law" von H.L.A. Hart  
 
 https://plato.stanford.edu/entries/law-limits/   
@@ -844,7 +803,7 @@ https://www.youtube.com/watch?v=0F62gA1LGfw&list=PL7YPshZMeLIbkhDcwdyhyCFlA6Na9n
 https://www.youtube.com/watch?v=914iRvd1_Ck  
 https://www.youtube.com/watch?v=MfSRaXY4xh8  
 
-### Anti-Autoritarismus
+# Anti-Autoritarismus
 
 "Überwachen und Strafen" von Michel Foucault   
 "Gewalt" von Steven Pinker   
@@ -857,7 +816,7 @@ https://plato.stanford.edu/entries/loyalty/
 https://forum.effectivealtruism.org/posts/CfcvPBY9hdsenMHCr/integrity-for-consequentialists-1    
 https://plato.stanford.edu/entries/integrity/   
      
-### Meritokratischer Pragmatismus
+# Meritokratischer-Pragmatismus
 "The Aristocracy of Talent" von Adrian Wooldridge  
 "The Tyranny of Merit" von Michael Sandel  
 "Meritocracy and Economic Inequality" von Arrow, Bowels und Durlauf   
@@ -872,7 +831,7 @@ https://www.youtube.com/watch?v=fM6Yte8-75s
 https://www.youtube.com/watch?v=LKc_8fT6pGc   
 
 
-### Politischer Konstruktivismus
+# Politischer-Konstruktivismus
 
 "The Moral Purpose of the State: Culture, Social Identity, and Institutional Rationality in International Relations" von Christian Reus-Smit  
 "Social Theory of International Politics" von Alexander Wendt   
@@ -883,7 +842,7 @@ https://www.youtube.com/watch?v=LKc_8fT6pGc
 
 https://plato.stanford.edu/entries/international-law/   
 
-### Kontingenter Pazifismus
+# Kontingenter-Pazifismus
 "The Ethics of War" von Bertrand Russell  
 "Contingent Pacifism: Revisiting Just War Theory" von Larry May  
 
@@ -892,14 +851,14 @@ https://doi.org/10.1007/s10982-020-09390-7
 https://plato.stanford.edu/entries/pacifism/  
 https://www.jstor.org/stable/23557456  
 
-### Progressivismus
+# Progressivismus
 "Progressivism - A Very Short Introduction" von Walter Nugent   
 "Aufklärung jetzt. Für Vernunft, Wissenschaft, Humanismus und Fortschritt. Eine Verteidigung" von Steven Pinker   
 
 https://plato.stanford.edu/entries/progress/   
 
 
-### Wohlfahrtsliberalismus
+# Wohlfahrtsliberalismus
 "Reasoned Politics" von Magnus Vinding   
 "Free Speech  A History from Socrates to Social Media" von Jacob Mchangama   
 "Basic Economics - A Common Sense Guide" von Thomas Sowell  
@@ -941,7 +900,7 @@ https://www.youtube.com/watch?v=vZjSXS2NdS0
 https://www.youtube.com/watch?v=_yC0dsTtRVo   
 
 
-### Futurismus
+# Futurismus
 
 "Diffusion of Innovations" von Everett Rogers   
 "Superforecasting" von Tetlock und Gardner  
@@ -1021,7 +980,7 @@ https://doi.org/10.1089/bioe.2022.0033
 https://doi.org/10.1016/j.pbiomolbio.2022.12.002    
 
 
-### Neo-Chartalismus
+# Neo-Chartalismus
 "Schulden: Die ersten 5000 Jahre" von David Graeber  
 "Staatliche Theorie des Geldes" von Georg F. Knapp  
 "The Deficit Myth" von Stephanie Kelton  
@@ -1036,7 +995,7 @@ https://www.geldfuerdiewelt.de/
 https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2015/banks-are-not-intermediaries-of-loanable-funds-and-why-this-matters.pdf   
 https://www.bundesbank.de/resource/blob/614448/c0acb63e33120467bbb3615c63dc7e1a/mL/2017-04-geldschoepfungsprozess-data.pdf   
 
-### Postkeynesianismus
+# Postkeynesianismus
 "The Value of Everything" von Mariana Mazzucato   
 "Mission Economy" von Mariana Mazzucato  
 "Mismeasuring our Lives" von Stiglitz, Sen und Fitoussi  
@@ -1083,7 +1042,7 @@ https://adpemploymentreport.com/
 https://www.youtube.com/watch?v=8Z2LCNAVfMw   
 
 
-### Dezentraler Kollektivismus
+# Dezentraler-Kollektivismus
 
 https://writings.stephenwolfram.com/2021/05/the-problem-of-distributed-consensus/   
 https://www.youtube.com/watch?v=T3O_BNexdEg   
@@ -1095,7 +1054,7 @@ https://www.youtube.com/watch?v=c9wTNu5ToQU
 https://www.youtube.com/watch?v=gJqN07wp4nU   
 https://www.youtube.com/watch?v=j0-sRbl7s1Y    
 
-### Zivilisatorischer Multiversalismus
+# Zivilisatorischer-Multiversalismus
 "The New Digital Age" von Schmidt und Cohen   
 "Virtual Society" von Herman Narula  
 "The Network State" von Balaji Srinivasan  
@@ -1110,7 +1069,7 @@ https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2020.5901
 https://en.wikipedia.org/wiki/Self-sovereign_identity    
 
 
-### Post-Scarcity-Anarchismus
+# Post-Scarcity-Anarchismus
 "Post-Scarcity Anarchism" von Murray Bookchin   
 "Engines of Creation" von Eric Drexler   
 "Nanosystems: Molecular Machinery, Manufacturing, and Computation" von Eric Drexler   
