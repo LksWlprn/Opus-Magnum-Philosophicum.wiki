@@ -61,13 +61,7 @@ Inhaltsübersicht:
 # Inkompatibilismus
 
 # Mathematizismus
-## 7.1.	Formale Logik und Metamathematik
-## 7.2.	Quantorenlogiken
-## 7.3.	Russells Paradoxon und Gödels Unvollständigkeitssatz
-## 7.4.	Kategorientheorie und Kausalmengentheorie
-## 7.5.	Platonischer Realismus
-## 7.6.	Kosmogonie
-## 7.7.	Hypergraphen Dynamik
+
 # Mereologischer-Nihilismus
 # Epistemischer-Strukturenrealismus
 ## 9.1.	Epistemologie
