@@ -90,10 +90,7 @@ Inhaltsübersicht:
 # Kritischer-Rationalismus
 
 # Perspektivischer-Bayesianismus
-## 18.1.	Frequentismus
-## 18.2.	Objektiver Bayesianismus
-## 18.3.	Subjektiver Bayesianismus
-## 18.4.	Perspektivischer Bayesianismus
+
 # Methodologischer-Naturalismus
 ## 19.1.	Übernatürliches (Astrologie, Geister, Magie, Psychedelika etc.)
 ## 19.2.	Ethischer Naturalismus
