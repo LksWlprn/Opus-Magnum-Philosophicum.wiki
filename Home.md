@@ -106,12 +106,7 @@ Inhaltsübersicht:
 # Ethischer-Subjektivismus
 
 # Welfarismus
-## 24.1.	Hedonistische Tretmühle
-## 24.2.	Utility Monster
-## 24.3.	Trolley-Probleme und verwandte Probleme
-## 24.4.	Messung von Zufriedenheit
-## 24.5.	Mikroökonomische Entscheidungstheorie
-## 24.6.	Prospekt Theorie
+
 # Präferenzutilitarismus
 ## 25.1.	Konsequentialismus vs. Deontologie
 ## 25.2.	Argumente für und gegen den Utilitarismus
