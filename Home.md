@@ -92,9 +92,7 @@ Inhaltsübersicht:
 # Funktionalismus
 
 # Funktioneller-Realismus
-## 14.1.	Direkter Realismus
-## 14.2.	Kritischer Realismus
-## 14.3.	Funktioneller Realismus
+
 # Computationalismus
 
 # Empirismus
