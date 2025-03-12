@@ -47,13 +47,7 @@ Inhaltsübersicht:
 # Anti-Autoritarismus
 
 # Meritokratischer-Pragmatismus
-## 32.1.	Leistungsprinzip
-## 32.2.	Kapitalistisches Manifest
-## 32.3.	Bürokratie, Bullshit-Jobs und Rent-Seeking
-## 32.4.	Monopole und Monopsone
-## 32.5.	Machiavellismus
-## 32.6.	48 Gesetze der Macht
-## 32.7.	36 Strategeme
+
 # Politischer-Konstruktivismus
 ## 33.1.	Geopolitik
 ## 33.2.	Soziale Strukturen definieren internationale Beziehungen
