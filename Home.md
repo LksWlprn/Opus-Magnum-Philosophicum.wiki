@@ -83,13 +83,7 @@ Inhaltsübersicht:
 ## 39.4.	Instabilität nach Minsky (Öffentliche vs. Private Verschuldung)
 ## 39.5.	Chaotische Makrodynamik nach Keen und Goodwin
 # Dezentraler-Kollektivismus
-## 40.1.	Tragödie der Allmende
-## 40.2.	Komödie der Allmende
-## 40.3.	Sharing Economy
-## 40.4.	Technofeudalismus
-## 40.5.	Kollektiveigentum
-## 40.6.	Distributed Ledger Technologien
-## 40.7. Vertrauensmaschinen
+
 # Zivilisatorischer-Multiversalismus
 ## 41.1.	Metaverse
 ## 41.2.	Proof of Unique Identity
