@@ -57,11 +57,7 @@ Inhaltsübersicht:
 # Physikalismus
 
 # Superdeterminismus
-## 5.1.	Quantenradierer und Bombenexperiment
-## 5.2.	Quantenverschränkung (Wigners Freund)
-## 5.3.	ER=EPR
-## 5.4.	Bells Theorem und Statistische Unabhängigkeit
-## 5.5.	Lokale verborgene Variablen
+
 # Inkompatibilismus
 ## 6.1.	Freier Wille und Rechnerische Irreduzierbarkeit
 ## 6.2.	Kompatibilismus und Kontrolle
