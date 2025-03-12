@@ -148,6 +148,8 @@ https://www.preposterousuniverse.com/blog/2012/04/16/quantum-mechanics-and-decis
 https://arxiv.org/pdf/quant-ph/9906015   
 https://doi.org/10.1007/BF00763473   
 https://doi.org/10.1016/j.aop.2020.168394   
+https://doi.org/10.1093/bjps/axw004   
+https://philsci-archive.pitt.edu/16787/1/sebenscarroll%20final%20%28BJPS%29.pdf  
 
 ## Messungsproblem
 https://arxiv.org/pdf/2206.10445   
