@@ -96,36 +96,7 @@ Inhaltsübersicht:
 ## 14.2.	Kritischer Realismus
 ## 14.3.	Funktioneller Realismus
 # Computationalismus
-## 15.1.	Informatik (Turing Maschinen)
-## 15.2.	Automatentheorie
-## 15.3.	Netzwerke
-## 15.4.	Konsenssysteme
-## 15.5.	Künstliche Intelligenz
-### Perceptron
-### Gradient Descent
-### Backpropagation
-### Klassifikation
-### Hyperparameter Tuning
-### Convolutional und Recurrent Neural Networks
-### Transformer
-### Attention
-### Gedächtnis
-### Reinforcement Learning 
-### Grokking und Mechanistische Interpretierbarkeit
-### Prompt Engineering
-### Maximizer, Satisficer, Quantilizer etc.
-### AI Alignment (Reward Hacking, AI Decoupling, Orthogonalitätshypothese)
-### Verständnismaximierende KI
-### Scaling Laws
-## 15.6.	Chinesisches Zimmer
-## 15.7.	HTM Theorie
-### Signalprozessierung
-### Engramme
-### Aktive Dendriten
-### Spatial Pooling (Hebbsches Lernen, Displacement Cells, Grid Cells)
-### Temporal Pooling (Sparse Distributed Representation, Hopfield Netzwerke, sequenzielles Gedächtnis)
-### Inferenz durch Freie Energie
-### 1000 Brains Theorie (Voting, Objektverhalten, Raumkartierung, Plastizität)
+
 # Empirismus
 ## 16.1.	Probabilistische Rechtfertigung empirischer Urteile
 ## 16.2.	Induktionsproblem
