@@ -111,11 +111,7 @@ Inhaltsübersicht:
 
 
 # Effektiver-Altruismus
-## 26.1.	Wohltätigkeitsorganisationen und Philanthropie
-## 26.2.	Globale Gesundheit und WHO
-## 26.3.	Systemische Transformationen
-## 26.4.	Selbstbestimmungstheorie
-## 26.5.	Index der menschlichen Entwicklung, Gini-Koeffizient und Gatsby-Kurve
+
 # Longtermismus
 ## 27.1.	Nachhaltigkeit und Klimawandel
 ## 27.2.	Existenzielle Risiken
