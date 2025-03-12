@@ -115,12 +115,7 @@ Inhaltsübersicht:
 # Longtermismus
 
 # Konditionaler-Pronatalismus
-## 28.1.	Demografischer Wandel und Bevölkerungspolitik
-## 28.2.	Anti-Natalismus
-## 28.3.	Überwindung des Paradoxons künftiger Individuen (Nicht-Identitätsproblem)
-## 28.4.	Nozicks Erlebnismaschine
-## 28.5.	Lebenswertheit
-## 28.6.	Planetare Tragfähigkeit und Nachhaltigkeit
+
 # Pragmatischer-Kontraktarianismus
 ## 29.1.	Verträge
 ## 29.2.	Kollektive Ideale
