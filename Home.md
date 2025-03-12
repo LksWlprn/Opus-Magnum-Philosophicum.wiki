@@ -71,14 +71,7 @@ Inhaltsübersicht:
 # Universalismus
 
 # Emergentismus
-## 12.1.	Informationstheorie
-## 12.2.	Chemie
-## 12.3.	Biologie und Evolution
-## 12.4.	Bioelektrizität
-## 12.5.	Bewusstsein (Global Workspace und Attention Schema)
-## 12.6.	Schwarmintelligenz
-## 12.7.	Wirtschaft
-## 12.8.	Der menschliche Superorganismus
+
 # Funktionalismus
 
 # Funktioneller-Realismus
@@ -92,8 +85,7 @@ Inhaltsübersicht:
 # Perspektivischer-Bayesianismus
 
 # Methodologischer-Naturalismus
-## 19.1.	Übernatürliches (Astrologie, Geister, Magie, Psychedelika etc.)
-## 19.2.	Ethischer Naturalismus
+
 # Skeptizismus
 
 # Agnostizismus
@@ -117,12 +109,7 @@ Inhaltsübersicht:
 # Konditionaler-Pronatalismus
 
 # Pragmatischer-Kontraktarianismus
-## 29.1.	Verträge
-## 29.2.	Kollektive Ideale
-## 29.3.	Rawlsianismus und Schleier des Nichtwissens
-## 29.4.	Schleier des Allwissens
-## 29.5.	Flexibilität und Stabilität
-## 29.6.	Verfassung
+
 # Rechtspositivismus
 ## 30.1.	Steuer- und Regelsysteme
 ## 30.2.	Primäre und sekundäre Regeln
