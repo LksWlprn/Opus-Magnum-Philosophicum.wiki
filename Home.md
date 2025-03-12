@@ -334,32 +334,7 @@ Inhaltsübersicht:
 
 
 
-## 38.2.	Kredit und Schulden
-### Geschichte der Schulden und Kredite
-### Doppelte Buchhaltung
-### Mythos der selbststabilisierenden Wirtschaft (durch die unsichtbare Hand)
-### Die Nicht-Neutralität des Geldes
-## 38.3.	Monetärer Zirkulationismus und das Bankensystem
-### Zweistufiges Geldsystem
-### Kredit, Einlagen, Reserven und Bargeld
-### Mythos Geldschöpfungsmultiplikator
-### Mythos Loanable Funds Theorie 
-### Interbankenmarkt
-### Zentralbank und Leitzins (Kreditgeber letzter Instanz)
-### Geldpolitische Instrumente
-### TARGET2
-### Ein hypothetisches Internationales Wechselkurse-Regime
 
-## 38.4.	Modern Monetary Theory und Geld- und Finanzpolitik
-### Staatsausgaben und -haushalt (Staatsanleihen)
-### Staatsdefizit (Mythos der Verschuldung künftiger Generationen, Inflationsmythos, Konjunkturkomponente, Produktionslücke, Schuldenbremse etc.)
-### Eigen- und Fremdwährung (Verschuldung im Ausland, Holländische Krankheit)
-### Inflationsmessung (Warenkorb, Konjunktur, Steueränderungen, Preissprünge)
-### Inflationsursachen (Lohn-Preis-Spirale, Kostengetriebene Inflation, nachfragegetriebene Inflation, Kaleckis Modell)
-### Inflationsfolgen (Verteilungskonflikte, kalte Progression)
-### Inflationsbekämpfung (Staatausgaben, Investitionen, Steueranpassung, Zinsanpassung, Quantitative Easing, Wechselkurs, Lohn- und Preiskontrollen, Subventionen, Gesetze, Regulierung der Arbeitslosigkeit)
-### Historische Beispiele (Hyperinflation in Weimarer Republik und Zimbabwe, Japans Bilanzrezession, Argentinien, etc.)
-## 38.5.	Jobgarantie
 # Postkeynesianismus
 ## 39.1.	Sektorale Finanzierungssalden (Zahlungsbilanz und internationale Buchhaltung)
 ## 39.2.	Stock-Flow konsistente Modellierung (Bestands- und Stromgrößen)
